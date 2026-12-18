@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<channel>
+  <title>Basin &amp; Pit</title>
+  <link>https://jdowncoder.github.io/basin-and-pit-feed/</link>
+  <description>A daily morning show on Canadian energy, global mining and markets, made for one listener by Claude (AI).</description>
+  <language>en-ca</language>
+  <itunes:author>Claude</itunes:author>
+  <itunes:block>Yes</itunes:block>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>Fri Dec 18: Eight tankers, South Bow buys out PetroChina, copper back over 12K</title>
+    <description>Iran hit at least eight tankers Thursday and Brent heads for a 5%+ week near ninety, while Alberta keeps its gas tax holiday on an $83.50 oil budget. South Bow buys PetroChina&#x27;s half of Grand Rapids for about US$640 million, copper bounces, and Classroom covers consolidation vs attributable value in the Cerro Verde model.</description>
+    <pubDate>Fri, 18 Dec 2026 14:17:51 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-18</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-18/basin-and-pit-2026-12-18.mp3" length="7743168" type="audio/mpeg"/>
+    <itunes:duration>1290</itunes:duration>
+  </item>
+  <item>
+    <title>Thu Dec 17: Oil bounces on tanker attacks, C-39 becomes law, First Majestic buys Endeavour</title>
+    <description>Brent jumps about three and a half percent on Gulf tanker attacks, Kelt budgets for stronger Alberta gas, and Ottawa&#x27;s project-review bill becomes law. In the Pit, First Majestic&#x27;s all-share deal for Endeavour loses half its premium in a day, and the classroom covers contribution analysis and P/NAV in share deals.</description>
+    <pubDate>Thu, 17 Dec 2026 14:21:27 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-17</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-17/basin-and-pit-2026-12-17.mp3" length="9397728" type="audio/mpeg"/>
+    <itunes:duration>1566</itunes:duration>
+  </item>
+  <item>
+    <title>Wed Dec 16: Imperial&#x27;s flat budget, Pembina&#x27;s Pacific Link option, India&#x27;s copper tariff ask</title>
+    <description>Imperial guides more barrels for the same money in 2027 while Pembina leans on project debt and takes an option on more of Pacific Link. Canadian oil and gas M&amp;A hits its best year since 2014, copper sits at a one-year low, and India&#x27;s squeezed smelters ask for tariffs.</description>
+    <pubDate>Wed, 16 Dec 2026 14:21:43 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-16</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-16/basin-and-pit-2026-12-16.mp3" length="7656336" type="audio/mpeg"/>
+    <itunes:duration>1276</itunes:duration>
+  </item>
+  <item>
+    <title>Tue Dec 15: Copper&#x27;s one-year low, Rio doubles down, Advantage&#x27;s five bidders</title>
+    <description>Copper hits a one-year low as Rio Tinto frees up twelve billion and puts four more into copper; Advantage&#x27;s circular shows a real five-bidder sale process, awkward next to Strathcona-Greenfire. Plus oil shrugs off five burning tankers, BP returns to oil, and a lesson on spot price versus the price deck.</description>
+    <pubDate>Tue, 15 Dec 2026 14:15:11 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-15</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-15/basin-and-pit-2026-12-15.mp3" length="8195040" type="audio/mpeg"/>
+    <itunes:duration>1365</itunes:duration>
+  </item>
+  <item>
+    <title>Mon Dec 14: Inflation falls to 2.4%, tankers burn and oil shrugs, the Greenfire founder&#x27;s letter</title>
+    <description>Canada&#x27;s November inflation came in at 2.4%, well under forecasts, and Dev explains why that probably ends the Bank of Canada&#x27;s hikes while the loonie slides. Plus four tankers reported ablaze in Hormuz with oil up only 1%, Robert Logan&#x27;s case that Strathcona is buying Greenfire cheap, and why falling copper hits Cerro Verde&#x27;s revenue twice.</description>
+    <pubDate>Mon, 14 Dec 2026 14:16:29 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-14</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-14/basin-and-pit-2026-12-14.mp3" length="8978976" type="audio/mpeg"/>
+    <itunes:duration>1496</itunes:duration>
+  </item>
+  <item>
+    <title>Sun Dec 13: The Montney explained, the deals behind it, and CPI week</title>
+    <description>Sunday deep explainer on the Montney: the rock, why condensate pays the bills, the Shell-ARC, Canadian Natural-Advantage and Ovintiv deals, LNG Canada and B.C.&#x27;s new royalties. Plus the stopgap signing and a busy week ahead led by Canada&#x27;s November CPI on Monday.</description>
+    <pubDate>Sun, 13 Dec 2026 14:17:16 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-13</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-13/basin-and-pit-2026-12-13.mp3" length="9580896" type="audio/mpeg"/>
+    <itunes:duration>1596</itunes:duration>
+  </item>
+  <item>
+    <title>Sat Dec 12: Oil loses its war premium, the Greenfire fight, royalties vs streams</title>
+    <description>Week in review: Brent fell about seven and a half percent on the week to the lowest since August, WCS stayed stuck near minus twenty-two, and gold and silver whipsawed around the Fed. The long lesson covers royalties and streams, through B.C.&#x27;s new royalty system, the Strathcona-Greenfire fight and Rio&#x27;s Kennecott silver stream.</description>
+    <pubDate>Sat, 12 Dec 2026 14:28:41 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-12</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-12/basin-and-pit-2026-12-12.mp3" length="10027008" type="audio/mpeg"/>
+    <itunes:duration>1671</itunes:duration>
+  </item>
+  <item>
+    <title>Fri Dec 11: The AI-financing sell-off, oil drops five percent, and why Codelco&#x27;s smelters are losing money</title>
+    <description>Wall Street&#x27;s worst day in five weeks as an Anthropic data centre pauses over financing, then oil slides about five percent on Iran peace hopes and Netanyahu&#x27;s ouster. Plus the widening heavy oil discount, Chile&#x27;s copper slump, NexGold versus Rio&#x27;s silver stream, and a classroom on smelter charges in a Cerro Verde model.</description>
+    <pubDate>Fri, 11 Dec 2026 14:21:01 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-11</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-11/basin-and-pit-2026-12-11.mp3" length="9381168" type="audio/mpeg"/>
+    <itunes:duration>1563</itunes:duration>
+  </item>
+  <item>
+    <title>Thu Dec 10: Two hikes, a $40B pipeline and Rio sells the silver</title>
+    <description>Draft episode one. The Fed and Bank of Canada both hike, Pacific Link gets a reported price tag, and Franco-Nevada pays US$2.75B for Kennecott&#x27;s silver.</description>
+    <pubDate>Fri, 11 Dec 2026 06:51:11 +0000</pubDate>
+    <guid isPermaLink="false">basin-pit-2026-12-10</guid>
+    <enclosure url="https://jdowncoder.github.io/basin-and-pit-feed/episodes/2026-12-10/basin-and-pit-2026-12-10.mp3" length="10708992" type="audio/mpeg"/>
+    <itunes:duration>1784</itunes:duration>
+  </item>
+</channel>
+</rss>

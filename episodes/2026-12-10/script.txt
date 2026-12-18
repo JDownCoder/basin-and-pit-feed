@@ -1,0 +1,227 @@
+[Basin & Pit. Thursday, December 10, 2026. Draft episode one. News cutoff 8:30 a.m. Mountain.]
+
+MAC: Two central banks hiked rates within about four hours of each other yesterday. Ottawa put a price tag on the new West Coast oil pipeline, and the number starts with a three. And Rio Tinto sold the silver out of a Utah copper mine for almost three billion dollars before most of it is even mined. Good morning, it's Thursday, December tenth. This is Basin and Pit. I'm Mac.
+
+NORA: I'm Nora. Quick note for anyone new, which today is exactly one person: this show is written and voiced by Claude, an AI, from the morning's news. Mac and I are made up. The numbers are not.
+
+MAC: The numbers are very much not. Let's get into it.
+
+[THE TAPE]
+
+MAC: The tape. And we have a guest for this part, because yesterday was a rates day and I am an engineer by training, which means I trust curves that come out of a reservoir, not out of the Fed. Dev runs rates and FX strategy out of Toronto. Dev, welcome.
+
+DEV: Thanks Mac. And for the record, the reservoir curves are the ones that keep getting revised.
+
+MAC: Fair. Start us off. What happened yesterday?
+
+DEV: Two hikes. At nine forty-five Eastern, the Bank of Canada raised its overnight rate a quarter point to two and three quarters percent. That's the second hike in a row; the first one was in late October. Then at two o'clock Eastern the Fed raised a quarter point to a range of four to four and a quarter percent. That one was unanimous, twelve to nothing.
+
+NORA: And the part that matters more than the hike itself?
+
+DEV: The dots. Every quarter, each Fed official writes down where they think rates will be. In September the median for the end of twenty twenty-seven was four point one percent. Yesterday it was four point six. Seventeen of eighteen officials now see rates higher at the end of next year than they are today. So the Fed is telling you this isn't a single hike, it's a cycle. Chair Warsh's line was that the committee "will deliver price stability."
+
+MAC: And this morning we got the inflation number that was supposed to tell us if they're right.
+
+DEV: US November C-P-I came out at six thirty our time. Headline fell point one percent on the month, and it's three point seven percent on the year. Core, which strips out food and energy, was up two tenths, and it's two point nine percent on the year. Both were exactly what economists expected. The headline drop was almost all gasoline, which was down about eight and a half percent on the month. Core at two point nine doesn't give the Fed any reason to back off. Futures markets had about eighty percent odds of another hike on January twenty-seventh.
+
+NORA: So Canada. Is the Bank of Canada on the same path, or did they just tag along?
+
+DEV: Different story, and this matters for Calgary. Canadian inflation in October was three point one percent, but strip out gasoline and it's two point two. So a big part of Canada's inflation problem is oil prices. The bank said the hike removes the stimulus it put in at the start of the trade fight, and it gave no promise of more. CIBC and TD both expect a pause in January, and market pricing had about a seventy-six percent chance of a hold.
+
+MAC: So the Fed sounds like more is coming, and the Bank of Canada sounds like it might be done.
+
+DEV: That's how I'd read it. And that gap matters for the loonie, for Canadian borrowing costs and for valuations. Here's the banker version. The US ten-year closed Wednesday around four point nine four percent. When the risk-free rate sits near five, every long-dated asset is worth less: a pipeline, a utility, a mine that takes eight years to build. The discount rate in your D-C-F, or in a mine's net asset value, goes up and the value goes down. That's arithmetic, not an opinion.
+
+NORA: And yet the market shrugged.
+
+DEV: The S&P fell about one point four percent after the decision and then clawed all of it back. It closed basically flat at seven thousand two hundred fifty-eight. Nasdaq up a sixth of a percent, Dow flat at about fifty thousand seven hundred. The TSX did better, up almost three quarters of a percent to thirty-five thousand six hundred seventy-nine, led by tech and materials, gold names especially. Overnight, US futures were weaker into the CPI number, with Nasdaq futures down more than one percent at one point.
+
+MAC: One more from you before you go. Regional banks.
+
+DEV: The regional bank index was on pace for its eighth straight losing session. Watch that. When regional banks are under pressure, credit gets tighter for smaller borrowers, and in our world that means junior E-and-Ps and junior miners.
+
+MAC: Dev, thank you. We'll have you back next time a central bank ruins someone's morning.
+
+DEV: So, January twenty-seventh. See you then.
+
+MAC: Commodities. Brent settled Wednesday at eighty-nine seventy, down about a dollar, its lowest close in more than two weeks. W-T-I eighty-two even. Early this morning both were basically flat, Brent around eighty-nine seventy-seven and W-T-I around eighty-one ninety. Both are down more than five percent since the start of December.
+
+NORA: Why down, with a war still going in the Gulf?
+
+MAC: Inventories. The US government data for the week ended December fourth showed crude stocks up two point four million barrels when the market expected one point three. That's the fifth straight weekly build. Gasoline up four point four million, distillates up almost six million. The tanks are filling. What's holding the price up is the Gulf: there's a war-risk premium in there, and the Houthis hit a tower in Riyadh this week. Strip that premium out and one trading house, Centalion, the old Gunvor, thinks Brent belongs at eighty to eighty-five. They also said the premium could be five to ten dollars and that that feels low.
+
+NORA: And Canadian heavy?
+
+MAC: W-C-S, Western Canadian Select, the heavy blend at Hardisty, traded at a discount of twenty-two thirty-five to W-T-I on Wednesday. That's about ten dollars wider than at this point in each of the last two years. Hold that number, because it's the whole reason for our pipeline story in a few minutes.
+
+NORA: Metals, quickly. Gold around three thousand seven hundred seventy-five an ounce, up a little. It actually rallied through the hike, which tells you something about how much people want it right now. Silver about forty-five. Copper on the London Metal Exchange about twelve thousand one hundred fifty dollars a tonne, down about a hundred from the day before. Uranium futures close to ninety a pound. Overnight in mining stocks: Newmont up almost three percent, Freeport up two, Teck up close to two.
+
+MAC: And natural gas, which I'll mention because it's been on a run. US gas futures are near a ten-month high. They're up something like forty-seven percent in seven weeks, with record gas flowing into US L-N-G export plants. Montney producers like seeing that, but AECO, the Alberta price, doesn't always follow, so don't count it until you see it.
+
+[OUTSIDE OUR LANE]
+
+NORA: Outside our lane, quickly. The biggest one is Nvidia. Their delayed quarterly filing went in yesterday. Based on reporting on the filing, it discloses investigations by the SEC, the Justice Department and the Commerce Department. Those cover export controls, a reseller called Megaspeed, internal controls and Jensen Huang's own conduct. The filing reportedly says management failed to set an appropriate tone at the top, and that last year's internal-control sign-off should no longer be relied on.
+
+MAC: And this is the part where I remind everyone that Fortune reported Huang resigned in November and was reinstated twelve days later.
+
+NORA: Per Fortune, yes. He gave up about a hundred and eighty-nine million dollars of unvested stock and is on a one-dollar salary through fiscal twenty twenty-eight. Why we care: half the bull case for copper, power and uranium is AI data-centre spending, and the company at the centre of it is under a grand jury. That's not a reason to change your copper view. It is a reason to understand how much of the market's mood runs through one company.
+
+MAC: Adobe beat on the quarter but guided next year's revenue about a billion dollars below what the Street expected. The stock fell almost six percent, and it's down more than forty percent this year. Software is getting priced as an AI loser and hardware as an AI winner.
+
+NORA: In Israel, Gadi Eisenkot is expected to face a confidence vote today to form a government. That would put Netanyahu in opposition. The new government's guidelines reportedly don't call for regime change in Iran. If that holds, it's one more thing that could shrink the war premium Mac just talked about.
+
+MAC: On Russia and Ukraine, Russia's top general says his forces will reach the suburbs of Zaporizhzhia this month. Ukraine denies the claims his statement was built on, and the CIA director called the war "virtually a strategic stalemate." There's no peace deal in sight.
+
+NORA: And Canada-US trade. Last week Carney said talks had found a possible landing zone on tariffs but hadn't got there. He and Trump could meet at the G20 near Miami on the fourteenth and fifteenth. Nothing is signed, so don't bank on it.
+
+MAC: Also, bitcoin is back above fifty thousand. I mention that only so you're not surprised at lunch.
+
+[THE PATCH]
+
+MAC: The Patch. Canadian energy. First story: Pacific Link. That's the new crude pipeline to the B.C. coast that Ottawa named a project of national interest on October first. The pitch then was about a million barrels a day of new export capacity, with Trans Mountain Corporation leading development and Pembina in as the private-sector investor. What we never had was a price. Now we do. The government answered a written question from an Alberta MP, Shannon Stubbs, and per reporting of that answer this morning, the risk-adjusted cost is thirty-five point two to forty-three point seven billion dollars. Regulatory application in January twenty twenty-seven, conditions document in September, and a final investment decision in early twenty twenty-eight.
+
+NORA: Forty billion dollars. And we have someone for this, because I want to know who actually writes that cheque. Priya spent a decade doing M&A and project finance before she got smart and left. Priya, hi.
+
+PRIYA: Hi. "Got smart" is generous. I just got tired.
+
+MAC: Who funds a forty-billion-dollar pipeline?
+
+PRIYA: Start with who owns it. Per the reporting, Trans Mountain Corporation and the Alberta Petroleum Marketing Commission split it equally, Pembina has ten percent, and at least ten percent is offered to Indigenous communities. That equity is financed through the federal and Alberta loan guarantee programs. So the controlling owners are a federal Crown corporation and an Alberta government agency. This isn't a private pipeline that happens to get government help. It's a government pipeline that has some private money in it.
+
+NORA: Does that matter for a banker? Isn't money just money?
+
+PRIYA: It changes every part of the deal. A private sponsor builds a pipeline when shippers sign long-term contracts, ship-or-pay, at a toll that earns a return on the capital. Then you finance it with project debt against those contracts. The question with Pacific Link is whether the toll that covers forty billion dollars is one shippers will actually sign. If it isn't, somebody covers the gap: the federal government, Alberta, or a toll that's subsidized one way or another. So the advisory work here isn't classic M&A. It's toll design, government financing, and structuring the Indigenous equity so those communities own something that's actually worth owning.
+
+MAC: Here's my engineer's version. The W-C-S discount is about twenty-two dollars a barrel today. If new pipe narrowed that by even five dollars across the whole Canadian heavy barrel, that's billions a year back to producers. That's the case for building it. Trans Mountain cost thirty-four billion and opened years late. That's the case for being sceptical of a forty-billion range two years before anybody decides to build.
+
+PRIYA: And the timing. Final decision in early twenty twenty-eight means no steel in the ground for more than a year. If you're at J.P. Morgan in Calgary next summer, this will still be at the paper stage, and that's exactly when advisers get hired. The work happens before anything gets built.
+
+NORA: One more thing worth saying out loud. The reporting this morning comes through an outlet with a clear point of view, and we haven't read the government answer on Parliament's website yet. The numbers look like a straight answer to an order paper question, but treat the exact range as reported, not confirmed by us.
+
+MAC: Priya, stick around. I want you for the next one.
+
+PRIYA: Sure.
+
+MAC: Story two. Budget season. December is when Canadian producers put out next year's capital budgets. The one that sets the tone is Suncor. On December second they guided twenty twenty-seven upstream production of eight hundred forty to eight hundred seventy thousand barrels a day and capital of five point eight to six billion. Then the number that made people look twice: twelve billion dollars of share buybacks. A billion a month. Roughly ten percent of the company.
+
+NORA: Twelve billion dollars. Is that a sign they think the stock is cheap, or a sign they have nothing better to do with the money?
+
+MAC: Both, and you can see it in their price deck. Suncor built the plan on seventy-five dollar Brent and seventy dollar W-T-I. Brent's at ninety today. So on oil price they're being conservative, and any price above that is gravy. But they also assumed a W-C-S discount of fifteen dollars. It's twenty-two today. That's the assumption I'd stress if I were modelling them. The headline price is conservative. The heavy-oil discount is optimistic.
+
+PRIYA: And notice what twelve billion of buybacks isn't. It's not an acquisition. The biggest players in the oil sands are saying the best thing to buy is their own stock. That pushes M&A down to the mid-caps and small caps, which is where our next story is.
+
+MAC: Before that, quick midstream budget: AltaGas. With its partner Vopak, it approved a five hundred million dollar expansion of its LPG export terminal capacity on the West Coast. That's another sixty-five thousand barrels a day, in service early twenty-thirty. AltaGas guided twenty twenty-seven EBITDA of two point three to two point four five billion and raised the dividend six percent. Here's the catch, and it's why you read past the headline. The existing Ridley Island propane terminal at Prince Rupert normally exports about eighty-five thousand barrels a day. Because of a strike at the terminal operator since early October, it's been running thirty to forty thousand. AltaGas puts the lost trade value around three hundred million dollars. Keyera says once it ends it takes thirty to sixty days to get the idle rail cars cycling again. A bill that could help end the stoppage passed the House on December third and now sits in the Senate.
+
+NORA: So they sanctioned an expansion of a terminal that's currently running at less than half.
+
+MAC: Right. You build for the next twenty years, not the next twenty days. But if you're modelling AltaGas's fourth quarter, the strike is the number to get right.
+
+MAC: Story three. Consolidation. Two things. First, background that's useful: a StackDX piece on BOE Report this morning goes through how Tamarack Valley rebuilt itself. Over five years it bought Clearwater heavy oil, including Deltastream for one point four two five billion in twenty twenty-two. It sold the Cardium, sold eastern Alberta, sold its Charlie Lake assets in May for eight hundred and four million, and then combined with Headwater. That closed November nineteenth. The combined company runs over eighty thousand barrels of oil equivalent a day in the Clearwater, has over three thousand potential drilling locations, and targets more than ninety million a year of synergies.
+
+PRIYA: That's the playbook for Canadian mid-caps right now. Sell what doesn't fit, pay down debt, and become the obvious owner of one play. Then you're either the buyer or the target, and either way your stock gets a scarcity premium. If you remember one deal from this year for interviews, remember the sequence, not the price.
+
+MAC: Second, a fresh one. Saturn Oil and Gas is buying Viking light-oil assets from Baytex for two hundred and fifty-three million. About nine thousand six hundred barrels a day, eighty-five percent oil and liquids. Closing around December eighteenth. Baytex adds a hundred and twenty-five million to next year's buybacks.
+
+PRIYA: And here's the number to know. Two hundred fifty-three million over nine thousand six hundred flowing barrels is about twenty-six thousand four hundred dollars per flowing barrel a day. That's the metric everyone quotes on small oil deals: dollars per flowing barrel. For comparison, a Permian bolt-on in November, Presidio buying assets from Rushmore, works out to about twenty-eight thousand US dollars per flowing barrel.
+
+NORA: Wait. So Canadian light oil trades at twenty-six thousand Canadian, and Permian at twenty-eight thousand US. That's a big gap once you convert.
+
+PRIYA: It's a big gap, and it's normal. The Permian gets a premium for deeper inventory, a bigger buyer pool, and the US capital markets. Viking is a mature play and the seller's motivated, because Baytex is shrinking its non-core assets to buy back stock. A flowing-barrel number never stands alone. What's the decline rate? How long is the inventory? Who's the seller, and why now? That's the analyst's job.
+
+MAC: Priya, thank you.
+
+PRIYA: Anytime. Bring me back when somebody announces a real deal.
+
+MAC: Quick hits in the Patch. Parex, the Calgary-listed Colombian producer, held its capital markets day. It targets a hundred and fifteen thousand barrels a day by twenty twenty-nine, up from about eighty-nine thousand in November, on about six hundred million US a year of capital. It also raised its expected synergies from the Frontera deal to sixty to a hundred million a year. Formal guidance comes in January.
+
+NORA: Coelacanth, a small Montney name, tested three new wells at about sixteen hundred barrels of oil equivalent a day each. The number I liked was cost: two thousand three hundred seventy dollars per completed metre, down eleven percent from their last pad. Eight-hour tests flatter everybody, so wait for the thirty-day rates.
+
+MAC: Cardinal Energy, the dividend payer that's turning itself into a thermal producer, raised this year's budget to three hundred million. It's also building its own seventy-million-dollar oil pipeline to stop trucking barrels, and it expects no debt drawn at year end. And in an opinion column on BOE Report, Terry Etam points out that Alberta's data-centre power request queue is over twenty-seven gigawatts. The province's all-time peak demand is twelve point eight. Not all of that gets built. But even a fraction of it means a lot of new gas-fired power, and you worked in power and utilities, so you know what that does to transmission and to gas demand.
+
+NORA: And the forecasters can't agree. Barclays raised its twenty twenty-seven Brent forecast to eighty-eight. The US government's forecast is eighty-five. Centalion says oversupply. OPEC+ ended its last meeting without setting twenty twenty-seven quotas after Iraq objected, so the next real decision is pushed toward June. Your price deck is a debate, not a fact.
+
+[THE PIT]
+
+NORA: The Pit. Mining. Our lead story is a copper mine where the interesting part is the silver. Rio Tinto owns Kennecott, the big open-pit copper mine outside Salt Lake City. On Tuesday, Franco-Nevada agreed to pay Rio two point seven five billion US dollars up front for a silver stream on Kennecott. Separately, Rio is putting two point nine billion into the mine over nine years to push it out to at least twenty forty-one.
+
+MAC: Explain the stream to me like I'm the engineer who only knows oil.
+
+NORA: Okay. Kennecott is a copper mine, but its ore also carries silver and gold. Those are by-products. Rio sells them, and that money gets subtracted from its copper costs. A stream says: Franco pays you two point seven five billion today. In exchange, Franco gets ninety-five percent of the payable silver until ninety-five million ounces have been delivered, then sixty-three point three percent for the rest of the mine's life. And on every ounce it receives, Franco pays Rio only fifteen percent of the spot silver price.
+
+MAC: So silver's at forty-five, and Franco pays Rio about six seventy-five an ounce.
+
+NORA: Exactly. Rio gives up most of the future silver margin. In return it gets a big cheque now, with no new shares and no bond. Franco gets a long-life asset run by one of the best operators in the world, and certain obligations are guaranteed by Rio Tinto itself. Franco is funding it with cash, a new one-billion-dollar term loan, and proceeds from selling back part of a royalty.
+
+MAC: Is this good for Rio or is it Rio selling the family silver?
+
+NORA: Literally the family silver. Here's my view. It's good for Rio if they believe silver at forty-five is near a high. And it's a cheap way to fund the two point nine billion life extension. Look at the timing: a big new spend and a big new cheque announced the same week. The cost is that Rio's copper costs on Kennecott will look worse from twenty twenty-seven, because it loses most of the silver by-product credit. Remember that phrase, because it's coming back in the classroom.
+
+MAC: Story two. Smelters.
+
+NORA: The Financial Times reported this week that the US government is in talks with Glencore and First Quantum about building a new copper smelter in the US. A smelter turns copper concentrate, which is roughly a quarter to a third copper, into metal. Right now there are only two primary copper smelters in the US. One belongs to Rio, at Kennecott, and the other belongs to Freeport, in Miami, Arizona. Both are more than a century old. In twenty twenty-five the US exported about three hundred forty thousand tonnes of ore and concentrate, roughly a third of what its mines produce, mostly to be smelted abroad, a lot of it in Asia.
+
+MAC: So America digs it up, ships it to China to be cooked, and buys it back.
+
+NORA: Pretty much. Washington wants that middle step at home. For First Quantum, the feed could come from Cobre Panama, which is shut and being renegotiated with Panama, or from a project in Peru. Caveat: this is all one FT report. Nobody has signed anything, and both companies declined to comment. But the direction is clear. After mines and refineries, the next thing governments want to own or fund is smelting. And Freeport owns one of the only two existing ones.
+
+MAC: Story three. Supply.
+
+NORA: Chile, the world's biggest copper producer. Copper export revenue from January to November was sixty-two point three billion dollars, up almost twenty percent. That's entirely price. The average copper price was up thirty-eight percent while mine output fell. Cochilco, the Chilean copper commission, now expects Chile's twenty twenty-six production to drop eight point four percent to four point nine four million tonnes, with only about three percent recovery next year.
+
+MAC: So the biggest copper country on earth is producing less every year.
+
+NORA: Old mines get lower grade. You move more rock to get the same copper, then you move a lot more rock to get less. That's the most important structural fact in copper. It's why majors are buying existing mines instead of building new ones, and it's why Anglo American and Teck are merging. Speaking of which, that deal still needs one approval: China's competition regulator. Reports in October said Beijing wants commitments on steady copper concentrate supply to China as a condition. The companies still target completion by March. We didn't find any December update this morning, so the status is unchanged as far as we know.
+
+MAC: Quick hits.
+
+NORA: Barrick suspended all operations at Reko Diq in Pakistan after a terrorist attack on December fifth killed eight people, four employees and four contractors. Reko Diq is one of the largest undeveloped copper-gold projects in the world. This is the real meaning of jurisdiction risk, and it's why a mine in Pakistan gets a much higher discount rate in a valuation than one in Nevada. The Democratic Republic of Congo, which mines about three quarters of the world's cobalt, halted cobalt exports again from November thirtieth. Reports disagree on whether that's four months or indefinite. Cobalt is near fifty thousand dollars a tonne. And Lundin Gold approved a three-hundred-million-dollar expansion at Fruta del Norte in Ecuador, paid for out of cash, and raised its quarterly dividend from thirty cents to forty. Twenty twenty-seven guidance is four seventy-five to five twenty-five thousand ounces, at an all-in sustaining cost of about eleven hundred and thirty to eleven hundred and ninety dollars an ounce.
+
+MAC: With gold at three thousand seven hundred and seventy-five.
+
+NORA: Which means a margin of more than two and a half thousand dollars an ounce. That's why every gold miner is raising its dividend.
+
+MAC: And Freeport, since you're living in their filings.
+
+NORA: Stock up two percent overnight. Nothing new from the company today. The last real update was the October operational release. After last year's mud rush, Grasberg in Indonesia was milling about a hundred and forty thousand tonnes a day in the third quarter. That's about two thirds of normal. The target is eighty percent by mid twenty twenty-seven and close to full by the end of next year. And one detail in that release connects to everything today: unit cash costs came in about five percent above guidance because some gold sales slipped into the next quarter, so the by-product credit was smaller.
+
+[CLASSROOM]
+
+MAC: Which brings us to the classroom. Nora, by-product credits. This one's for you, James, because you're building Cerro Verde right now.
+
+NORA: Right. When a copper miner reports its unit cost, the common measure is C-1 cash cost, per pound of copper. You add up the cost of mining, processing and getting the metal to market. Then you subtract the revenue from everything that isn't copper. At Kennecott that's silver and gold. At Grasberg it's mostly gold. At Cerro Verde, the main by-product is molybdenum, "moly". That subtraction is the by-product credit.
+
+MAC: So a mine can look cheap partly because the by-products are expensive.
+
+NORA: Exactly that. Two consequences for your model. One: your copper unit cost isn't a fixed input. It moves with the moly price. If moly falls, Cerro Verde's net cost per pound rises, even if nothing at the mine changes. So when you build costs, build the gross cost first, then the by-product credit as its own line, driven by moly volume times moly price. Don't hard-code a net number. Two: today's stories are the same lesson from both sides. At Grasberg in the third quarter, the gold credit was smaller because sales slipped, so unit costs went up. At Kennecott, Rio just sold most of its future silver credit to Franco for cash today. When you read any copper company's cost guidance, the first question is: what by-product price did they assume, and how much of the cost depends on it?
+
+MAC: And the second lesson today is about rates.
+
+NORA: Short version. Mines are valued on net asset value. You forecast every year of cash flow until the mine runs out, and you discount it back. Long-life mines like Kennecott to twenty forty-one, or Cerro Verde, have a lot of value far in the future. When the Fed signals higher rates, those far-out years lose the most value. So on a day like yesterday, ask two things: did the metal price move, and did the discount rate move? Both feed the price-to-NAV multiple bankers quote.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say an MD walks over next summer and says, "Saturn just bought Viking assets at twenty-six thousand a flowing barrel. Is that cheap?"
+
+NORA: What do you build?
+
+MAC: A precedent transactions table. Every Canadian light-oil asset deal for the past two or three years, with price, production, percent oil, proved and proved-plus-probable reserves, and the buyer and seller. Then three columns: dollars per flowing barrel a day, dollars per barrel of proved-plus-probable reserves, and the multiple of cash flow. Then you work out why the outliers are outliers. That's a two-day task for a first-year analyst. If you build a small one yourself before May, you'll have done it before anyone asks.
+
+[THREAD TRACKER]
+
+MAC: The thread tracker. These are the storylines we'll keep coming back to on this show.
+
+NORA: One: rates have turned. The Fed and the Bank of Canada both hiked. The Fed says more is coming. The Bank of Canada is probably pausing. Next dates are January twenty-seventh for both.
+
+MAC: Two: Canadian heavy oil egress. W-C-S around twenty-two under. Pacific Link now has a reported cost of thirty-five to forty-four billion and a decision date of early twenty twenty-eight. Regulatory filing in January.
+
+NORA: Three: copper supply is shrinking where it's mined and getting political where it's processed. Chile is producing less, there's US smelter talk, the Congo cobalt halt, and China is holding the Anglo-Teck deal for supply commitments.
+
+MAC: Four: Canadian consolidation. Pure-play mid-caps on one side and big integrateds buying back stock on the other. Saturn-Viking closes around the eighteenth. Tidewater has a shareholder vote on the fourteenth.
+
+NORA: Five: the oil price fight. The war premium and Barclays on one side, five straight inventory builds and the oversupply camp on the other. Brent near ninety.
+
+MAC: And six, the wildcard: Nvidia and the AI trade, because half our power and copper story runs through it.
+
+NORA: That's the show. Tomorrow is Friday, which means rig counts and whatever the week forgot to tell us.
+
+MAC: Go learn something before somebody asks you to. See you tomorrow.
