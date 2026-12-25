@@ -1,0 +1,421 @@
+[Basin & Pit. Monday, December 21, 2026. Episode twelve. News cutoff about 8:04 a.m. Mountain, Monday.]
+
+MAC: Good morning, JJ. Monday, December twenty-first. Christmas week. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Short week, but not a quiet weekend. Brent's back above ninety. This time it's the Houthis hitting Saudi Arabia, including a big refinery on the Red Sea.
+
+NORA: And two mines stopped. Chile shut Anglo's Los Bronces copper mine for ten days over a river discharge. And Barrick's declared force majeure in Pakistan, after a deadly attack at Reko Diq.
+
+MAC: In the Patch, the Ridley Island strike is over, so propane's moving off the West Coast again. And a Reuters column with a stat I can't stop thinking about. OPEC's share of world oil, lowest ever.
+
+NORA: Then in Classroom, what force majeure actually means. And how you put a mine shutdown into a model. Which, JJ, means your Cerro Verde model.
+
+MAC: Our mining engineer friend's back for that part. Let's go.
+
+[THE TAPE]
+
+NORA: Okay. Friday first, quick. S&P closed about seventy-three hundred, up one and a half percent. Nasdaq up almost two. TSX up about seven tenths, to about thirty-four seventy-eight hundred.
+
+MAC: And the S&P was up about three percent on the week.
+
+NORA: Right. And this morning, futures are up again. S&P, Nasdaq and Dow futures all up about half a percent, per Trading Economics.
+
+MAC: What's leading?
+
+NORA: Alphabet and Oracle, both up about four percent before the open. The chip names are lagging, though. The Senate tightened chip export controls, and that's weighing on them.
+
+MAC: So A-I, but the software and cloud side, not the chips.
+
+NORA: This morning, yeah.
+
+MAC: Rates.
+
+NORA: U.S. ten-year about five point oh one. So back above five percent. Trading Economics says first time in about two weeks. Two-year about four eighty-five.
+
+MAC: Five percent on the ten-year. That used to be a number people wrote op-eds about.
+
+NORA: Now it's a Monday. Canada's ten-year about three seventy-three, up a couple of basis points. Still way under the U.S.
+
+MAC: And the loonie?
+
+NORA: U.S.-Canada about one forty-four. So the loonie's a bit over sixty-nine cents. A hair stronger this morning. The U.S. dollar index is around a hundred and six, after eight straight weekly gains.
+
+MAC: Eight weeks. Fed odds?
+
+NORA: Trading Economics cites about eighty-four percent odds of a January hike. That's been sitting in the low to mid eighties for a week now.
+
+MAC: So the market's pretty much decided. The question is what Wednesday does to it.
+
+NORA: Right. Wednesday's the big day this week. U.S. P-C-E inflation for November, plus the final read on third-quarter G-D-P, and durable goods. And the Bank of Canada's summary of deliberations comes out that afternoon.
+
+MAC: That's the one where we find out how the December hike argument actually went.
+
+NORA: Which matters, because after that soft November C-P-I, a lot of people think the Bank's done. If the summary sounds split, that's a tell.
+
+MAC: Then Thursday's a half day in New York, and Friday's Christmas.
+
+NORA: Yup. Thin trading. Don't read too much into big moves this week.
+
+MAC: Oil.
+
+NORA: Reuters, early London this morning. Brent ninety fifty-three, up about half a buck. January W-T-I eighty-one seventy-four. And that January contract expires today, so the one to watch is February, about eighty-one nineteen.
+
+MAC: So Brent's up about six percent last week, W-T-I more than five.
+
+NORA: First weekly gain in three weeks. And remember, earlier last week both were at four-month lows.
+
+MAC: Gas?
+
+NORA: Henry Hub about three fifty-four, per Trading Economics. Two-week low. Record U.S. output, lots of storage, mild weather. No AECO print we could find. And still no fresh W-C-S number.
+
+MAC: That's what, almost three weeks now?
+
+NORA: The last one we can find is December third. January barrels at twenty-three under. We keep looking.
+
+MAC: Metals.
+
+NORA: Gold about thirty-six twenty-seven, down about three quarters of a percent. Trading Economics says it's on track for its worst year since twenty-thirteen. Copper up about seven tenths, to about five forty-two a pound in New York. And that's because of Los Bronces, which we'll get to.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane.
+
+NORA: Three quick ones. First, China's commerce ministry said last Thursday its team will work to further extend the trade truce with the U.S. That's the first official word from Beijing. The truce was due to run out in January.
+
+MAC: Any new date?
+
+NORA: No. No terms, no new date. AP's version just says they'll work on extending it. So it's less scary than it was, but it's not done.
+
+MAC: Okay. And it matters for canola and for anything with rare earths in it. Second?
+
+NORA: Ukraine. Zelensky posted Sunday that a decision by Canada secures around three point one five billion for Ukraine's twenty-twenty-seven budget.
+
+MAC: Dollars? Which dollars?
+
+NORA: Reuters doesn't say. And doesn't say if it's a loan or a grant. So, about three point one five billion, and we'll leave it there until Ottawa says more.
+
+MAC: Fair. And the Christmas truce?
+
+NORA: Reported for the twenty-fourth to the twenty-sixth, Moscow time. Both sides are still hitting energy infrastructure. So I wouldn't call it peace. It's two days.
+
+MAC: Third.
+
+NORA: Canada-U.S. Nothing new over the weekend. AP had Carney last week saying the G20 made no progress and he won't take a bad deal. The U.S. has threatened a fifty percent tariff on Canadian autos and parts in January.
+
+MAC: Which is ten days away.
+
+NORA: Ten days. If there's a deal, it probably shows up this week or next. If there isn't, January's going to be loud.
+
+[THE PATCH]
+
+MAC: Okay. The Patch. Oil first.
+
+NORA: Houthis.
+
+MAC: Yeah. Over the weekend Reuters says the reason oil's up this morning is the Houthis stepping up attacks on Saudi Arabia, including on oil and gas sites. One of the targets they list is the Jazan refinery. That's about four hundred thousand barrels a day, on the Red Sea coast.
+
+NORA: Wait, the Red Sea side? Not the Gulf?
+
+MAC: The Red Sea side. Which is the point. That's the coast that doesn't depend on Hormuz. And Reuters says the Houthis have been pushing down the coast toward Bab el-Mandeb since September.
+
+NORA: That's the narrow bit at the bottom of the Red Sea.
+
+MAC: Right. So you've got pressure on both exits now. And Reuters says departures through Hormuz are volatile and below October and November.
+
+NORA: But Brent's ninety, not a hundred and twenty.
+
+MAC: Because the market still thinks there's too much oil next year. That's been the fight all month. And yesterday we mentioned Capital Economics saying you need real damage onshore to get above a hundred. A refinery is onshore.
+
+NORA: So if Jazan's actually knocked out for a while...
+
+MAC: Then my guess is it's a products story more than a crude story. Less diesel and gasoline out of Saudi. Which would help refiners elsewhere. Imperial, Suncor, Cenovus, anyone with a refinery.
+
+NORA: Okay. And the OPEC column?
+
+MAC: Yeah. Ron Bousso at Reuters. This is the stat. OPEC's on track to pump about twenty-one and a half million barrels a day this year. That's twenty-one percent of the world market. Record low share. Last year it was about twenty-eight million, twenty-seven percent.
+
+NORA: That's a huge drop in one year.
+
+MAC: Huge. Saudi, Iraq and Kuwait exports together averaged about seven point eight million a day through November. Versus almost eleven last year. That's Kpler data.
+
+NORA: And Iran?
+
+MAC: Basically zero since the U.S. blockade started in July. It was one point seven million last year.
+
+NORA: And the UAE's gone.
+
+MAC: The UAE left OPEC in May. Bousso calls them the third-biggest producer. So the club that's supposed to defend a price floor is smaller, poorer, and missing members.
+
+NORA: So why is that our problem? High prices are nice for Alberta.
+
+MAC: Right now, sure. But think about when the war ends. The barrels come back fast. And there's no strong OPEC to cut and hold the line. Rystad says a new North American tight oil well needs about forty-seven bucks to break even. New onshore Middle East projects, about twenty-nine.
+
+NORA: So when it's a price war, we're the high-cost guy.
+
+MAC: Yeah. Oil sands are long-life and low decline, so they're not the same as a shale well. But the point holds. My view, and it's a view: this is why Kelt budgeting seventy-two dollars W-T-I looks sensible. And Alberta budgeting eighty-three fifty looks like it's betting the war keeps going.
+
+NORA: We said that Friday.
+
+MAC: We did. I'll keep saying it until February.
+
+NORA: Venezuela?
+
+MAC: Quick one. Reuters says Venezuela pumped about one and a quarter million barrels a day in November. Producers want to get to one and a half million by the end of twenty-twenty-seven. And the story is how much broken stuff they have to fix first.
+
+NORA: And Venezuelan heavy is the barrel that fights W-C-S on the Gulf Coast.
+
+MAC: Exactly. So for Canadian heavy, this is a slow-burn worry, not a next-month one. More Venezuelan heavy on the Gulf widens the W-C-S discount over time. But if the repairs are as slow as Reuters says, we've got some runway.
+
+NORA: Okay. West Coast.
+
+MAC: Good news this morning. AltaGas says the Ridley Island labour fight is done. The terminal operator, Trigon, signed a six-year deal with the longshore union local. Workers went back Sunday.
+
+NORA: This started October second, right?
+
+MAC: October second. It choked propane exports out of the Ridley Island terminal. That terminal can do about eighty-five thousand barrels a day. Back on the tenth we had it running around thirty to forty thousand.
+
+NORA: So, half speed for almost three months.
+
+MAC: Roughly. AltaGas wasn't actually in the fight. It's Trigon's union. But it's AltaGas's propane that couldn't get out. They say volumes ramp back over the coming days.
+
+NORA: And guidance?
+
+MAC: They kept it. Normalized EBITDA toward the high end of two to two point one billion. E-P-S toward the high end of two thirty-five to two sixty. They didn't put a number on what the strike cost.
+
+NORA: Which is the number I'd want.
+
+MAC: Same. If you're covering AltaGas, that's the first question on the call. And they went out of their way to thank Ottawa for C-thirty-nine. That's the Building Canada Strong Act. It gives the feds a special mediator and a national-interest test for stepping into labour fights like this one.
+
+NORA: So the law that's mostly about pipelines also has a strike piece.
+
+MAC: Yeah. And for a banker, a six-year labour deal means lenders on the next West Coast export project can tick a box. Six years of no strikes at the port is worth something in a financing.
+
+NORA: And the B.C. thing from Friday?
+
+MAC: B.C. is going to let ninety-three percent of its power come from clean sources, instead of a hundred. Which opens the door to gas-fired power plants. The B.C. government release says flexibility, including natural gas.
+
+NORA: How much gas does that add?
+
+MAC: Nobody's said. It's small next to L-N-G. But it's new demand for Montney gas, at home, in a province that was trying to get rid of it. Direction matters.
+
+NORA: Anything on the deals?
+
+MAC: Tidewater's combination is closed, we did that Saturday. Saturn's Viking deal from Baytex was supposed to close around the eighteenth. We still can't find a closing release. So, not confirmed. And the two votes in January haven't moved. Advantage on the seventh, Greenfire on the twelfth.
+
+[THE PIT]
+
+NORA: Okay. The Pit. And our guest is back. JJ, this is the British mining engineer who walked us around Cerro Verde last week.
+
+GUEST: Morning. Rather grim weekend for the industry, I'm afraid.
+
+NORA: Let's start with Chile. Los Bronces.
+
+GUEST: Right. Anglo American runs Los Bronces, a big copper mine up in the Andes near Santiago. On Saturday, Anglo said it's suspending operations for ten days. That's in line with a decision by Chile's environmental regulator, the S-M-A.
+
+MAC: For what?
+
+GUEST: A further discharge from the cathode plant into a nearby river. Anglo says earlier discharges were tied to meltwater after record snowfall. The regulator filed three charges on the seventeenth. Anglo is rejecting the most serious one, which is about late and incomplete reporting.
+
+NORA: JJ, cathode plant. Remember Sunday. That's the leach side.
+
+GUEST: Yes. You stack crushed oxide ore, pour acid over it, collect the copper-bearing solution, then plate the copper out as cathode. Lots of liquid moving about. So if you get too much water at once, say from a huge snowmelt, the ponds can overflow.
+
+MAC: How much copper does ten days cost them?
+
+GUEST: Anglo hasn't said. I've seen one estimate floating about, but we couldn't stand it up, so I won't use it. Rough logic: ten days is under three percent of a year.
+
+NORA: Ten over three sixty-five. About two point seven percent.
+
+GUEST: Right. So small for the year, if it really is ten days. The bigger question is whether it's ten days. Regulators who shut you once can shut you again.
+
+MAC: And copper liked it.
+
+NORA: New York copper up about seven tenths, to about five forty-two. Trading Economics puts it down to Los Bronces and a weaker dollar. One report had London copper back above twelve thousand a tonne, but we couldn't open it, so treat that as unconfirmed.
+
+MAC: Five forty-two. That's off the low.
+
+NORA: Off the one-year low of five twenty-five on the fifteenth. Still nowhere near the September record. And it's a thin market. It doesn't take much to move it.
+
+MAC: And this is Anglo. Which is in the middle of merging with Teck.
+
+NORA: Right. Anglo-Teck is still waiting on China's approval. We haven't seen anything new on that this month. A shutdown at one of Anglo's big Chilean mines doesn't change the deal math much. But if you're on that deal, you'd want to know how much of Los Bronces is in the combined numbers, and what a longer shutdown does.
+
+GUEST: And whether the regulator in Chile is getting tougher generally. That's a jurisdiction point, not a Los Bronces point.
+
+NORA: Okay. Pakistan.
+
+GUEST: This one's much worse. Reko Diq is a huge copper-gold project in Balochistan. Barrick owns half. The other half is the Pakistani federal government and the province.
+
+MAC: What happened?
+
+GUEST: An attack on December fourth. Northern Miner reports eight workers killed. Four employees, four contractors. On the eighteenth, Barrick put out a statement saying that, as operator, it has issued a notice of force majeure to its partners under the joint venture agreement. All operations remain suspended.
+
+NORA: Any timeline?
+
+GUEST: None. No restart date in the statement.
+
+MAC: And this wasn't going smoothly before.
+
+GUEST: No. Barrick slowed the project back in March. And there's been separatist violence in that province for years.
+
+NORA: So one of the biggest undeveloped copper projects in the world is basically on hold.
+
+GUEST: For now. And you can't really model when it comes back. It depends on security, not engineering.
+
+MAC: Do we know what Barrick's stock did?
+
+NORA: No, we don't have a clean number. Trading Economics mentioned the force majeure in its T-S-X preview this morning. That's all.
+
+MAC: Okay. Big picture. Two copper supply problems in one weekend. Neither one is about the rock.
+
+GUEST: Exactly. One's water, one's security. And that's most of the risk in mining, honestly. The geology is usually the bit you understand best.
+
+NORA: Couple of quick ones. Gold. About thirty-six twenty-seven, down again. On track for its worst year since twenty-thirteen.
+
+MAC: That's still a lot of money per ounce.
+
+NORA: It is. Margins are still fine for most producers. But when the price falls and costs keep rising, the equity gets hit twice. We did that on the sixteenth.
+
+MAC: Uranium deal?
+
+NORA: Sprott and Yellow Cake, still talks, no firm offer. Panmure says the offer still implies about a sixteen percent discount to Yellow Cake's N-A-V. And there's a U.K. deadline of January fifteenth for a firm offer.
+
+MAC: So, a premium that's still a discount. Like we talked about Saturday.
+
+NORA: Right. And smelters. The fight over next year's treatment charges is still going. Reports say Antofagasta asked for about minus two hundred dollars a tonne, and C-R-U expects somewhere between minus fifty and minus a hundred.
+
+MAC: Minus. So the smelter pays the miner.
+
+NORA: Still. Which is why a mine going down in Chile makes the smelters even more nervous. Less concentrate around.
+
+MAC: Freeport?
+
+NORA: Nothing new. Cerro Verde, nothing new since Sunday.
+
+[CLASSROOM]
+
+MAC: Classroom. Force majeure. JJ, you're going to hear this phrase a lot.
+
+NORA: Okay. Plain version. Force majeure is a clause in a contract. It says if something big happens that you couldn't control and couldn't reasonably prevent, you're excused from doing what you promised. For as long as it lasts.
+
+MAC: Like what?
+
+NORA: Wars, attacks, natural disasters, sometimes strikes, sometimes government orders. Every contract has its own list. That list is the whole game.
+
+GUEST: And it's not a magic word. You have to give notice, usually quickly. That's what Barrick's statement says they did. "Timely issued a notice." The word timely is there for the lawyers.
+
+MAC: So what does it actually do for Barrick?
+
+GUEST: We don't know the details of their agreement, so I'll speak generally. Usually it pauses obligations. Deadlines, spending commitments, delivery schedules. It stops the clock so nobody's in breach.
+
+NORA: It doesn't make anyone whole, though.
+
+GUEST: No. Nobody gets paid for the lost time. That's what insurance is for, if you've got it.
+
+MAC: Okay. Same idea at Ridley Island, right?
+
+NORA: Could be. A long strike is one of the classic force majeure triggers, if the contract lists it. We don't know if anyone at Ridley used it. And Los Bronces is different. That's a regulator ordering a stop. Whether that counts depends on the contract, and on whether you caused it.
+
+GUEST: Which is the key bit. If it was your own pond that overflowed, a buyer might well argue that's your problem, not an act of God.
+
+MAC: Okay. Now the model. JJ, this is where it's yours.
+
+NORA: Right. In your Cerro Verde model, there's a throughput line. Tonnes per day times days per year. Most people just type three sixty-five.
+
+GUEST: Or three sixty-five times an availability factor. Mills don't run every hour. Maintenance, breakdowns.
+
+NORA: Right. So add one more line. Downtime days. Unplanned. Default it to zero in the base case. Then you can flex it.
+
+MAC: Why not just lower the availability?
+
+NORA: Because it's a different question. Availability is how well you run the plant. Downtime is the world stopping you. Strikes, blockades, a regulator. Keeping them separate means someone can see exactly what you assumed.
+
+GUEST: And in Peru that's not hypothetical. Road blockades have hit mines there before. The ore has to get to port somehow.
+
+NORA: Now. What does a ten-day stop do to N-A-V?
+
+MAC: I'm guessing not much.
+
+NORA: Not much. Ten days is about two point seven percent of one year's output. In a mine plan that runs to twenty-fifty-three, that's tiny. And a lot of it isn't even lost. It's just later.
+
+GUEST: Deferred, not destroyed. The ore's still in the ground.
+
+NORA: Right. You lose a little to discounting. That's it. So a short stop is an earnings story, a quarter's story. Not a value story.
+
+MAC: So when does it become a value story?
+
+NORA: When it changes what people think about the country. That's Reko Diq. You can't model that with downtime days, because nobody knows the number. So it goes into the discount rate. Or into the P-over-N-A-V multiple the market's willing to pay.
+
+MAC: Which is the Peru discount we talked about Sunday.
+
+NORA: Same idea. A safer place gets a lower discount rate, a riskier place a higher one. Run your Cerro Verde N-A-V at a few discount rates and look how much it moves. Then compare that to a ten-day stop. The discount rate swamps it.
+
+GUEST: Every time. A shutdown makes the headlines. The discount rate is what actually moves value.
+
+MAC: So, the rule?
+
+NORA: Short stop, put it in the volumes. Lasting fear about a place, put it in the discount rate. And don't count it twice.
+
+MAC: Good. That's one people mess up.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say an M-D walks over. "Copper client wants to know what Los Bronces means for them. And can you do a page on country risk." What do you build?
+
+NORA: Page one, a downtime grid. Days down across the top. Ten, thirty, sixty, ninety. Copper price down the side. Each cell is lost pounds and lost EBITDA for the year.
+
+MAC: And for a big mine, how do you get lost pounds?
+
+NORA: Tonnes per day, times grade, times recovery, times days down. The formula we did back on the eleventh. Then net it through the smelter terms.
+
+GUEST: And note whether it's the leach side or the mill side that stopped. At Los Bronces, the problem was the cathode plant. Those pounds come off a different line.
+
+MAC: Page two?
+
+NORA: Country risk. A table of the client's mines by country. Then N-A-V at a few discount rates, say eight, ten and twelve percent. So the M-D can see where the value really sits.
+
+MAC: And page three, if you're keen?
+
+NORA: Precedents. Mines that got shut down by a regulator or by violence. How long they were down, and what the stock did. That tells the client what the market usually does, which is often overreact on day one.
+
+MAC: And for AltaGas, if you were on the energy side?
+
+NORA: A volumes bridge. What Ridley Island should have shipped at eighty-five thousand a day, versus the thirty to forty it was running. Multiply by a margin assumption. That's your guess at what the strike cost. Then check it against the guidance they just kept.
+
+MAC: Good. That's a real Monday-morning ask.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker.
+
+MAC: Rates. U.S. ten-year back above five. Odds of a January Fed hike around eighty-four percent. P-C-E and the Bank of Canada's summary on Wednesday.
+
+NORA: Heavy oil. Still no W-C-S print since the third. Venezuela wants about a quarter million more barrels a day by the end of next year. Slow-burn competition on the Gulf.
+
+MAC: Copper. Los Bronces down ten days, copper up to about five forty-two. Reko Diq under force majeure. Anglo-Teck still waiting on China.
+
+NORA: Consolidation. Tidewater done. Saturn still not confirmed. Advantage January seventh, Greenfire January twelfth.
+
+MAC: Oil price. Brent back above ninety on Houthi attacks on Saudi, including Jazan. OPEC's share at a record low. That's the floor problem when the war ends.
+
+NORA: A-I. Alphabet and Oracle up premarket. Chips lagging on export controls.
+
+MAC: Streams and gold. Gold heading for its worst year since twenty-thirteen. Sprott and Yellow Cake still talking, deadline January fifteenth.
+
+NORA: Freeport. Nothing new.
+
+MAC: West Coast. Ridley Island strike over, six-year deal. B.C. opens the door to gas-fired power.
+
+NORA: And watch this week: P-C-E Wednesday, the Bank of Canada summary Wednesday afternoon, the January tariff deadline, and whether Jazan's damage is real.
+
+[SIGN-OFF]
+
+MAC: That's Monday. If someone asks about Los Bronces, say "ten days is a quarter story, not a value story. Pakistan is the value story."
+
+NORA: And keep downtime and discount rate in separate cells.
+
+GUEST: And check the pond levels.
+
+MAC: See you tomorrow, JJ.

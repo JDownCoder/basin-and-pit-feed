@@ -1,0 +1,449 @@
+[Basin & Pit. Monday, December 14, 2026. Episode five. News cutoff about 7:03 a.m. Mountain, Monday.]
+
+MAC: Good morning, JJ. Monday, December fourteenth. Basin and Pit, I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Okay, so three things today. Canadian inflation came out this morning and it was a lot softer than anyone thought. Like, a lot. Dev's coming on to tell us if the Bank of Canada just lost its reason to keep hiking.
+
+NORA: Then oil. Iran says four tankers are on fire in the Strait of Hormuz. And oil's up, what, one percent?
+
+MAC: About one percent. Which tells you something. And then Greenfire's founder put out a long letter saying Strathcona's buying the company too cheap. We'll go through his math.
+
+NORA: And in the Pit, copper keeps falling, and I'm going to teach you why a falling copper price hits a mine's revenue twice. Which matters for your Cerro Verde model.
+
+MAC: Tape first.
+
+[THE TAPE]
+
+NORA: Okay. The big one first. Statistics Canada, eight-thirty Eastern this morning. November inflation, two point four percent.
+
+MAC: Versus?
+
+NORA: Versus about two point six expected. And October was three point one. So that's seven tenths in one month.
+
+MAC: That's a big drop.
+
+NORA: It's a big drop. Prices actually fell six tenths of a percent in the month. StatCan says that's the biggest monthly drop since December twenty-twenty-two.
+
+MAC: And that's gas.
+
+NORA: Mostly gas. Gasoline fell almost fourteen percent in one month. Biggest monthly drop since April twenty-twenty. StatCan pins it on refineries in North America running harder.
+
+MAC: Which, by the way, lines up with something else StatCan put out this morning. Factory sales for October hit a record. And refined products were the biggest piece, a record twelve billion dollars. So refineries were busy.
+
+NORA: Right. Okay, and the part that matters more. Take gasoline out and inflation's two percent. Down from two point two.
+
+MAC: Wait, so on the stuff that isn't gas, it's right at target.
+
+NORA: Right at target. And core looks even softer. Trading Economics has the Bank's trimmed-mean measure at one point seven. That's not on StatCan's summary page, and we couldn't find a second source, so treat it as reported.
+
+MAC: Yesterday we told you RBC thought core would go up. To about two point one.
+
+NORA: Yeah. It went the other way. If that one point seven holds, RBC missed by a lot.
+
+MAC: We'll come back to that with Dev. Markets.
+
+NORA: Friday, quickly. S&P closed about seven thousand sixty-six, up a quarter percent, but down about three percent on the week. Nasdaq up about one percent Friday. T-S-X about thirty-four seven, down a little.
+
+MAC: This morning?
+
+NORA: U.S. futures up a bit. Dow futures up about half a percent, S&P about four tenths. Japan had a good night. Nikkei up about two percent. And their big business survey, the Tankan, reportedly has large manufacturers the most confident since nineteen ninety-one.
+
+MAC: Since ninety-one. Huh.
+
+NORA: AI demand, apparently. Which is funny, because the AI names in the U.S. are soft again this morning. Nvidia, Broadcom, Meta. Oracle and Micron both report this week.
+
+MAC: Rates.
+
+NORA: U.S. ten-year around four point eight seven. Canada two-year around three point one two. I don't have a clean read on how it moved on the C-P-I.
+
+MAC: Loonie?
+
+NORA: About sixty-nine and a half cents U.S. And that's the weakest since February twenty-twenty-five.
+
+MAC: Oil.
+
+NORA: Brent about eighty-five and a half, W-T-I about seventy-eight. Both up about one percent this morning. That's after both dropped about six percent Friday to the lowest since August.
+
+MAC: W-C-S, Friday, twenty-two forty under. No new number since.
+
+NORA: Gas. Henry Hub down about three and a half percent this morning, around three eighty-three. Last week it hit a ten-month high. And sorry, I don't have an AECO number this morning.
+
+MAC: Metals?
+
+NORA: Gold about thirty-seven hundred, down half a percent. Copper down again, a percent or two. We'll get to copper.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane.
+
+NORA: G-20 starts today at Trump's Doral resort near Miami. Monday and Tuesday. Today's sessions are on economic imbalances and energy supply chains. Tomorrow's AI.
+
+MAC: Carney's there.
+
+NORA: Carney's there. But reportedly there's no one-on-one with Trump on the schedule. And Rubio said last week he doesn't expect a trade deal at the summit. Hopefully, his word, early next year.
+
+MAC: So, nothing this week.
+
+NORA: Probably nothing this week. Carney's line was, "Nothing's agreed until everything's agreed." Dominic LeBlanc and Canada's chief negotiator are in Miami anyway. So, there's people in the room.
+
+MAC: And Xi.
+
+NORA: And Xi. Trump's hosting him for a small dinner Tuesday night. A senior U.S. official called it "fairly unscripted." They're expected to talk about extending the trade truce, which runs out January tenth.
+
+MAC: Rare earths?
+
+NORA: Rare earths are on the list. Chip export limits are the sore spot. Trump said last week, "We'll extend it, yeah." So the market's kind of assuming it gets rolled.
+
+MAC: Who's not there?
+
+NORA: Putin's sending his foreign minister. South Africa's president got barred. And the Saudi crown prince is skipping it because of Houthi attacks at home.
+
+MAC: Which we'll get to in the oil segment.
+
+NORA: One more Canadian item. Ottawa says there was unauthorized activity on federal networks by people who appear to have used AI tools. The defence minister says they can't say who. And a separate one from last week, immigration says data for eighteen thousand access-card holders was compromised.
+
+MAC: That's ugly. Okay. The Patch.
+
+[THE PATCH: INFLATION AND RATES, WITH DEV]
+
+MAC: Actually, inflation first, because it moves everything in the Patch. Dev's on from Toronto. Dev, morning.
+
+DEV: Morning, guys. Morning, JJ. Good day to have me.
+
+NORA: Was it a surprise?
+
+DEV: Two-tenths below consensus isn't nothing. But the shape is what got me. Everyone knew gas would pull headline down. What they didn't expect is the stuff underneath being soft too. Ex-gas at two. Trimmed mean, if that one point seven is right, the lowest in over six years.
+
+MAC: So remind JJ where we are. The Bank hiked last week.
+
+DEV: Hiked Wednesday, twenty-five basis points, to two point seven five. Second hike in a row. And Macklem said he's in the "neutral zone." Not restrictive, not stimulative.
+
+NORA: And everyone thought January was a pause anyway.
+
+DEV: Most economists did, yeah. This makes the pause a lot easier. Honestly, I think today kills January. That's my view, not a market number. I don't have updated odds this morning.
+
+MAC: Okay, but then why's the loonie weak? If the Bank's done, shouldn't that, wait, no. That's the point. Lower rates here, weaker loonie.
+
+DEV: You got there. The loonie trades on the gap between our rates and the U.S. The Fed hiked last week too and its dots say more in twenty-twenty-seven. If the Bank of Canada stops and the Fed keeps going, that gap widens, and money goes south. So, sixty-nine and a half cents.
+
+NORA: And the timing? Did it drop on the number?
+
+DEV: I can't tell you that from what we've got. It's weak, and it's been weak.
+
+MAC: So for the patch. Weak loonie, what's that worth?
+
+DEV: For a producer it's good. You sell oil in U.S. dollars, you pay staff and royalties in Canadian. Every cent down on the loonie is margin. For anyone who borrowed in U.S. dollars, less good.
+
+MAC: And for the two-year at three point one?
+
+DEV: Cheaper money for anyone funding in Canada. It helps the pipeline and utility names. They trade like bonds. Remember Friday, the pipes held up when oil got smoked.
+
+NORA: Enbridge down about one percent, TC about two, Pembina three. Versus the big oil names down five, six.
+
+DEV: Right. And a softer rate path helps them on the way back up.
+
+MAC: One thing I'd push back on. Air fares up twenty-six percent. Jet fuel. Oil's still in this.
+
+DEV: Fair. StatCan said exactly that. Jet fuel and fewer seats. If Hormuz flares up properly, gas comes back and the headline comes back. That's the risk to my call.
+
+NORA: Which is the next story. Thanks, Dev.
+
+DEV: Cheers. Bye, JJ.
+
+[THE PATCH: OIL]
+
+MAC: Okay. Overnight, Iran's navy says four tankers are on fire in the eastern Strait of Hormuz. It blames naval mines. One of them had its transponder off, they say.
+
+NORA: And Iran says the strait is "mined and closed" to ships breaking its rules.
+
+MAC: U.S. Central Command disputes Iran's version. Reuters doesn't spell out exactly how. So, contested.
+
+NORA: Plus the Houthis said they ran five operations on Saudi targets Saturday. Including Jeddah port and a pumping station on Saudi Arabia's East-West pipeline.
+
+MAC: Which is the pipeline that's supposed to get oil around Hormuz.
+
+NORA: Right, the bypass.
+
+MAC: So, tankers burning, the bypass under attack. And oil's up one percent. As of early this morning, Reuters had Brent eighty-five sixty-eight, W-T-I seventy-seven ninety-one.
+
+NORA: That's nothing.
+
+MAC: It's nothing. One analyst told Reuters the market's "largely digested last week's news." And there's a great Reuters column out this morning from Ron Bousso that explains it. The supply is down. But nobody cares.
+
+NORA: Okay, give me the numbers.
+
+MAC: Crude through Hormuz has been about ten million barrels a day since September. Before the war, about thirteen and a half. That's Kpler, ship tracking. November was eleven point eight. December so far, ten and a half.
+
+NORA: So December's worse.
+
+MAC: Worse. And at least four tankers were hit in December even before this weekend. And freight, the cost to ship a barrel out of the Gulf, is up ten times this year. Over thirty dollars a barrel.
+
+NORA: Thirty bucks to move a barrel?
+
+MAC: Over thirty. And look what Saudi Aramco did. It cut its January price for Arab Light into Asia to eight dollars under the regional benchmark. Bousso says that's the lowest since at least two-thousand-three.
+
+NORA: So they're cutting price to keep buyers.
+
+MAC: Yeah. If you're Aramco and your customer pays thirty dollars to ship the barrel, you eat some of it, or they go buy somewhere else. Which means the prices you see on the screen overstate what Gulf producers actually get.
+
+NORA: And OPEC's report came out this morning too.
+
+MAC: It did. OPEC trimmed its demand growth for this year to just over a hundred thousand barrels a day. From two hundred thousand. And it kept twenty-seven growth at two point six million.
+
+NORA: Two point six million? That's a big rebound.
+
+MAC: Huge. And it's the outlier. In the same report OPEC cites the U.S. E-I-A seeing demand actually shrinking this year by two point three million, and the I-E-A by two point seven.
+
+NORA: So OPEC thinks demand grew a bit, everyone else thinks it shrank by over two million.
+
+MAC: And the I-E-A says the surplus next year could be over two and a half million a day. Even after cutting it by more than a third.
+
+NORA: Okay so, Canada.
+
+MAC: Couple of things. First, flat price. Brent at eighty-five is not a disaster for anyone here. Suncor's twenty-seven plan was built on seventy-five Brent. So there's cushion.
+
+NORA: And second?
+
+MAC: Second is the freight. Remember Goldman on Friday, tanker rates more than double normal through twenty-twenty-seven. And Wood Mackenzie saying the W-C-S discount stays wide. A lot of Canadian heavy now leaves on tankers off the West Coast through Trans Mountain. Expensive ships widen the discount. So W-C-S at twenty-two under isn't just pipe. It's boats.
+
+NORA: That's your view?
+
+MAC: That's my view, yeah. I haven't seen anyone pin a number on it.
+
+NORA: And the Saudis cutting price?
+
+MAC: That's the one I'd watch. If Saudi's chasing market share in Asia, that's heavy-sour competition for our barrels on the West Coast. Not good for the discount either.
+
+NORA: Okay, and quickly, the stocks Friday, because we said it Sunday. Big oil names down five to six percent. Baytex about seven. Tourmaline only about two, Peyto about three.
+
+MAC: Gas names held. Pipes held. Oil small caps got smoked.
+
+[THE PATCH: GREENFIRE]
+
+MAC: Okay. Greenfire. We flagged on Saturday that the founder was against the deal. He's now put out a full letter. Robert Logan, founder, ex-C-E-O, still a shareholder. Headline: "Strathcona is Acquiring Greenfire on the Cheap."
+
+NORA: Remind JJ of the deal.
+
+MAC: Strathcona buys Greenfire. Roughly two point seven to two point nine billion including debt. You get about eleven dollars cash per share, or a quarter of a Strathcona share.
+
+NORA: And who controls what.
+
+MAC: Waterous Energy Fund. It controls both sides. And it's rolling its Greenfire stake into Strathcona shares.
+
+NORA: Which is the whole problem.
+
+MAC: Which is the whole problem. Logan's points. One, there was no market check. Nobody went out and asked if another buyer would pay more. That's from the companies' own circular.
+
+NORA: Two?
+
+MAC: Two, the two options aren't equal. If you take the Strathcona shares, he says, you get two dollars less per share than the cash. He calls the structure "coercive."
+
+NORA: Because you're picking between less money now or less money later.
+
+MAC: Kind of, yeah. Three, the reserve report behind all this, the year-end twenty-twenty-five one, uses a price deck of about fifty-nine bucks U.S. He thinks that's stale.
+
+NORA: Hang on. Fifty-nine. W-T-I's seventy-eight right now.
+
+MAC: Well, his point exactly. Four, growth. Greenfire's main plant, Hangingstone Expansion, did about ninety-seven hundred barrels a day in the third quarter. It's shown it can do thirty-five thousand.
+
+NORA: So it's running at like a quarter.
+
+MAC: Roughly. He says there are well pairs already drilled and waiting. Hook them up and he reckons that plant gets to about twenty-six thousand barrels a day, gross. And he says Greenfire's sitting on about two point eight billion of tax pools.
+
+NORA: Which Strathcona gets to use.
+
+MAC: Which Strathcona gets to use. And then the comp. Cenovus just paid about five point seven billion for Athabasca, at around forty-five thousand barrels a day.
+
+NORA: So Logan's saying, look what Cenovus paid for a bigger version of us, and look at all the growth you're getting for free.
+
+MAC: That's the pitch. Now. Caveat. His own release says the information on Greenfire, Athabasca and Cenovus hasn't been independently verified. He's a seller who wants more. Read it like that.
+
+NORA: But the governance points are real.
+
+MAC: The governance points are real. No market check, same controlling owner on both sides. That's why the vote matters. January twelfth. And the question is whether there's a majority-of-the-minority vote, which we talked about Saturday.
+
+NORA: Yeah, where only the shareholders who aren't Waterous get counted.
+
+MAC: Right. If there is one, Logan and the other small holders have real leverage. Watch for a bump in the ratio.
+
+[THE PATCH: QUICK HITS]
+
+NORA: Quick hits?
+
+MAC: Yep. Tidewater votes today. Nine a.m. Calgary. That's after we recorded, so no result. Tidewater Midstream buying in Tidewater Renewables at point eight eight of a share. The proxy advisers back it. Close around Friday.
+
+NORA: Next.
+
+MAC: Baker Hughes is selling its subsea pressure business to Expro. Three and a half billion U.S. And JJ, this one's worth a look, because only about one point nine billion is cash.
+
+NORA: What's the rest?
+
+MAC: Three hundred fifty million of preferred shares. And about a billion two of Expro stock. So Baker Hughes ends up owning forty-seven percent of the combined company.
+
+NORA: So it's selling, but not leaving.
+
+MAC: Right. That's how you get a deal done when the buyer can't fund it all in cash. Give the seller paper, let them ride the synergies. They're saying about a hundred fifty million a year. Close isn't till second half of twenty-twenty-seven.
+
+NORA: Last one.
+
+MAC: Tenaz Energy. Calgary company, gas in the Dutch North Sea. Bumped its credit line to three hundred million from two-fifty, all undrawn. New sidetrack well tested about thirty-five million cubic feet a day gross. They say it pays out in about three months at spot European gas prices.
+
+NORA: Three months?
+
+MAC: Three months. European gas is a nice business right now. Budget still to come.
+
+[THE PIT]
+
+NORA: Okay, the Pit. Copper. It's falling, and the reasons are all in China.
+
+MAC: How much?
+
+NORA: COMEX copper closed Friday about five forty-nine a pound. It's down again this morning, a percent or two depending on the feed. One feed has it down about twelve percent over the past month. Treat the exact level as rough this morning, the numbers I've got don't line up perfectly.
+
+MAC: And London?
+
+NORA: On the London Metal Exchange it fell fifteen percent in November. Last Thursday it was around twelve thousand one hundred a tonne.
+
+MAC: So why?
+
+NORA: Three signals, and I want to teach you how to read them. First, Shanghai inventories. The Shanghai Futures Exchange, the big Chinese copper market, has warehouses. Reported stocks there went up over a third in one week. To about forty thousand tonnes.
+
+MAC: Which means nobody's taking it.
+
+NORA: It means copper's piling up instead of going into factories. When Chinese buyers want metal, stocks drain. When they don't, it sits.
+
+MAC: Second?
+
+NORA: Second, the Yangshan premium. Yangshan's the port near Shanghai. The premium is what Chinese importers pay above the London price to get copper delivered there. It's the best real-time read on Chinese import demand.
+
+MAC: And it's?
+
+NORA: Four hundred twenty dollars a tonne. Down from a record five hundred last month. But look at this. Three months ago it was eighty.
+
+MAC: Wait. So it's still way up from three months ago.
+
+NORA: Way up. So China was screaming for metal in the fall, and it's cooling off now. Cooling, not collapsing.
+
+MAC: Okay, third.
+
+NORA: Third, the smelters. Reportedly Chinese smelters have proposed cutting output. And remember Codelco's chair, last week. Up to eight hundred million of cash losses at its smelters this year.
+
+MAC: Because the fees are terrible.
+
+NORA: Because treatment charges are negative. We taught this last Friday. There's too much smelting and not enough concentrate. So smelters lose money, and eventually they cut.
+
+MAC: And if the smelters cut, that's less refined copper. Which should help price.
+
+NORA: Eventually, yeah. But it also means fewer buyers for concentrate. So for a miner like Cerro Verde selling concentrate, it's mixed.
+
+MAC: Gold and silver.
+
+NORA: Gold ended Friday about thirty-seven thirty, up about one percent. Down about half a percent this morning. Silver about forty-three eighty Friday. And Shanghai silver closed almost ten percent above the Western price.
+
+MAC: Ten percent? That's a big gap.
+
+NORA: Huge. That's China paying up for physical silver. Arbitrage should close it, so watch it.
+
+MAC: Anything else?
+
+NORA: A couple of quick ones. Fortescue, the Australian iron ore miner, sold its first Panda bond. That's a bond in Chinese yuan, sold in China. Four hundred fifty million U.S. worth, at two and a half percent.
+
+MAC: Two and a half? That's cheap.
+
+NORA: Very cheap. If you sell to China anyway, borrowing in yuan is a natural hedge and cheaper. Expect other miners to look at it.
+
+MAC: Aquitaine?
+
+NORA: Aquitaine Metals. The French gold IPO we flagged. Launched last week, about a hundred million Canadian. No pricing yet. And no news on Anglo-Teck, or on Freeport. We looked.
+
+MAC: You always look.
+
+NORA: Every day.
+
+[CLASSROOM: PROVISIONAL PRICING]
+
+NORA: Okay, classroom. I said copper falling hits a mine's revenue twice. This is provisional pricing.
+
+MAC: I'll be the dumb one. A mine sells copper, it gets paid the price. Done.
+
+NORA: Not for concentrate. When Cerro Verde ships concentrate to a smelter, the final price isn't set the day it ships. The contract usually says the price is the average over some later period. Often a month, a few months after it ships.
+
+MAC: Why?
+
+NORA: Partly shipping time. It takes weeks to get to Asia. And partly convention. The smelter pays you mostly up front, then settles the rest once the final price is known.
+
+MAC: Okay. So at quarter end, some shipments have left but aren't priced yet.
+
+NORA: Exactly. And accountants make you value those open shipments at the forward price on the last day of the quarter. Then next quarter, when the final price comes in, you book the difference.
+
+MAC: So if copper drops between quarter end and final pricing.
+
+NORA: You take a negative adjustment on last quarter's sales. That shows up in this quarter's revenue. So in a falling month, you get hit twice. Lower price on this quarter's sales, and a giveback on last quarter's.
+
+MAC: And the reverse in a rally.
+
+NORA: Right. Free money on the way up. Freeport shows these as provisional pricing adjustments in its results, and it tells you how many pounds were still open at quarter end.
+
+MAC: So in his model.
+
+NORA: In your Cerro Verde model, JJ. You probably have one copper price per quarter times payable pounds. That's fine for the long run. But for a near-term quarter, add a line. Open pounds at last quarter end, times the change in copper since then. That's your adjustment.
+
+MAC: And with copper down about twelve percent in a month, on the one feed, that line's negative for Q4.
+
+NORA: If it holds through December, yeah. Not a guess at Freeport's number. Just the direction.
+
+MAC: And it washes out over the life of mine.
+
+NORA: Totally. It's a timing thing. It doesn't move N-A-V much. But it moves the quarter, and the quarter moves the stock on earnings day. And the M-D will ask why revenue missed when volumes were fine. That's your answer.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Today, you're on the Greenfire special committee's adviser team. Not the buyer.
+
+NORA: Oh, fun. What do they ask for?
+
+MAC: First, premiums paid. What the eleven dollars is over the price one day, one week, one month before the announcement. Versus what other Canadian oil deals paid.
+
+NORA: Second?
+
+MAC: A contribution analysis. What does Greenfire put into the combined company, production, cash flow, reserves, against the share of the company its holders end up with at a quarter of a share each.
+
+NORA: And the comps.
+
+MAC: Precedents on a per-flowing-barrel basis. Athabasca's on there. My math, five point seven billion over forty-five thousand barrels a day, about a hundred twenty-five thousand per flowing barrel. Then Greenfire at the deal price, on current production. And a second version on what Logan says it could make.
+
+NORA: And the price deck.
+
+MAC: A NAV sensitivity. Run it at fifty-nine, which is what he says the reserve report used, and at today's strip. If the gap is big, that's the special committee's problem to explain.
+
+NORA: That's a good one. That's a real one.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker.
+
+MAC: Rates. November C-P-I two point four, ex-gas two, trimmed mean reported one point seven. January hike looks much less likely, in our view. Next decision, January twenty-seventh. Next C-P-I, January eighteenth.
+
+NORA: Heavy oil. W-C-S twenty-two forty under. Freight's the new piece. Gulf freight over thirty dollars a barrel, and Saudi cutting price into Asia.
+
+MAC: Copper. Shanghai stocks up a third in a week, Yangshan premium down to four-twenty. Chinese smelters talking cuts. Anglo-Teck, still nothing from China.
+
+NORA: Consolidation. Logan's letter against Strathcona-Greenfire. Vote January twelfth. Tidewater vote today. Baker Hughes takes paper from Expro.
+
+MAC: Oil price. Four tankers on fire per Iran, Brent up only about one percent. OPEC's still way more bullish on demand than the I-E-A.
+
+NORA: AI. Oracle and Micron report this week. Texas regulators Thursday.
+
+MAC: Streams and financing. Fortescue's Panda bond. Aquitaine pricing still to come.
+
+NORA: Freeport. Nothing new. Provisional pricing goes negative if copper stays here.
+
+MAC: And the week. Tomorrow, U.S. producer prices, and Trump and Xi have dinner. Wednesday, U.S. retail sales and oil inventories. Thursday, the European Central Bank and the Bank of England. Friday, the Bank of Japan, Canadian retail, and Saturn and Tidewater close their deals.
+
+[SIGN-OFF]
+
+NORA: That's Monday. Go ask someone on the floor what core inflation did this morning, and watch them pretend they knew.
+
+MAC: See you tomorrow, JJ.

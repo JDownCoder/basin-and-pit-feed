@@ -1,0 +1,465 @@
+[Basin & Pit. Wednesday, December 23, 2026. Episode fourteen. News cutoff about 8:03 a.m. Mountain, Wednesday.]
+
+MAC: Good morning, JJ. Wednesday, December twenty-third. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Big data morning, so the Tape runs a bit long. U.S. inflation came in a touch hot. Growth's still strong. And Canada's economy was basically carried by the oil sands in October.
+
+NORA: Oil's giving back yesterday's jump, because Trump says there's no immediate plan to hit Iran.
+
+MAC: In the Pit, Los Bronces got a lot worse. Anglo's C-E-O flew to Chile to apologize, and prosecutors want to question him as a suspect.
+
+NORA: And China's threatening rare earths over that chip bill. Our mining engineer friend is back for Los Bronces.
+
+MAC: Classroom is when a mine shutdown stops being a timing problem and starts being a value problem. Let's go.
+
+[THE TAPE]
+
+NORA: Okay, the numbers that came out this morning at eight-thirty Eastern. P-C-E first. That's the inflation gauge the Fed actually targets.
+
+MAC: Go.
+
+NORA: Headline P-C-E up a tenth on the month, three point eight percent on the year. Consensus was three point seven.
+
+MAC: And core?
+
+NORA: Core up two tenths on the month, which was the forecast. Three point four on the year, up from three point three. Yahoo says that's the highest since November twenty-twenty-three.
+
+MAC: So the month was fine and the year was bad.
+
+NORA: Kind of, yeah. The monthly pace isn't scary. The annual number keeps creeping. Depends who you ask on the consensus for core, too. Some polls had three point three, some had three point four.
+
+MAC: So it's either a small miss or in line.
+
+NORA: Pretty much. Then G-D-P. Third read on the third quarter, four point three percent annualized. Unchanged.
+
+MAC: Four point three. That's a hot economy.
+
+NORA: It is. Then the stuff that wasn't hot. Durable goods orders in November fell about one and a half percent. The forecast was down about half a percent.
+
+MAC: So business spending's soft.
+
+NORA: Business equipment orders fell too. And yesterday, Conference Board consumer confidence dropped about ten points to ninety-two. Way below every forecast.
+
+MAC: Wait, so G-D-P is four percent and consumers are depressed?
+
+NORA: G-D-P is looking back to the summer. Confidence is how people feel now. Jobs worries, mostly.
+
+MAC: And claims?
+
+NORA: Out today because of the holiday. A hundred and eighty-one thousand, unchanged. Still really low. Reuters flagged that cyberattacks on unemployment systems in a bunch of states might be messing with the data.
+
+MAC: Of course they are.
+
+NORA: So the Fed read. CME FedWatch was about eighty-three percent for a January hike this morning. March about sixty.
+
+MAC: Nothing in that data changes January.
+
+NORA: No. Ten-year Treasury closed Tuesday about five point oh two, and it's a hair higher after the data.
+
+MAC: Stocks.
+
+NORA: Tuesday was the chip day we talked about. Nasdaq down about one percent to about twenty-four seven fifty. S&P down four tenths, about seventy-three eighteen. Dow basically flat, just under forty-nine eight hundred.
+
+MAC: How bad were the chips?
+
+NORA: The Philly semiconductor index fell about four and a half percent. Nvidia down about four and a half. And S&P Global cut Nvidia's credit rating a notch, from double-A to double-A minus. They cited possible export-control violations and the investigations.
+
+MAC: Huh. A credit downgrade on the A-I bellwether.
+
+NORA: Still a great rating. But it's a governance flag, and that's new.
+
+MAC: TSX?
+
+NORA: Flat. Down four points to about thirty-four nine fifty-two. It poked above thirty-five thousand during the day. Energy was up, tech and materials dragged. Teck down about six percent again.
+
+MAC: Again. We'll get to why.
+
+NORA: Futures this morning are mixed and close to flat. Dow a little up, Nasdaq a little down. Chips still lagging.
+
+MAC: Canada?
+
+NORA: StatCan's October G-D-P was up two tenths, which was the forecast. September was down three tenths. But the early read for November is down a tenth.
+
+MAC: So we bounced and then slipped again.
+
+NORA: Right. And I'm saving the inside of that number for you, because it's an oil sands story.
+
+MAC: Thank you.
+
+NORA: Loonie about sixty-nine and a half cents. U.S.-Canada about one forty-three and change. Canada ten-year closed Tuesday about three seventy-three.
+
+MAC: And the Bank of Canada?
+
+NORA: Its summary of deliberations comes out at one-thirty Eastern. That's after we're done, so we'll cover it tomorrow.
+
+MAC: Metals?
+
+NORA: Gold about thirty-six hundred. Reuters says it's down more than sixteen percent this year. That's on pace for the worst year since twenty-thirteen. Silver about forty-one.
+
+MAC: Copper?
+
+NORA: L-M-E three-month official on Tuesday was about eleven nine ten. COMEX about five forty-three a pound this morning. Basically flat. More on that in the Pit.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane.
+
+NORA: First, the chip bill. Trump was asked if he'll sign it. He said, quote, "We'll see."
+
+MAC: That's not a yes.
+
+NORA: No. And Congress is out, so if he just doesn't sign it, it can die without a formal veto. Then Reuters, this morning, says China's weighing bigger rare earth export curbs, maybe a full ban, if it goes ahead.
+
+MAC: That's your stuff.
+
+NORA: It's my stuff. I'll do it properly in the Pit. Short version, rare earth stocks went up and chip stocks went down.
+
+MAC: Second.
+
+NORA: Iran. Trump met Israel's new prime minister, Eisenkot, at Mar-a-Lago. Afterwards he said there's no immediate plan to attack Iran.
+
+MAC: And oil heard that.
+
+NORA: Oil heard that. Third, Ukraine. Russia's first forty-eight-hour pause starts tonight at one minute past midnight Moscow time. That's this afternoon, our time.
+
+MAC: And before it?
+
+NORA: Russia hit Kyiv hard. Kyiv Independent had at least seven killed, early count. Zelensky did get his call with Trump. He says he expects more air defence soon.
+
+MAC: Canada-U.S.?
+
+NORA: Nothing new. The fifty percent tariff on Canadian cars and parts is still set for January first. No order signed yet. The U.S. ambassador said last week it could be pushed back if talks go well.
+
+MAC: Eight days.
+
+NORA: And one non-market one. Clint Eastwood died. He was ninety-six.
+
+MAC: Oh. Okay. That's a big one.
+
+[THE PATCH]
+
+MAC: The Patch. Oil first.
+
+NORA: Up, then down.
+
+MAC: Yeah. Tuesday, February Brent settled about ninety-three ninety. Up about three and a half percent. W-T-I about eighty-four thirty-four. Fifth straight up day for Brent.
+
+NORA: On all the Houthi and Iran claims.
+
+MAC: Right. Houthis said Jazan port, a gas plant, Aramco in Riyadh. Iran's navy says another tanker hit a mine overnight. U-K-M-T-O had a tanker hit by a projectile near Basra, and an L-N-G tanker hit off the U-A-E. Qatar's shipping company named that one.
+
+NORA: That's a lot.
+
+MAC: It is. And then oil fell anyway. Bloomberg, a bit after eight Eastern this morning. Brent down about two and a half percent, around ninety-one and a half. W-T-I around eighty-two and a third.
+
+NORA: Because of Trump.
+
+MAC: Because of one sentence from Trump. That tells you what the market's actually trading. Not tanker fires. Whether the U.S. bombs Iran again.
+
+NORA: So the burning tankers are priced?
+
+MAC: They're priced as noise. Capital Economics said this week it would probably take more escalation to get past a hundred. Gulf loadings are actually up despite the attacks.
+
+NORA: Anything else?
+
+MAC: Inventories. The American Petroleum Institute had a crude build of about two and a half million barrels last week. Forecast was a draw. Gasoline and diesel built too. Official E-I-A numbers come out after we're done.
+
+NORA: And gas?
+
+MAC: Henry Hub's around three and a half bucks. No fresh A-E-C-O print I trust. Same with W-C-S. Latest one we have is still minus twenty-two forty, from December fourteenth.
+
+NORA: Nine days, no print.
+
+MAC: Holiday week. But there's a freight number you should know. Supertanker rates. Middle East Gulf to China was about Worldscale seven hundred on Monday.
+
+NORA: Which means what, for normal people?
+
+MAC: About ten times last year's average. Peak was over fourteen hundred in October. Reuters says shipping is now about a quarter of the delivered cost on some cargoes.
+
+NORA: So when someone in Asia buys a barrel, a quarter of the bill is the boat.
+
+MAC: On some routes, yeah. Different route from ours, but freight's high everywhere. That's why I keep saying it's a W-C-S story. Every barrel that leaves Westridge on a tanker pays freight somewhere. Either the buyer eats it or the discount widens. My view, not a number anyone's printed.
+
+NORA: And Saturn's budgeting a twenty-dollar discount.
+
+MAC: Which looks fine at twenty-two forty. But that's the risk.
+
+NORA: Okay. Canada's G-D-P. You promised.
+
+MAC: So October was up two tenths. Goods up a bit over one percent. Services down two tenths. Mining, quarrying and oil and gas were up three point two percent. StatCan says that's the biggest jump since December twenty-twenty.
+
+NORA: Why?
+
+MAC: Oil sands up about six percent. Upgraders came back from turnarounds. Oil and gas extraction up four.
+
+NORA: And everything else?
+
+MAC: Retail down one point three. Wholesale down almost two.
+
+NORA: So the consumer's shrinking and the oil sands carried the month.
+
+MAC: Yep. And November's flash is down a tenth. So for the Bank of Canada, you've got a weak domestic economy with a commodity engine bolted on.
+
+NORA: Which is a weird thing to set rates for.
+
+MAC: Really weird. Your mortgage holder in Mississauga and your upgrader in Fort McMurray want different things.
+
+NORA: There was a Reuters trade piece on that too, right?
+
+MAC: Yeah, good one. First ten months of this year. The U.S. share of Canada's goods exports fell to sixty-nine percent. It was seventy-six and a half in the same stretch of twenty-twenty-four.
+
+NORA: That's a big drop.
+
+MAC: Sounds like diversification, right? But look inside. Non-U.S. exports up about seventy-four billion dollars. And gold was almost half of the increase.
+
+NORA: So it's gold prices.
+
+MAC: Gold prices, crude and canola. Not some huge new trade network. The stuff that's getting tariffed, steel, aluminum, autos, is down.
+
+NORA: So what's the banker take?
+
+MAC: My view? Diversification so far is commodities finding new buyers. That only lasts if you can physically ship them. Which is the whole case for Pacific Link and West Coast L-N-G.
+
+NORA: Which gets you to Pacific Link.
+
+MAC: There was a good column on Energy Now this week. Maureen McCall talked to Bryan Gould at Aspenleaf. His point is that expanding existing pipes, Trans Mountain, South Bow, Enbridge, looks cheaper than a new line. And producers should decide in an open season.
+
+NORA: Open season meaning?
+
+MAC: Shippers sign contracts to use the pipe. If nobody signs, nobody builds.
+
+NORA: So it's a test.
+
+MAC: It's the test. Ottawa can approve it all they want. If producers won't sign up for twenty years of tolls, the money doesn't show up. That's what I'd watch in twenty-twenty-seven.
+
+NORA: Anything looking ahead to next year?
+
+MAC: Yeah, BOE Report put out ten predictions. A few that matter to you. Ksi Lisims L-N-G gets a final investment decision. Some U.S. or international buyer comes back for Canadian upstream. Weak A-E-C-O. And at least one billion-dollar-plus Indigenous equity deal.
+
+NORA: The Indigenous equity one is a banker's dream.
+
+MAC: Totally. Somebody has to structure the loan guarantee, the stake, the distributions. That's a mandate.
+
+NORA: And L-N-G. Was there an L-N-G thing?
+
+MAC: Reuters had a piece on Asia and Europe fighting over cargoes. Even with new supply next year, Kpler sees demand up about forty million tonnes. Reuters says prices averaged about twenty bucks a million B-T-U this year.
+
+NORA: Twenty. Versus Western Canadian gas at...
+
+MAC: About a buck and a half a gigajoule this year, per the B.C. energy minister. That gap is the whole reason to build Canadian L-N-G.
+
+NORA: And after the L-N-G tanker got hit near Qatar.
+
+MAC: Every hit on a Gulf L-N-G tanker is a sales pitch for gas that doesn't go anywhere near Hormuz.
+
+NORA: Deals?
+
+MAC: Quiet. It's the twenty-third. Nothing new on Greenfire or Advantage. Votes January seventh and twelfth.
+
+[THE PIT]
+
+NORA: The Pit. And we've got our British mining engineer back, because Los Bronces is getting worse. Morning.
+
+GUEST: Morning. Not a cheerful one, I'm afraid.
+
+NORA: Remind JJ where we were.
+
+GUEST: Los Bronces is Anglo American's big copper mine in the Andes, near Santiago. Saturday, Anglo suspended it for ten days. The regulator, the S-M-A, said leach solution from the cathode plant got into a river.
+
+MAC: And Monday, President Kast wanted the maximum penalty.
+
+GUEST: Right. Since then, four things. First, Anglo's chief executive, Duncan Wanblad, flew to Chile and apologized. He said, "I want to offer my deepest apologies to the people of Chile and the people of Santiago."
+
+NORA: Okay.
+
+GUEST: Second, Chilean media report prosecutors called him in to be questioned as an imputado. That's roughly a suspect. He was due this morning, Chile time. We don't know how it went.
+
+MAC: The C-E-O. Personally.
+
+GUEST: Personally. And the State Defence Council filed a criminal complaint against the mine's general manager and its environmental manager.
+
+NORA: Third?
+
+GUEST: Third is the bad one. The regulator's head says untreated leach solution was still flowing on Monday. About ten litres a second. Anglo says it stopped on Sunday night. The regulator filed a third complaint with prosecutors, this one about possibly false information.
+
+MAC: So they're calling Anglo liars.
+
+GUEST: They're saying the numbers don't match. Anglo says "categorically" it stopped, and offered an independent expert. The regulator turned that down.
+
+NORA: And fourth?
+
+GUEST: The pond. The holding pond, Pérez Caldera, is about ninety-seven percent full. Officials told Anglo to stop sending liquid there. And the government says the pond and the discharges didn't have the right permits.
+
+MAC: Wait, slow down. What's actually in this pond?
+
+GUEST: Leach solution. You pile up crushed ore and drip dilute sulphuric acid on it. The acid dissolves the copper. The copper-rich liquid drains to ponds, then goes to a plant that makes cathode. JJ, it's the same idea as the leach line at Cerro Verde.
+
+NORA: And snow makes it worse?
+
+GUEST: Much worse. Extra snowmelt runs through the system and you get more liquid than you can handle. The minister says melt could peak in mid-January, and he can't rule out new discharges into late January.
+
+MAC: So the ten days is...
+
+GUEST: The ten days is a floor, I think. One local consultant said it's premature to talk about reopening. My view, as an engineer: you don't restart until the water balance works. And that's not happening in the middle of the melt.
+
+NORA: How big is the mine?
+
+GUEST: It made about a hundred and sixty-five thousand tonnes of copper last year. Anglo owns about half the operating company, fifty point one percent. Mitsubishi and a Codelco-Mitsui vehicle own the rest.
+
+NORA: So ten days is about four and a half thousand tonnes. My math.
+
+GUEST: Roughly. A month is closer to fourteen thousand. Not huge for the copper market. Huge for Anglo's credibility.
+
+MAC: And the stock?
+
+NORA: Anglo closed down about six percent Tuesday in London. Just under thirty-one pounds a share.
+
+MAC: And Teck down six. Again.
+
+NORA: Yeah. My read, and it's a read, not something anyone's said: Teck holders are getting Anglo shares in the merger. So Anglo's problems are Teck's problems now. And the merger still needs China's approval.
+
+MAC: Does any of this blow up the merger?
+
+NORA: Not on its own. No sign of that. But if you're a Teck holder, the thing you're swapping into just got riskier.
+
+MAC: Got it. Thanks, as always.
+
+GUEST: Any time. Happy Christmas.
+
+NORA: Okay. Rare earths.
+
+MAC: The China thing.
+
+NORA: Reuters, citing two sources. Beijing's looking at broader rare earth export curbs, possibly a full ban, as payback for the chip bill. Right now China licenses exports of seven of the seventeen rare earth elements.
+
+MAC: Seven of seventeen.
+
+NORA: And China's suspension of its tougher October twenty-twenty-five rules expires January tenth, same day as the trade truce. Nothing's decided, per the sources.
+
+MAC: And the stocks?
+
+NORA: M-P Materials, the big U.S. rare earth miner, was up about fourteen percent Tuesday. More this morning before the open.
+
+MAC: So the bill hits chips and helps rare earth miners.
+
+NORA: For now. The banker angle: every non-China rare earth project just got a better pitch for government money. Price floors, offtakes, equity. That's where the deals are.
+
+MAC: Anything else on critical minerals?
+
+NORA: Congo. You'll remember customs held exports from forty-five copper and cobalt producers, over fuel. Now at least eight are cleared to ship copper again. Cobalt exports are still suspended.
+
+MAC: And Glencore?
+
+NORA: Glencore's studying a plant to make cobalt metal at its Mutanda mine. Up to twenty-eight thousand tonnes a year by twenty-twenty-eight. Congo restricts the raw stuff, so you process it there and ship the finished metal.
+
+MAC: Smart.
+
+NORA: And Glencore's still trying to sell forty percent of that business to a U.S.-backed group, aiming for the first quarter.
+
+MAC: Lithium?
+
+NORA: Australia's own government cut its twenty-twenty-seven spodumene forecast by about a third. From about twenty-three hundred a tonne to about sixteen hundred. Spot's around eleven sixty-five.
+
+MAC: Oof.
+
+NORA: So if you see a lithium model with a twenty-seven deck from September, it's stale.
+
+MAC: Copper itself?
+
+NORA: Flat. Which is kind of the story. The biggest mine headline in the world is a copper mine shut in Chile, and copper barely moved. The market's trading A-I and the dollar.
+
+MAC: Freeport?
+
+NORA: Nothing new. Cerro Verde quiet.
+
+[CLASSROOM]
+
+MAC: Classroom. Nora, Monday we said a ten-day shutdown is mostly an earnings story, not a value story.
+
+NORA: Right. Ten days is less than three percent of a year, and most of it's deferred, not lost.
+
+MAC: So when does a shutdown become a value story?
+
+NORA: When the permit's in question. That's the line. Weather, a broken mill, a strike, those are timing. The copper's still in the ground, you mine it later. But if a regulator might pull your permit, or make you rebuild your whole water system first, now you're asking whether you get the copper at all, or when, or at what cost.
+
+MAC: And how do you model "might"?
+
+NORA: You stop pretending there's one answer. Scenarios. Say three cases for Los Bronces. Restart after the snowmelt, say spring. A long fix, a year or more, with real capital spent on water. And the bad case, permit revoked.
+
+MAC: And you weight them?
+
+NORA: You put a probability on each and take the weighted average N-A-V. And you show the three N-A-Vs side by side, not just the average. The MD wants to see the spread.
+
+MAC: Where do the probabilities come from? That sounds made up.
+
+NORA: It is a judgement call. Which is why you say so. You anchor it on precedent. How long did other Chilean regulator shutdowns last? What did they cost? And you write down why you picked the numbers.
+
+MAC: And the cost of the fix?
+
+NORA: That's capex, and it's often the bigger hit. A new pond, a treatment plant, a lined system. Plus fines, but the fines here top out around fourteen million. That's a rounding error. The permit and the capex aren't.
+
+MAC: Tie it to JJ.
+
+NORA: Cerro Verde has the same pieces. A leach line with solution ponds. Water from the Arequipa wastewater plant. A tax stability deal that ends in twenty-twenty-eight. Every one of those is a permit or a contract.
+
+MAC: So in his model?
+
+NORA: Add a permits and water tab. Each key permit, its expiry, who grants it. Then one row in the N-A-V that toggles a downside: say a six-month leach-line outage plus a capex number for a fix. Don't bury it in a higher discount rate.
+
+MAC: Why not the discount rate?
+
+NORA: Because a higher discount rate hits every year the same. A permit problem hits specific years and specific dollars. Model the thing that could actually happen. Same rule as Monday: don't count the risk twice.
+
+MAC: Okay. And the dumb question. Why does Anglo's stock fall five percent for something worth maybe fourteen thousand tonnes?
+
+NORA: Because the market's pricing the scenarios, not the ten days. Credibility goes into every asset's multiple, not just this one.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say JJ's on the Anglo-Teck team. The MD walks over Monday morning. What does he build?
+
+NORA: First, Los Bronces scenarios. Restart in March, restart end of twenty-twenty-seven, never. Lost tonnes, lost EBITDA, extra capex. Do it at a hundred percent, then at Anglo's fifty point one.
+
+MAC: Hundred percent or attributable. You've heard that before, JJ.
+
+NORA: Second, rerun the contribution table. If Los Bronces is worth less, Anglo's contribution to the combined company shrinks. Show how much the ownership split would move. Even if the ratio's fixed, the board wants to see it.
+
+MAC: Third?
+
+NORA: Precedents. Big mines shut by regulators. How long, how much capex, did the stock come back. A one-pager.
+
+MAC: And if he's on an energy team?
+
+NORA: Freight. Take Saturn's twenty-dollar W-C-S deck. Show what happens to cash flow if the discount goes to twenty-five because tanker rates stay high. One table.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Core P-C-E three point four, G-D-P four point three, January hike about eighty-three percent. Bank of Canada summary this afternoon.
+
+NORA: Heavy oil. Still no new W-C-S print, minus twenty-two forty. Supertanker rates ten times last year. Pacific Link's real test is the open season.
+
+MAC: Copper squeeze. Los Bronces now has a criminal angle. C-E-O called in as a suspect, regulator says discharges kept going. Snowmelt runs into late January. Congo letting some copper out.
+
+NORA: Consolidation. Quiet. Votes January seventh and twelfth.
+
+MAC: Oil price fight. Brent's five-day run snapped. Down about two and a half percent on Trump's "no immediate plan."
+
+NORA: A-I trade. Trump says "We'll see" on the chip bill. Nvidia downgraded. China weighing rare earth curbs.
+
+MAC: Streams and financing. Gold about thirty-six hundred, worst year since twenty-thirteen.
+
+NORA: Freeport. Nothing new.
+
+MAC: West Coast. L-N-G tanker hit in the Gulf. Global L-N-G about twenty bucks this year. Every week that's the pitch.
+
+NORA: Watch: Bank of Canada summary today. Russia's pause starts this afternoon. Christmas Eve, markets close early. Then January first, the auto tariff.
+
+[SIGN-OFF]
+
+MAC: That's Wednesday. If someone asks about Los Bronces, say "it stopped being a ten-day story when the regulator said the numbers didn't match."
+
+NORA: And if someone asks why oil fell with tankers on fire, it's because the market's pricing Washington, not the Gulf.
+
+MAC: See you tomorrow, JJ.

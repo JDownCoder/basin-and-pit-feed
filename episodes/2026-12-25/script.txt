@@ -1,0 +1,345 @@
+[Basin & Pit. Friday, December 25, 2026. Christmas Day. Episode sixteen. News cutoff about 8:04 a.m. Alberta time, Friday. Markets closed today; T-S-X also closed Monday.]
+
+MAC: Good morning, JJ. Merry Christmas. It's Basin and Pit, I'm Mac.
+
+NORA: I'm Nora. Merry Christmas, JJ. We promised short, so this one's short.
+
+MAC: Everything's closed, so here's what you get. Stocks finished Christmas Eve up, second good week in a row, and the loonie had its best day in two weeks.
+
+NORA: And Los Bronces got worse for Anglo. Chile's government filed criminal complaints, and the water numbers at the mine are tight going into the melt.
+
+MAC: And Alberta put out its first guidance on what to do with oil sands tailings water. Which gives us the classroom. Closure costs, and why the number in your model is probably too small.
+
+NORA: Merry Christmas, here's a liability.
+
+MAC: That's the show. Let's go.
+
+[THE TAPE]
+
+NORA: Okay, Christmas Eve. Short session, closed at one p.m. Eastern. S&P up about seven tenths of a percent to seventy-four thirty-one. Dow up almost nine tenths, fifty thousand five thirty-nine. Nasdaq up about six tenths, twenty-five one eighty-seven.
+
+MAC: And on the week?
+
+NORA: S&P up about one point eight percent. Dow almost two. Nasdaq about one point two. Second winning week in a row.
+
+MAC: Chips?
+
+NORA: Chips were the laggard. The semiconductor index was down about nine tenths Thursday, and down more than four percent on the week. Trump said he's not going to veto the China chip export bill. Nvidia still ended up a bit, about half a percent.
+
+MAC: And the rare earth names flipped again.
+
+NORA: They did. Yesterday morning, before the open, they were down on the truce. By the close, U-S-A Rare Earth up almost five percent, M-P up almost four. Because a signed chip bill means China might push back with minerals. That's the trade now. It's basically a bet on the fight.
+
+MAC: TSX.
+
+NORA: Up about half a percent, a hundred and eighty-five points, to thirty-five four sixty. Staples, tech and financials led. Energy up a fifth of a percent. Materials up about four tenths. And the TSX is shut today and Monday. Back Tuesday.
+
+MAC: Rates.
+
+NORA: U.S. ten-year about five point oh three. CNBC says it's on pace for its biggest yearly rise since twenty twenty-two. Two-year about four eighty-six. FedWatch still about eighty-five percent for a January hike.
+
+MAC: And the loonie had a decent day.
+
+NORA: It did. Up two tenths to about sixty-nine point seven cents U.S. U-S-D C-A-D about one forty-three forty-five. At one point it touched one forty-three ten. That's the strongest since December tenth.
+
+MAC: So, a two-week high. Not exactly a rally.
+
+NORA: No. Reuters has it on track to lose about four percent this year. Canada ten-year about three point seven one.
+
+MAC: Oh, and there was a small fiscal number buried in that Reuters piece.
+
+NORA: Ottawa's deficit for the first seven months of the fiscal year was about eleven billion dollars. A year earlier it was about eighteen point four.
+
+MAC: So a smaller hole than last year. Fine. Oil.
+
+NORA: Oil basically didn't move. February Brent settled ninety eighty, up fifteen cents. February W-T-I eighty ninety-three, down thirty-six cents. On the week, Brent up about nine tenths of a percent, W-T-I down about four tenths.
+
+MAC: And March Brent?
+
+NORA: Eighty-eight twenty-two. Yesterday's lesson, live. If somebody tells you Brent's eighty-eight, ask which month.
+
+MAC: Price, contract, date, source. You're welcome, JJ.
+
+NORA: W-C-S. EnergyNow, quoting Stockwatch, had it about twenty-three seventy under on Thursday. That's from a search summary, I couldn't open the page, so call it reported. The twenty-four twenty from Wednesday is the firmer number.
+
+MAC: So, if it holds, a touch narrower again. Still about four bucks wider than the twenty under that Saturn put in its deck.
+
+NORA: Natural gas. Henry Hub around three forty-four, down almost three percent. Lowest since the start of December. Mild weather, lots of supply. I don't have an AECO number this morning, nobody published one.
+
+MAC: Which, on Christmas, fair.
+
+NORA: Gold around thirty-six thirty-five, up about a third of a percent. Silver about forty-two fifty. Copper, L-M-E three-month about twelve thousand dollars a tonne at Thursday's close. And Shanghai traded this morning, which is interesting.
+
+MAC: Shanghai's open on Christmas?
+
+NORA: Shanghai's open. Copper there was up almost one percent this morning, to about ninety-two thousand two hundred yuan. And Reuters says warehouse stocks on the Shanghai exchange fell more than a third in a week.
+
+MAC: So that's actual metal leaving. Not a headline.
+
+NORA: That's the bit I watch. And Tokyo's stock market was down about six tenths this morning.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Quickly. The Gulf.
+
+NORA: Another tanker hit. The Al Tarf, at anchor off Oman, near Shinas. Indian crew. Two missing, three injured, per India's government. Iran says more tankers hit mines. Nobody's confirmed that.
+
+MAC: And the Strait.
+
+NORA: The National says crossings through Hormuz last week were down about forty-one percent. A hundred and twenty-six ships.
+
+MAC: And oil was flat. That's the bit that gets me.
+
+NORA: Flat. Trump ruled out hitting Iran right away. Iraq says its southern exports are going out normally, even though it puts its losses from tanker attacks since mid-December at about seven hundred million dollars.
+
+MAC: So the market's decided it'll believe it when the barrels actually stop.
+
+NORA: Yeah. Ukraine. The Christmas pause is mostly holding. It ends tonight, eleven p.m. Kyiv time. That's about three in the afternoon our time. Russia says Ukraine broke it more than three thousand times. Zelensky says no long-range strikes from Russia. And the Kremlin isn't talking about extending it.
+
+MAC: Next ones are New Year's and January seventh.
+
+NORA: Right. The chip bill. Trump told reporters, quote, "I'm not going to do a veto." It's not signed yet. And China's foreign ministry promised, quote, "resolute countermeasures."
+
+MAC: Which is the rare earth trade we just talked about.
+
+NORA: Same story. One Canadian thing. Some bank branches ran out of cash this week. Mostly fives and tens.
+
+MAC: Wait, really?
+
+NORA: Really. Ottawa put out an emergency checklist on December fifteenth. It told people to keep some cash at home in case of a cyberattack. People did. The Bank of Canada says demand's above normal holiday levels, and it has plenty of cash. And there hasn't been any attack on the banks.
+
+MAC: So it's people following the advice. Not a run.
+
+NORA: Not a run. But it's a good example of how fast a government checklist turns into a line at the A-T-M.
+
+MAC: Last one. Imperial Brands. The board's still "minded to recommend" the Altria and Japan Tobacco bid. Forty pounds a share cash, plus up to a pound seventy in dividends before it closes. Deadline January fifteenth. That's the consortium split Priya walked through yesterday.
+
+NORA: And the Pope's Christmas message talked about Ukraine, Gaza and Sudan, and told people to "wake up" about A-I.
+
+MAC: Didn't have that on the bingo card.
+
+[THE PATCH]
+
+MAC: The Patch. BOE Report posted nothing since yesterday morning. Literally zero. Which I respect.
+
+NORA: Everybody's at their in-laws.
+
+MAC: So two policy stories, and they actually matter. First, Alberta. Christmas Eve, the province put out guidance on treating and releasing oil sands tailings water.
+
+NORA: Remind JJ what that is.
+
+MAC: When you mine oil sands, you wash the bitumen off the sand with hot water. What's left is water, sand, clay, a bit of leftover bitumen. The sand settles out fast. The fine clay doesn't. It just sits there for decades, like a thick soup. Those are the tailings ponds.
+
+NORA: How much?
+
+MAC: The Canadian Press says about one point five billion cubic metres of fluid tailings.
+
+NORA: That's a lot of soup.
+
+MAC: It's a lot of soup. And for years the question's been, what's the end state? You can't just keep growing ponds forever. At some point you treat the water and let it go into the Athabasca River, or you don't.
+
+NORA: And this lets them release it?
+
+MAC: No. That's the important bit. The guidance doesn't authorize any release. Any company that wants to do it has to go through a review for that specific project. And industry's paying for a regional health risk assessment.
+
+NORA: So what's it actually do?
+
+MAC: It sets the rules of the road. Before this, there wasn't a clear path. Now there's a path, it's just long. And there's a fight coming. Indigenous communities downstream have been against release for years, and there's already a court challenge involving Suncor filed in the last few days. That part's reported, I haven't read the filing.
+
+NORA: Why does a banker care?
+
+MAC: Because tailings are a liability on every oil sands balance sheet. The miners. Suncor, Imperial, Canadian Natural. If treated release ever becomes allowed, closing those ponds could get cheaper and faster. If it gets tied up in court, they keep paying to hold the water.
+
+NORA: So nobody's changing a model tomorrow.
+
+MAC: No. But that's the classroom today, so hang on to it.
+
+NORA: Second story.
+
+MAC: B.C. A Canadian Press piece on Christmas Eve went through what the province is changing. The heat pump and retrofit rebates are paused, because the money ran out.
+
+NORA: Ouch.
+
+MAC: The cap that kept B.C. Hydro's rate increases at or under inflation is gone. And Premier Lorne Doerkson's promised to scrap CleanBC. He says it costs about seven hundred million dollars a year.
+
+NORA: And the clean power rule?
+
+MAC: Already knew this one. The requirement for new power to be renewable goes from a hundred percent down to ninety-three.
+
+NORA: So what's the read for Calgary?
+
+MAC: My view, B.C.'s getting friendlier to gas. More room for gas-fired power. More room for B.C. Hydro to fund big projects through rates. And that matters for Montney producers, because more power demand in B.C. means more local demand for their gas.
+
+NORA: And it matters for L-N-G, because the plants need power.
+
+MAC: Right. The electric drive L-N-G projects on the coast need a lot of grid power. A utility that can raise rates more freely can build more transmission. That's my read, not something the article says.
+
+NORA: Fair. Anything on the deals?
+
+MAC: Nothing new. Advantage votes January seventh. Greenfire votes January twelfth, court's the day after. And if you're wondering, the Canadian rig count fell sixty-three to a hundred and sixty last week. We said that yesterday. It's just Christmas, crews go home.
+
+[THE PIT]
+
+NORA: The Pit. Los Bronces, day whatever. It's turning into a legal story.
+
+MAC: What changed yesterday?
+
+NORA: Chile's government announced a complaint under the State Security Law, for contaminating water. That's on top of the C-D-E complaint we talked about Wednesday. The C-D-E's the state's legal defence council. Their complaint goes after the company and two executives. And around twenty-six hundred affected people filed too. The newswire E-F-E counts more than ten legal proceedings in total.
+
+MAC: More than ten.
+
+NORA: More than ten. And the environmental regulator, the S-M-A, kept its ten-day halt in place. Anglo had asked it to clarify something. It said no, and it reminded Anglo that ignoring its orders is also a crime.
+
+MAC: That's a tone.
+
+NORA: That's a tone. And Wanblad, the C-E-O, said in Chile's business paper, roughly, we won't restart mining until we've eliminated the risk of discharge. Anglo says it'll put a number on production and costs later.
+
+MAC: Okay. So this is a water problem. Let's get someone who's run one. We've got our mining engineer on the line. Merry Christmas.
+
+GUEST: Merry Christmas. I'm told this is quick.
+
+MAC: Everyone says that. Los Bronces. What are the numbers?
+
+GUEST: So the minister gave the water balance. Water was flowing into the system at about forty-four hundred cubic metres an hour on Wednesday. On the day of the spill, about fifty-one hundred. The treatment plant can handle about forty-five hundred.
+
+NORA: So it's running right at the limit.
+
+GUEST: About two percent of headroom. That's nothing. Anything over forty-five hundred, you've got nowhere to put it, and you risk another spill.
+
+MAC: And it's about to get wetter.
+
+GUEST: It's summer in the Andes. Snowmelt peaks around the tenth to the fifteenth of January. More water coming down the mountain into the system. So they're heading into peak inflow with almost no spare treatment capacity.
+
+NORA: What are they doing about it?
+
+GUEST: They've gone from eleven to sixteen fixes. Three are done. Pumps, extra treatment, diverting clean water away so it doesn't get contaminated. And they've stopped pumping leach solution into the main tailings dam. Draining it is still to come.
+
+MAC: Explain the leach part for JJ.
+
+GUEST: Leaching. You stack broken ore and trickle acid over it. The copper dissolves into the solution. You collect that, pull the copper out electrically, and make cathode. That solution is acidic and full of metal. It must not get into a river. Here, some of it apparently did.
+
+NORA: And you can't restart until the water's under control.
+
+GUEST: No. The mine is basically held hostage by its water balance. If you can't treat what comes in, you can't run.
+
+MAC: Thanks. Go eat something.
+
+GUEST: Cheers.
+
+NORA: So the number. S-M-M, the Chinese metals data firm, put out scenarios. If it's out four to six weeks, they figure fourteen to twenty-one thousand tonnes of copper lost. Two to three months, thirty to forty-five thousand. A full year, about a hundred and eighty-three thousand.
+
+MAC: And that's the whole mine.
+
+NORA: That's a hundred percent of the mine. Anglo owns fifty point one. So halve it for Anglo, roughly. And Teck holders end up owning a piece of this through the merger.
+
+MAC: And the market?
+
+NORA: That's the Shanghai warehouse number. Stocks down more than a third in a week. Shanghai price up again this morning. And Chinese smelters didn't set a processing fee guidance for the first quarter. Reuters says that's eight quarters running.
+
+MAC: Because there's not enough concentrate to fight over.
+
+NORA: Right. Miners have the leverage. Smelters are paying to get ore. Los Bronces makes that worse.
+
+MAC: My view, JJ. Wednesday we said ten days was a floor. Now it's three weeks plus, with prosecutors and a water balance at ninety-eight percent of capacity going into snowmelt. I'd use the two-to-three-month case as base and stop calling the short one base.
+
+NORA: I'd go there too. Shorter than that, you need a dry January and a calm regulator, and they haven't got either.
+
+MAC: Anything else in the Pit?
+
+NORA: Lithium got hit. In China, the lithium carbonate futures contract for May dropped about five percent on Friday, per S-M-M. Spot battery grade's around ninety-one thousand yuan a tonne, also down.
+
+MAC: Why?
+
+NORA: S-M-M didn't name one cause. And there was a Reuters story Thursday that Zimbabwe might delay its January first ban on exporting lithium concentrate. Miners want nine months. Zimbabwe's about ten percent of world mined supply. If the ban slips, that's supply that doesn't disappear. I'm connecting those two, they didn't.
+
+MAC: Noted. Anything on Freeport?
+
+NORA: Nothing. Freeport, Cerro Verde, Anglo-Teck in China. All quiet. And one gold thing, Navoi, the Uzbek state miner, started a seven-hundred-and-thirty-million-dollar plant at Muruntau. That's one of the biggest gold mines in the world. Twenty million tonnes a year now, thirty by twenty-thirty.
+
+MAC: Big tonnage, low grade.
+
+NORA: That's how you grow gold now.
+
+[CLASSROOM]
+
+MAC: Classroom. Closure costs. Every mine, every oil sands site, every well, has to be cleaned up at the end. Accountants call it an asset retirement obligation. A-R-O.
+
+NORA: And it sits on the balance sheet as a liability.
+
+MAC: Right. The company estimates what it'll spend to close the thing. Plug the wells, cover the tailings, treat the water, take down the plant. Then it discounts that back to today. That's the number you see.
+
+NORA: And here's where it goes wrong.
+
+MAC: Here's the trap. Say, made-up numbers, closure costs a billion dollars, and you spend it twenty-five years from now. Discount it at eight percent. Today that's worth about a hundred and fifty million.
+
+NORA: So in the model it looks tiny.
+
+MAC: It looks tiny. A billion-dollar job shows up as a rounding error. And two things can blow that up. The cost goes up, because a regulator wants more. Like treating water instead of just holding it. Or the timing comes forward. If a mine shuts early, the closure bill comes early, and early money isn't discounted much.
+
+NORA: Which is why the Los Bronces case where the permit gets pulled is so ugly.
+
+MAC: Right. You lose the copper, and the closure and water bills land now instead of decades from now.
+
+NORA: Okay, JJ, your Cerro Verde model.
+
+MAC: Where's the closure line?
+
+NORA: It should be near the end of mine life. The current plan runs to twenty fifty-three. Peru, like most places, makes miners file a closure plan and post a guarantee. So first, check you have a closure line at all. A lot of quick models forget it.
+
+MAC: Second?
+
+NORA: Show it undiscounted somewhere. Next to the discounted number. If an M-D sees a hundred million in the N-A-V, they should know it's a billion-plus job sitting behind it. Made-up figures, but you get it.
+
+MAC: And third, the leach pads.
+
+NORA: Right. Cerro Verde has leach pads too. Same kind of acid solution we just talked about. So add a toggle where closure costs go up, say for water treatment. And one where the leach side closes early. See what it does to N-A-V.
+
+MAC: And on our side of the house. Oil sands A-R-Os are big, and the question in any deal is, who's taking the liability? The buyer usually takes it. So it's part of the price.
+
+NORA: Same with old wells. Alberta's got a lot of them.
+
+MAC: So when you see a deal priced per flowing barrel, ask what the cleanup bill is. That's often where the bargain went.
+
+NORA: Merry Christmas. You inherited a liability.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. It's January fourth, back at your desk. What gets built?
+
+NORA: Los Bronces. Rerun your scenarios with S-M-M's ranges. Four to six weeks, two to three months, full year. At a hundred percent and at Anglo's fifty point one. And add a row for water capex and higher closure costs in the permit-pulled case.
+
+MAC: Energy?
+
+NORA: An oil sands page. For each miner, the A-R-O on the balance sheet, the discount rate they use, and how many years out. Then what happens if closure moves five years earlier or costs fifty percent more. Simple, but nobody has it handy.
+
+MAC: Label every number.
+
+NORA: And label every number. Price, contract, date, source.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Fed still about eighty-five for a January hike. Loonie at a two-week high, still down about four percent on the year.
+
+NORA: Heavy oil. W-C-S reported twenty-three seventy under Thursday. Single source. Narrower than Wednesday, wider than mid-December.
+
+MAC: Copper squeeze. Los Bronces is a legal fight now. More than ten proceedings. Water at about ninety-eight percent of treatment capacity. Shanghai stocks down more than a third in a week.
+
+NORA: Consolidation. Nothing. Advantage on the seventh, Greenfire on the twelfth.
+
+MAC: Oil price fight. Brent flat on the week even with more tankers hit. Market wants the barrels to actually stop.
+
+NORA: A-I trade. Trump says no veto on the chip bill. China promises countermeasures. Rare earth stocks back up.
+
+MAC: Freeport. Nothing new. West Coast. B.C. friendlier to gas and grid building, which helps L-N-G power.
+
+NORA: Watch. Ukraine pause ends this afternoon our time. Monday, the S-M-A's Los Bronces halt is up. Wednesday the thirtieth, Fed minutes. New Year's Day, the auto tariff, B.C.'s royalty, Chinese acid exports, maybe Zimbabwe's lithium ban. Then Advantage on the seventh, rare earths on the tenth, Greenfire on the twelfth.
+
+[SIGN-OFF]
+
+MAC: That's Christmas. If someone at dinner asks why copper's up, Chile's got a big mine under water and under investigation.
+
+NORA: And if someone asks about the tailings ponds, tell them nothing's being released yet.
+
+MAC: Merry Christmas, JJ. Tomorrow's the week in review.
+
+NORA: See you tomorrow.

@@ -1,0 +1,505 @@
+[Basin & Pit. Sunday, December 20, 2026. Episode eleven. Sunday deep explainer: Cerro Verde. News cutoff about 8:03 a.m. Mountain, Sunday.]
+
+MAC: Good morning, JJ. Sunday, December twentieth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Sunday, so it's one big explainer and then the week ahead. And today it's a mine you already know a bit too well.
+
+NORA: Cerro Verde. The one in your model.
+
+MAC: We've been bolting Cerro Verde onto the end of every classroom for ten days. Figured it was time to just do the whole thing. The rock, the plant, the water, the tax deal that runs out in two years, and the politics.
+
+NORA: And we've got a mining engineer coming by to walk through how the place actually runs.
+
+MAC: Before that, a quick weekend check. And at the end, the week ahead. Short week. Christmas.
+
+[WEEKEND CHECK]
+
+NORA: Weekend check. It was quiet. B-O-E Report didn't post a thing after Friday afternoon. So mostly this is how Friday finished.
+
+MAC: Oil first. Brent settled about ninety bucks Friday. W-T-I about eighty-one and a quarter.
+
+NORA: And on the week?
+
+MAC: Brent up about six percent. W-T-I up about five. Best week in a while, but remember where it started. Tuesday was a four-month low. Brent was about eighty-three.
+
+NORA: So it's a bounce.
+
+MAC: It's a bounce on tanker attacks. And the claims kept coming Saturday. Iran's Revolutionary Guard said two more tankers blew up after hitting mines. Then Iranian state media said four tankers caught fire in Hormuz during ship-to-ship transfers.
+
+NORA: Confirmed?
+
+MAC: No. Reuters couldn't verify the fires, and nobody independent has confirmed the mines. The U.S. has been disputing their mine claims all month. But here's a number that is from a real monitor. The U.K. maritime agency counted about a hundred and seventy-four ships through Hormuz in the week to December sixteenth. That's roughly eighty percent below before the war.
+
+NORA: And yet Middle East crude exports are back near pre-war levels. We said that Friday.
+
+MAC: Yeah, that's the weird part. The oil's mostly getting out. It's the risk around it that's priced. Capital Economics says a hundred-dollar oil price probably needs actual damage to something onshore. Not just tankers.
+
+NORA: For the budgets, that matters. Kelt planned on seventy-two. Brent's ninety, W-T-I's eighty-one.
+
+MAC: Little cushion. Nobody's chasing it.
+
+NORA: Stocks. Friday was a good day. S&P up about one and a half percent, to about seventy-three hundred. That's up about three percent on the week.
+
+MAC: Nasdaq?
+
+NORA: Up almost two Friday, and about five and a half on the week. Chips ran. But the S&P is still about six and a half percent under its October record.
+
+MAC: And the T-S-X?
+
+NORA: Up about seven tenths Friday, to about thirty-four seven-eighty. Energy helped. On the week, call it flat. We only found one source with a weekly number and it's tiny.
+
+MAC: One disclosure, again. Anthropic, the company that makes Claude, which makes this show, jumped about thirteen percent Friday ahead of getting added to the Nasdaq-100. So, you know. Grain of salt on anything we say about A-I.
+
+NORA: Noted. Rates. U.S. ten-year about four ninety-eight. Basically five. Gold ended Friday around thirty-six sixty, down about one percent. By our math, down about two percent on the week.
+
+MAC: And copper?
+
+NORA: About five forty-six a pound on COMEX. Roughly flat on the week. Which, for the mine we're about to talk about, is still a pretty great price.
+
+MAC: Two non-market things. Zelenskyy told Reuters Ukraine hasn't gotten any Patriot missiles from the U.S. since September. And the next round of peace talks might be in Abu Dhabi after the holidays.
+
+NORA: And there's talk of short holiday truces. Reports don't agree on the exact dates, but he wants the ceasefire pushed past January eighth.
+
+MAC: And on trade, Bloomberg reports Carney told the CBC on Friday, "We're almost there, but we're not there yet." We only saw the headline, not the full interview. But that's the tariff file with the January first threat on cars and steel.
+
+NORA: Almost there is better than "no progress," which is what he said Tuesday.
+
+MAC: It's better. It's not done. Okay. Peru.
+
+[CERRO VERDE, PART ONE: WHERE AND WHAT]
+
+NORA: Okay. Cerro Verde. Southern Peru. About twenty miles southwest of Arequipa, which is Peru's second biggest city.
+
+MAC: High desert?
+
+NORA: Very desert. Freeport says under two inches of rain a year. And it's an active earthquake zone. Keep both of those in your head, the water one especially.
+
+MAC: How old is it?
+
+NORA: It's been running since the nineteen-seventies. The Peruvian government ran it until it was privatized in ninety-four. Freeport's filing says a Phelps Dodge predecessor bought it, and that's how it ended up in Freeport's hands.
+
+MAC: Who owns it now? Because I know you've got this in a cell somewhere, JJ.
+
+NORA: And it changed this year, so check your cell. Freeport owns fifty-five point six six percent. That's up from fifty-five point oh eight. They bought more in May. Freeport's cash flow statement shows about a hundred and seven million dollars for extra Cerro Verde shares this year.
+
+MAC: Who's got the rest?
+
+NORA: Sumitomo Metal Mining, through a Dutch holding company, has twenty-one percent. Buenaventura, the Peruvian miner, has nineteen point five eight. And a little sliver, a few percent, trades on the Lima stock exchange.
+
+MAC: So Freeport keeps nibbling.
+
+NORA: Keeps nibbling. They were at about fifty-three and a half before September twenty-twenty-four. So in two years they've added about two points. Small, but it tells you what they think it's worth.
+
+MAC: Buying more of your own asset at market. That's a vote.
+
+NORA: That's a vote. And remember the Thursday lesson. Freeport consolidates Cerro Verde. Reports a hundred percent of the revenue and EBITDA, then takes out the forty-four percent that isn't theirs as non-controlling interest. If you're building NAV, build the mine at a hundred percent, then multiply by fifty-five point six six.
+
+MAC: Not fifty-five point oh eight.
+
+NORA: Not anymore.
+
+[CERRO VERDE, PART TWO: THE ROCK]
+
+MAC: Okay. You're the geologist. What is it?
+
+NORA: It's a porphyry copper deposit. Most of the world's big copper mines are porphyries. Picture a blob of hot magma that pushed up under a volcano, cooled, and hot fluids carried copper and molybdenum into the cracked rock all around it.
+
+MAC: So big and low grade.
+
+NORA: Big and low grade. That's the porphyry deal. You're not chasing a rich vein. You're moving mountains of rock that's a third of a percent copper.
+
+MAC: Wait, a third of a percent? Say that the dumb way.
+
+NORA: The dumb way. A tonne of ore at Cerro Verde's reserve grade, about point three four percent, has about three and a half kilos of copper in it. Out of a thousand.
+
+MAC: That's nothing.
+
+NORA: It's nothing per tonne. It's a lot when you do four hundred thousand tonnes a day. We'll get there.
+
+MAC: And there are layers, right? This is where oxide comes in.
+
+NORA: Yeah, and this part matters for your model. Three zones, top to bottom. Up top, oxide ore. That's rock that's been weathered by air and water for millions of years. Green and blue copper minerals, like malachite.
+
+MAC: The pretty stuff.
+
+NORA: The pretty stuff. Then a layer where water carried copper down and re-deposited it, richer. Secondary sulphides. Chalcocite, covellite. And then at the bottom, the main body. Primary sulphide. Chalcopyrite, which is copper, iron and sulphur. And molybdenite, which is where the moly comes from.
+
+MAC: And the reason I care which layer?
+
+NORA: Because each one goes to a different plant. Oxides and some of the secondary stuff go to the leach pads. The sulphides go to the concentrator. Two different processes, two different products, two different cost structures.
+
+MAC: Two lines in the model.
+
+NORA: Two lines in the model. And this mine's been changing in slow motion. The oxide cap gets mined out over time. What's left underneath is mostly sulphide. So the business has been shifting from leach to concentrator for twenty years.
+
+MAC: How big is the pit?
+
+NORA: The top bench is at about twenty-seven hundred metres elevation. The planned bottom of the pit is about fifteen hundred. So call it a twelve-hundred-metre hole when it's done. And there are actually a few pits. Cerro Verde, Santa Rosa and Cerro Negro. In February, Peru approved a plan that joins them into one big pit.
+
+[CERRO VERDE, PART THREE: HOW IT RUNS]
+
+MAC: Okay. We said we'd bring in someone who's actually run one of these. JJ, this is a guest we've had on the list for a while. A mining engineer. British. Spent a lot of years on big open pits.
+
+GUEST: Morning. Happy to be here. And yes, I've been on a few of these. Big, dusty, loud.
+
+MAC: Give us the tour. Start at the face.
+
+GUEST: Right. You start with drilling and blasting. Then shovels load trucks. At Cerro Verde, Freeport lists fourteen electric shovels and a lot of trucks. The biggest carry about three hundred and eighty tonnes. Most are two-fifty or three hundred.
+
+NORA: Per truck.
+
+GUEST: Per truck. And Freeport says the fleet can move about a million tonnes of material a day.
+
+MAC: A million tonnes. But the plant only takes four hundred thousand.
+
+GUEST: That's the bit people miss. Not everything you move is ore. A lot of it is waste rock you have to strip off to get to the ore. That ratio, waste to ore, is the strip ratio. Every tonne of waste costs money and makes you nothing.
+
+NORA: We defined it before, but the Cerro Verde point is that the strip ratio isn't constant. When you push the pit wider to go deeper, you get a big slug of waste.
+
+GUEST: Exactly. Those are called pushbacks. You'll see costs jump in the years you're doing one.
+
+MAC: Okay. Ore goes where?
+
+GUEST: Two places. The sulphide ore goes to the concentrators. Cerro Verde has two. Freeport's permitted capacity is about four hundred and nine thousand tonnes of ore a day, on average. They're allowed to run up to about ten percent more than that in a year.
+
+MAC: And the expansion. That was the big one.
+
+GUEST: The big one. Finished in late twenty-fifteen. It took concentrator capacity from about a hundred and twenty thousand tonnes a day to three hundred and sixty thousand. Tripled it. Freeport said it would add about six hundred million pounds of copper a year and about fifteen million pounds of moly.
+
+NORA: What'd that cost?
+
+GUEST: The number you'll see is about four point six billion dollars. But that's an estimate from Buenaventura's filing back in twenty-fourteen, before it was finished. Freeport doesn't give a final number in what we read. So treat it as approximate.
+
+MAC: And then they crept it up.
+
+GUEST: They crept it up. A permit in twenty-eighteen took it to the four-oh-nine. And the February approval this year lets the two concentrators go to about four hundred and twenty thousand.
+
+NORA: Walk him through what a concentrator actually does. Fast.
+
+GUEST: Fast version. You crush the rock. Then grind it in huge mills until it's finer than sand. Then flotation. You mix it with water and chemicals in big tanks and blow air through. The copper minerals stick to the bubbles and float off. The rest sinks, that's tailings.
+
+MAC: And what floats off is?
+
+GUEST: Concentrate. Maybe a quarter to a third copper, depending on the mine. And you run a second step to split out the moly.
+
+NORA: Recovery. JJ, this is the number in your model.
+
+GUEST: Freeport's reserve numbers assume about eighty-five percent copper recovery in the mill. So eighty-five percent of the copper that goes in comes out in the concentrate. The rest goes to tailings. Moly recovery is lower. About fifty-four percent.
+
+MAC: And the leach side?
+
+GUEST: Totally different. You don't grind it. You stack run-of-mine ore on big pads and drip a weak acid solution over it. The copper dissolves, you collect the liquid, and then two steps. Solvent extraction, then electrowinning. S-X, E-W.
+
+NORA: And you get?
+
+GUEST: Cathode. Pure copper sheets. Ninety-nine point nine-something. You can sell it straight to a wire maker. No smelter.
+
+MAC: Which is the thing we keep saying matters this year.
+
+NORA: Because smelter terms are upside down. Remember, treatment charges went negative. Spot was about minus two hundred dollars a tonne earlier this month, on one index. Cathode skips all that.
+
+GUEST: Recovery on the leach side is much lower, though. Freeport assumes under fifty percent on run-of-mine leach. It's cheap per pound, but you leave a lot behind.
+
+MAC: How big is the leach?
+
+GUEST: About a hundred thousand tonnes a day onto the pads, and the electrowinning plant can make about two hundred million pounds of copper a year.
+
+NORA: And the concentrate. Where does it go?
+
+GUEST: Trucks and rail, about seventy miles to the port at Matarani. Then on ships, mostly to smelters in Asia.
+
+MAC: Okay. Production. What does it actually make?
+
+GUEST: At a hundred percent, Cerro Verde made about nine hundred and eighty-five million pounds of copper in twenty-twenty-three. Then about nine-fifty in twenty-four. Then about eight-sixty in twenty-five.
+
+MAC: Wait, it's falling.
+
+GUEST: It's falling. That's about twelve percent off in two years. And this year it's tracking a bit lower again. Six-thirty-one million pounds through nine months, versus six-fifty-four last year.
+
+NORA: Why?
+
+GUEST: Grade, mostly. Freeport's Q3 release names lower ore grades. Their South America mill grade was point two nine percent in the third quarter versus point three one a year earlier. That's South America overall, Cerro Verde plus El Abra in Chile. But it's the same story. Same tonnes, less copper in each one.
+
+MAC: In tonnes. Because I think in tonnes.
+
+NORA: Eight-sixty million pounds is about three hundred and ninety thousand tonnes. Our math.
+
+MAC: So one mine is, what, eight percent of Chile?
+
+NORA: Something like that, if you back out Cochilco's forecasts. Chile's around four point nine million tonnes this year. Cerro Verde alone is a big mine on a world scale.
+
+MAC: And moly?
+
+GUEST: About twenty to twenty-two million pounds a year. Small next to copper, but it's real money. Freeport realized about thirty-two dollars a pound on moly in the third quarter.
+
+NORA: Which is the by-product credit we keep teaching. Freeport only reports costs for South America overall. In Q3, site costs were about three fourteen a pound. By-product credits knocked off about seventy-nine cents. Net cash cost about two thirty-nine.
+
+MAC: Against copper at?
+
+NORA: South America realized about six fifty-six in Q3. So a margin of over four bucks a pound.
+
+MAC: That's a very good business.
+
+NORA: At these prices, yes. And costs did go up in Q3. Freeport blamed Cerro Verde's employee profit sharing, which is kind of a good problem. Plus energy.
+
+MAC: Profit sharing goes up when profits go up. Makes sense.
+
+GUEST: One thing I'd add for the model. Cerro Verde's grade is very low, so the business is basically a throughput machine. If the mills are down a day, you've lost a day you never get back. When I look at a mine like this, I care more about mill availability than almost anything.
+
+MAC: Thanks. Stick around, we'll want you for the water.
+
+[CERRO VERDE, PART FOUR: HOW LONG IT LASTS]
+
+MAC: Reserves. How much is left?
+
+NORA: Freeport's year-end twenty-twenty-five reserves for the mill, at a hundred percent. About three point eight billion tonnes of ore at point three four percent copper.
+
+MAC: Three point eight billion tonnes. Okay, I need the dumb math.
+
+NORA: Okay. Three point eight billion tonnes at point three four percent is about twelve point nine million tonnes of copper in the ground. Times eighty-five percent recovery, that's roughly eleven million tonnes recovered. In pounds, about twenty-four billion. That's our math off Freeport's tonnage and grade, not a Freeport figure.
+
+MAC: And at what, roughly eight-sixty million pounds a year?
+
+NORA: About twenty-eight years. Which lines up pretty neatly with the other number. In February, Peru's environmental regulator approved a change that extends the mine plan to twenty-fifty-three. It was twenty-forty-five or forty-six before, sources differ. About two point one billion dollars of spending tied to it.
+
+MAC: Another way to check it?
+
+NORA: Throughput. Four hundred and nine thousand tonnes a day, every day, is about a hundred and fifty million tonnes a year. Three point eight billion divided by that is about twenty-five years. Same ballpark.
+
+MAC: I like it when two dumb checks agree.
+
+NORA: That's literally the job, JJ. When you build the mine plan in your model, the tonnes, grade and recovery should land you somewhere around the company's mine life. If your model runs out in twenty-thirty-five, or runs to twenty-seventy, something's off.
+
+MAC: What price are the reserves at?
+
+NORA: Three twenty-five a pound copper. Fourteen dollars moly.
+
+MAC: Three twenty-five. Copper's five forty-six.
+
+NORA: Yeah. Reserves are set at a deliberately low price. So there's probably more ore that's economic at today's prices that isn't in the reserve number. That's upside, but don't put it in the base case.
+
+MAC: Prices in the reserve aren't your price deck.
+
+NORA: Right. Different jobs. Reserves are "what's definitely worth mining at a conservative price." Your deck is what you think the price actually is.
+
+[CERRO VERDE, PART FIVE: WATER]
+
+MAC: Okay. Water. Two inches of rain a year and a concentrator that needs, what, rivers of water?
+
+GUEST: Flotation is very water hungry. So this is the clever bit about Cerro Verde. Arequipa had a sewage problem. A lot of the city's wastewater went into the river untreated.
+
+NORA: And Cerro Verde built the treatment plant.
+
+GUEST: Built it and runs it. It opened in twenty-fifteen, same time as the expansion. The mine gets treated wastewater for the concentrator, the city gets a cleaner river. Freeport also lists a drinking water plant for Arequipa it helped pay for.
+
+MAC: That's a pretty good trade.
+
+GUEST: It's the kind of deal that keeps a mine running. And they just did another one. In December last year, Cerro Verde signed a long-term deal with SEDAPAR, the Arequipa water utility. It runs to twenty-sixty or the end of mine life, whichever is later.
+
+NORA: Money?
+
+GUEST: Cerro Verde committed about three hundred and sixty-five million dollars. Two-fifty to expand the existing plant, a hundred and fifteen for other infrastructure. Plus up to about five hundred and ten million more for water and sanitation projects. And Freeport says it gets that back through tax credits from the Peruvian government.
+
+MAC: So the state is effectively paying, through the tax line.
+
+GUEST: Through the tax line. Cerro Verde does the building and gets first call on part of the treated water. Still waiting on land and permits, per Freeport.
+
+NORA: For your model, JJ. That's a capex line that has a matching tax credit. Make sure you've got both, or you'll make the mine look worse than it is. Or better, if you only take the credit.
+
+MAC: And in a mine-life extension to twenty-fifty-three, water is the binding constraint. If you don't have the water, you don't have the throughput.
+
+GUEST: That's it. Right, I'll leave you to the tax. That's not my department.
+
+MAC: Thanks for coming by.
+
+GUEST: Cheers. Enjoy the holidays.
+
+[CERRO VERDE, PART SIX: THE TAX DEAL THAT RUNS OUT]
+
+NORA: Okay. This is the part that matters most for valuation, and it's the part people skip.
+
+MAC: The stability agreement.
+
+NORA: Yeah. Cerro Verde has a stability agreement with Peru. It locks the income tax rate at thirty-two percent through December thirty-first, twenty-twenty-eight. The five percent withholding tax on dividends isn't locked.
+
+MAC: And after twenty-twenty-eight?
+
+NORA: Then it's whatever Peru's general mining tax and royalty regime is at that point. We didn't find anything on a renewal. So in your model, there's a cliff on January first, twenty-twenty-nine, where your tax assumption switches from "contract" to "whatever the law is."
+
+MAC: Which could be better or worse.
+
+NORA: Could be either. But you don't know, so you need a toggle. Base case, plus a case where the regime gets tougher.
+
+MAC: And there's history here. Remind me of the fight.
+
+NORA: So, Cerro Verde had an older stability agreement from nineteen-ninety-eight, tied to the leach project. When they built the big concentrator, Cerro Verde's view was that the old deal covered it. Peru's tax authority, SUNAT, said no, and sent royalty bills.
+
+MAC: Who won?
+
+NORA: Peru. Freeport took it to international arbitration, the World Bank's tribunal, I-C-S-I-D. The award came out in May twenty-twenty-four. The tribunal found the concentrator wasn't covered by the nineteen-ninety-eight agreement. Freeport asked to annul it. Our research says that annulment was suspended in April, but we only lightly checked that. Treat it as unconfirmed.
+
+MAC: And there's still money in dispute?
+
+NORA: There's still some. Freeport's ten-K lists about four hundred and eighty million dollars of disputed SUNAT assessments for Cerro Verde, going back to two thousand three. Most of it is penalties and interest, not tax. Cerro Verde has paid about four hundred and seventy-one million of it already. Freeport carries a net receivable of about two hundred and ninety-two million.
+
+MAC: So Freeport thinks it gets some of that back.
+
+NORA: Thinks it does. Booked it as a receivable, net of a reserve. And this year Cerro Verde booked some interest back from closing a twenty-twenty tax audit. Twenty-two million after tax and minority share.
+
+MAC: The banker's lesson?
+
+NORA: Stability agreements are worth a lot, and they're narrower than the company thinks. Read what the agreement actually covers. The concentrator, the heart of the mine, turned out not to be covered.
+
+MAC: That's a hell of a footnote.
+
+[CERRO VERDE, PART SEVEN: PERU'S POLITICS]
+
+MAC: Politics. Peru goes through presidents fast.
+
+NORA: Very fast. Freeport's own filing notes the president was impeached in October twenty-twenty-five. And civil unrest in twenty-twenty-two and twenty-three slowed Cerro Verde down in early twenty-twenty-three.
+
+MAC: And this year was an election.
+
+NORA: June runoff. Keiko Fujimori beat Roberto Sánchez by less than fifty thousand votes. About fifty point one to forty-nine point nine. Sánchez alleged fraud. That's from secondary sources.
+
+MAC: And for mining?
+
+NORA: The guy who lost had talked about higher taxes and royalties and reviewing contracts. Fujimori's platform talked about faster permits and sending forty percent of mining royalties to nearby communities. That's from summaries of her platform. We haven't seen her government say anything specific about stability agreements or about Cerro Verde.
+
+MAC: So the near term looks friendlier, and the twenty-twenty-eight cliff is still the cliff.
+
+NORA: That's my read. And remember from last Saturday, this is the Peru discount. When the market puts a P over NAV on Freeport's South American assets, part of the gap is this. Politics, tax renewal, social licence.
+
+MAC: And the water deal is partly a social licence play.
+
+NORA: Yeah. Half of what keeps that mine running is the city of Arequipa not being angry at it.
+
+[CERRO VERDE, PART EIGHT: WHERE IT SITS IN FREEPORT]
+
+MAC: Last piece. Where does Cerro Verde sit in Freeport?
+
+NORA: It's one of the three big ones. Freeport says Cerro Verde, Morenci in Arizona and Grasberg in Indonesia made up seventy percent of its copper in twenty-twenty-five. South America was about thirty-one percent of Freeport's copper.
+
+MAC: And Grasberg is still broken.
+
+NORA: Still ramping back from the mud rush in September twenty-twenty-five. In the third quarter it was running at about sixty-seven percent of capacity. Freeport expects eighty percent by mid-twenty-twenty-seven, and close to full by the end of twenty-twenty-seven.
+
+MAC: So with Grasberg down, Cerro Verde matters more to Freeport this year than usual.
+
+NORA: Much more. Grasberg's copper was about five-fifty million pounds in the first nine months, versus about nine-sixty-six last year. And a Northern Miner piece said Freeport trimmed its sales outlook but Cerro Verde did better than forecast.
+
+MAC: And Freeport's whole-company number?
+
+NORA: About three billion pounds of copper sales for twenty-twenty-six. South America about one billion.
+
+MAC: And no Freeport news this week?
+
+NORA: Nothing. Ten days of nothing on Freeport. Which is why we did this.
+
+[CLASSROOM: BUILDING A MINE PLAN THAT CHECKS ITSELF]
+
+NORA: Classroom. Short, because most of the lesson was the explainer. But I want to name it.
+
+MAC: Go.
+
+NORA: Your Cerro Verde model starts with a mine plan. Tonnes milled each year, grade, recovery. Out comes copper. The lesson today is the sanity checks.
+
+MAC: Like what we did with the reserve.
+
+NORA: Exactly. Three checks. One. Tonnes milled per day, times three sixty-five, should be near the permitted capacity. About four hundred and nine thousand a day. If your model has it at five hundred thousand, you're making up a plant.
+
+MAC: Two?
+
+NORA: Two. Copper out should match recent actuals before you project anything. Eight-sixty million pounds last year, and trending a bit lower this year. If your first projection year jumps to a billion, you need a reason. Higher grade, a new pushback finishing. Write it down.
+
+MAC: And three?
+
+NORA: Three. Total reserve tonnes divided by annual tonnes should land near the company's mine life. Today that's roughly twenty-five years off the mill reserve, and the plan goes to twenty-fifty-three. Close enough.
+
+MAC: And the two traps from today.
+
+NORA: Ownership. Fifty-five point six six now, not fifty-five point oh eight. And tax. Thirty-two percent through twenty-twenty-eight, then a switch you have to model as a scenario, not a constant.
+
+MAC: And the water capex with the tax credit.
+
+NORA: That too. If your model has the capex and no credit, flag it.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say an MD walks over and says, Sumitomo might want to sell part of its twenty-one percent. Who buys it and what's it worth?
+
+NORA: First, NAV of Cerro Verde at a hundred percent. Mine plan to twenty-fifty-three. Run it at a few copper prices, because, remember, the forecasts are all over the place.
+
+MAC: Then times twenty-one percent.
+
+NORA: Then times twenty-one percent. But a minority stake doesn't get you control. So you'd want precedents for minority stakes in big copper mines and what discount they traded at.
+
+MAC: And the buyer list?
+
+NORA: Freeport, obviously. They've been buying from the Lima float, so they clearly want more. Japanese trading houses and smelters who want concentrate. And honestly, after the last couple weeks, streaming companies. A stake buyer that wants a slice of copper without running the mine.
+
+MAC: And the tax cliff goes on a slide.
+
+NORA: Its own slide. NAV with the thirty-two percent rate forever, and NAV with a tougher regime after twenty-twenty-eight. The gap between those is what you're really negotiating over.
+
+MAC: Who needs the copper is who bids. We said that about the Montney last Sunday.
+
+NORA: Same rule. Different rock.
+
+[THE WEEK AHEAD]
+
+MAC: Okay, the week ahead. Short week, Christmas Friday.
+
+NORA: Monday. The January W-T-I contract expires. Not huge, but it can make the front of the curve jumpy.
+
+MAC: Tuesday, U.S. consumer confidence.
+
+NORA: Wednesday's the big day. And it's packed, because of the holiday. U.S. November P-C-E, which is the Fed's favourite inflation number. Plus a final read on third-quarter G-D-P, and durable goods.
+
+MAC: Expectations?
+
+NORA: Core P-C-E around two tenths of a percent for the month, from the calendars we found. That's what the Fed watches. The market's got something like eighty to eighty-five percent odds of a January hike, though we couldn't confirm that from the C-M-E directly.
+
+MAC: Also Wednesday, per the Bank's own calendar, the Bank of Canada's summary of deliberations. That's the inside story of the December ninth hike.
+
+NORA: One-thirty Eastern. And we want to see how close they came to not hiking, because the inflation number that came out after was so soft.
+
+MAC: And StatCan's October G-D-P by industry Wednesday too, per the calendars.
+
+NORA: Thursday, U.S. jobless claims. And U.S. markets close early Thursday.
+
+MAC: Friday, Christmas. Everything's closed. Boxing Day falls on Saturday, so Canadian markets may take Monday the twenty-eighth off. Check before you plan anything around it.
+
+NORA: Then the end of the month. The Fed minutes from December are probably around the thirtieth, that's our guess from the usual timing.
+
+MAC: And then the stuff we've been carrying. January first, B.C.'s new royalties start, and the U.S. tariff threat on Canadian cars and steel kicks in unless there's a deal. January seventh, the Advantage vote. January tenth, the U.S.-China truce expires.
+
+NORA: January twelfth, Greenfire. January fifteenth, the deadline for Sprott to make a firm offer for Yellow Cake. January eighteenth, Canadian inflation. January twenty-seventh, Fed and Bank of Canada on the same day again.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker, fast.
+
+MAC: Rates. Nothing new. U.S. ten-year about four ninety-eight. P-C-E and the Bank of Canada deliberations Wednesday.
+
+NORA: Heavy oil. Still no new W-C-S print. We've gone two weeks without one we can trust. We'll keep looking.
+
+MAC: Copper. About five forty-six, flat on the week. Anglo-Teck, still nothing from China.
+
+NORA: Consolidation. Tidewater's done. Greenfire vote January twelfth. Advantage January seventh.
+
+MAC: Oil price. Brent about ninety, up about six percent on the week. Iran claims more tankers hit Saturday, unverified. And Carney says "almost there" on trade.
+
+NORA: A-I. Nasdaq up about five and a half percent on the week. Disclosure stands.
+
+MAC: Streams. Sprott and Yellow Cake still in talks.
+
+NORA: Freeport. Nothing new from the company. But today we did the whole of Cerro Verde. New ownership number, fifty-five point six six.
+
+[SIGN-OFF]
+
+MAC: That's Cerro Verde, JJ. Go update that ownership cell.
+
+NORA: And the tax cliff. See you tomorrow.
