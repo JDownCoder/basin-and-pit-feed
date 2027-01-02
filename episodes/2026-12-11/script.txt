@@ -1,0 +1,375 @@
+[Basin & Pit. Friday, December 11, 2026. Episode two. News cutoff 8:08 a.m. Mountain, Friday. Replaces the overnight draft.]
+
+MAC: Good morning, JJ. It's Friday, December eleventh, this is Basin and Pit, I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: So, today. Thursday was ugly. Wall Street had its worst day in about five weeks, and part of the reason was a data centre that stopped getting built because the money wasn't there. Then this morning oil's down about five percent because people think the Iran war might be winding down.
+
+NORA: And in the Pit, copper. Chile's biggest mine had a rough October, Codelco says its smelters are bleeding cash, and I'm going to use that to teach you the line in your Cerro Verde model that nobody explains.
+
+MAC: Also, quick note. If an early version of today's show landed in your feed overnight, this one replaces it. Same Thursday, but now we've got this morning too. News stops at about eight this morning, Mountain.
+
+[THE TAPE]
+
+MAC: The tape. Thursday first. The S&P 500 fell about two point nine percent to just over seven thousand and forty. The Dow fell almost sixteen hundred points, about three percent. Nasdaq down three. The VIX, the fear gauge, jumped to about twenty-six.
+
+NORA: And the S&P's now about ten percent off its October record.
+
+MAC: Which is where people start saying "correction" on TV. So why? Three things piled up. One, the Fed. It hiked a quarter point on Wednesday and signalled more next year. After the close Thursday, futures had about a seventy-three percent chance of another hike in January.
+
+NORA: Two, inflation.
+
+MAC: Yeah. November C-P-I was three point seven percent on the year, which was expected. But core was two point nine, up from two point six in October. Headline's only coming down because gas prices fell. The part the Fed watches went the wrong way.
+
+NORA: And three is the awkward one for us.
+
+MAC: Three is awkward. Nscale, an AI cloud company Nvidia's backed, paused building a data centre campus in West Virginia that was for Anthropic. CBS called it a forty-five billion dollar project, stopped over financing. And JJ, Anthropic makes Claude, and Claude writes this show. So, you know. Disclosure.
+
+NORA: We'll stick to what was reported.
+
+MAC: We will. Ben Emons at Fed Watch Advisors told CBS, quote, "The Nscale delay appears to be weighing most heavily on markets." So the cost of money goes up and the biggest borrowing story in the market wobbles, same day.
+
+NORA: Nvidia fell more than five percent. Caterpillar fell almost eight, worst in the Dow.
+
+MAC: Caterpillar's the one I'd remember. That's engines and power gen equipment. It's been trading like an AI build-out stock. Build looks shakier, the picks and shovels get sold too.
+
+NORA: Same logic that's been propping up copper names. Hold that.
+
+MAC: Toronto. The TSX fell eight hundred and thirty-four points to about thirty-four eight forty-six. Down about two and a quarter percent, and materials got hit hardest because of gold. Loonie dropped to sixty-nine point four US cents, from just under seventy.
+
+NORA: And this morning?
+
+MAC: Asia had a bad Friday. Nikkei down about three percent, Korea's Kospi down about four and a half, enough to trip a trading curb.
+
+NORA: Oof.
+
+MAC: Taiwan down about five. Europe opened down too, the Stoxx 600 off about one and a half percent at the open, per CNBC. But US futures were roughly flat before the open. So Wall Street isn't piling on yet.
+
+NORA: And yields came in.
+
+MAC: They did. The US ten-year finished Thursday around four point nine five. This morning it's around four point nine. People bought bonds to hide. Dollar's still strong though, on track for a seventh straight weekly gain according to Kitco.
+
+NORA: Commodities.
+
+MAC: Oil's the big one. Thursday's settle: W-T-I eighty-one ninety-one, Brent ninety eighteen. Overnight, Reuters had Brent around eighty-eight forty and W-T-I around eighty fifteen, both down about two percent. And by this morning Kitco had W-T-I under seventy-eight and Brent around eighty-six.
+
+NORA: So about five percent in a day.
+
+MAC: About five percent in a day, and on track for a weekly drop. Those are live prices, not settles, so they'll move. We'll get into why in the Patch.
+
+NORA: W-C-S?
+
+MAC: Heavy discount at Hardisty widened again. January W-C-S settled twenty-two seventy under W-T-I on Thursday, from twenty-two thirty-five the day before. Henry Hub, US gas, went the other way, up about six percent to about three eighty-seven, a ten-month high. A-E-C-O, I couldn't find a number I trust this morning, so I'm not giving you one.
+
+NORA: Metals. Thursday gold fell a hundred and fifty bucks, almost four percent, to about thirty-six eighty-two. Silver fell eight percent to about forty-three. This morning, a bounce. Kitco had gold around thirty-seven twenty-seven, up a bit over one percent, and silver up about two percent to about forty-three eighty-seven.
+
+MAC: Wait, so explain Thursday to me. Big scary day, and gold falls four percent? Isn't that where you hide?
+
+NORA: Good dumb question. Gold pays you nothing. When rates go up, holding something that pays nothing costs you more. Dollar's strong, so gold's pricier for everyone else. And on a day people need cash, they sell what's up, and gold had been up.
+
+MAC: Huh.
+
+NORA: It had jumped about two percent after the Fed on Wednesday. Thursday took all of that back and more.
+
+MAC: And this morning it's bouncing because yields and the dollar eased off.
+
+NORA: Right. And oil falling helps too, it takes some of the inflation worry out. Copper: LME was down about one percent Thursday morning London time at around twelve thousand two hundred and fifty a tonne. I don't have a clean close. Freeport fell almost five percent. Uranium spot's about ninety bucks a pound, basically flat.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Israel. Netanyahu's out. The Knesset voted fifty-eight to fifty on Thursday to approve a government led by Gadi Eisenkot, the former army chief.
+
+NORA: Fifty-eight to fifty. That's tight.
+
+MAC: It's a minority government. Al Jazeera says Ra'am, an Arab party, backed it, and eleven members of the Joint List abstained. Lieberman's defence minister, Lapid's foreign minister. And the line markets care about: Eisenkot said he sees no imminent need to restart US-Israeli strikes on Iran. Netanyahu had been pushing for that.
+
+NORA: And Netanyahu?
+
+MAC: Called it a government "based on lies" and says he'll be back. He's still got three corruption cases.
+
+NORA: Then Washington.
+
+MAC: Yeah. The House narrowly passed a resolution to stop the US war on Iran without congressional approval. It's nonbinding. Doesn't change anything on the water. But put that next to Israel's new PM and you can see why oil's sliding. One analyst at Phillip Nova told Reuters, quote, "markets are pricing in the possibility of peace, not peace itself."
+
+NORA: That's a good line, actually.
+
+MAC: It is. And Democrats take control of Congress on January third, so this probably isn't the last vote like it.
+
+NORA: Closer to home. Canada-US trade.
+
+MAC: Carney and Trump could meet at the G20 near Miami on Sunday and Monday. Reports say an interim deal is possible, but nothing's final.
+
+NORA: Would it kill the tariffs?
+
+MAC: Doesn't sound like it. The talk is it'd lower some of the steel, aluminum, auto and lumber tariffs, not get rid of them. Carney said a couple weeks ago they're in a "landing zone" but not there yet. I'd call it unconfirmed until we see something.
+
+NORA: And if it lands?
+
+MAC: Loonie moves first. Then steel, autos, lumber names. Last one: Trump posted that the Fed's policy is "INSANE," all caps, and blamed it for Thursday.
+
+NORA: Of course he did.
+
+[THE PATCH]
+
+MAC: The Patch. Four things. Oil first, because a five percent day matters for every budget in this city.
+
+NORA: So is the war premium just gone?
+
+MAC: Draining. Not gone. Look, the Gulf's still a mess. An A-N-Z analyst told Reuters ship attacks have spread past Hormuz, including the ship-to-ship transfer area off Fujairah. So the physical risk's still there. The market's just betting it gets better.
+
+NORA: And there's stuff pushing the other way.
+
+MAC: There is. The I-E-A said this morning Russian oil output fell almost nine percent in November. Ukrainian drones keep hitting their refineries and export kit.
+
+NORA: Nine percent's not small.
+
+MAC: No, it's not. I've only got the headline number confirmed, so I'll leave the barrels for Monday. And Goldman said tanker freight rates stay more than double historical averages through twenty twenty-seven. Which matters for us, because expensive freight is one of the things that widens the heavy discount.
+
+NORA: Okay so what's the view?
+
+MAC: My view, and it's a view. W-T-I under seventy-eight is still above most Canadian budget decks. Suncor's twenty twenty-seven plan, the one with twelve billion of buybacks, uses seventy-dollar W-T-I and seventy-five-dollar Brent. And Suncor says every dollar on W-T-I is worth about two hundred million in cash flow. So even after this week they've got cushion.
+
+NORA: And Barclays?
+
+MAC: Barclays raised its twenty twenty-seven Brent call to eighty-eight on Thursday, from eighty-five. Brent's below that already this morning. So the question for a banker is simple: what price did your client budget on? If it's ninety, ask why.
+
+NORA: Story two. W-C-S.
+
+MAC: Twenty-two seventy. Up from twenty-two thirty-five Wednesday and twenty-two thirty Tuesday. Small moves, same direction. Reuters said it's about ten bucks wider than this time in twenty twenty-four and twenty-five.
+
+NORA: Ten bucks a barrel on heavy. That's a lot.
+
+MAC: Yeah, no, that's a lot. Dylan White at Wood Mackenzie expects it to stay wide through twenty twenty-seven and twenty-eight. Canadian supply keeps growing, and Venezuelan barrels could come back.
+
+NORA: Where are those at?
+
+MAC: Venezuelan exports were about nine seventy thousand barrels a day in November, down about ten percent. Shipments to the US were about four fifty, down from almost eight hundred at the July peak. Some US refiners had quality problems with those barrels,
+
+NORA: Wait, what kind of problems?
+
+MAC: Water and sediment, reportedly. So and they've been bidding for Canadian heavy instead. That's been helping us. If Venezuela fixes it, that help goes away.
+
+NORA: Anything adding pipe?
+
+MAC: At the margin. Trans Mountain's using a drag-reducing additive, basically a chemical that makes the oil slide easier. Reuters said up to ninety thousand barrels a day, about ten percent.
+
+NORA: Not bad for a chemical.
+
+MAC: Not bad at all. Cheap capacity. Doesn't fix it. That's why everyone keeps talking about Pacific Link, the thirty-five to forty-four billion dollar West Coast pipe we talked about yesterday. Decision's not until early twenty twenty-eight.
+
+NORA: So for two years, the discount's the discount.
+
+MAC: Pretty much. And here's a fun detail. Suncor's deck assumes a fifteen-dollar discount. It's at twenty-two seventy. That's a gap worth asking about on a call.
+
+NORA: Story three. Gas and power.
+
+MAC: Henry Hub's up about forty-seven percent in seven weeks, per Reuters. L-N-G plants are pulling about twenty billion cubic feet a day this month, on pace for a record. And speculators had the biggest bet against gas since February twenty twenty. So when it rose, they had to buy back.
+
+NORA: Short covering.
+
+MAC: Yeah. Real move, with a bit of extra fuel.
+
+NORA: And Texas.
+
+MAC: Texas is wild. Reuters reported that developers' own plans add up to about a hundred and eighty-four gigawatts of peak demand in Texas by twenty thirty-two. The record's about ninety-one. That's developers talking, not the grid operator's forecast.
+
+NORA: So double.
+
+MAC: Double, mostly data centres. But here's the useful part. The grid operator, ERCOT, reportedly disqualified eighteen data centre projects, about eleven thousand megawatts, as not viable. So even the regulator is saying a lot of these are, like, PowerPoint data centres.
+
+NORA: Which ties back to Thursday.
+
+MAC: Totally. Same question as Nscale. Who's actually paying for these? For Alberta gas, the bull case is data centres burning our gas for power. The bear case is half of them never get financed. I'd want to see signed contracts before I put any of it in a model.
+
+NORA: Story four. Deal file.
+
+MAC: Quick ones. Tamarack Valley. A BOE Report feature walks through how they turned into a Clearwater heavy oil pure-play. After the Headwater deal, more than eighty thousand barrels a day of Clearwater, over fifteen hundred sections of land, over three thousand drilling spots. The point was the sales mattered as much as the buys.
+
+NORA: Consolidation thread.
+
+MAC: Yep. Parex had an investor day Wednesday. Calgary-listed, produces in Colombia. Targeting a hundred and fifteen thousand barrels a day by twenty twenty-nine, from about eighty-nine thousand in November. About six hundred million US a year of capex. Says about a billion of free cash over three years at eighty-dollar Brent. Guidance January eighteenth.
+
+NORA: Eighty-dollar Brent. Hm.
+
+MAC: Yeah. Brent's at eighty-six this morning. That deck's closer to the line than it was on Monday.
+
+NORA: Okay. Next.
+
+MAC: Then Coelacanth, Montney, northeast B-C. Three wells averaged about sixteen hundred barrels of oil equivalent a day each, but only over the last eight hours of cleanup, so early. The number I care about is cost. Eight point one million a well to drill and complete, down about eleven percent from their last pad.
+
+NORA: Why does that matter?
+
+MAC: Cheaper wells mean every gas valuation in B-C looks a bit better. And Monday's Tidewater. Tidewater Midstream shareholders vote at nine a.m. Calgary time on buying out the rest of Tidewater Renewables at point eight eight of a share each. I-S-S says vote for it. Close around the eighteenth.
+
+[THE PIT]
+
+NORA: The Pit. And I brought Priya in today, because a lot of this is about who pays for what. Priya was an M-and-A banker for years. Hi Priya.
+
+PRIYA: Hi. Happy to be here on a day when everything's on sale.
+
+NORA: Let's start with copper. Chile's October numbers came out Thursday from Cochilco, the government agency. Escondida, the world's biggest copper mine, BHP runs it, produced about a hundred and one thousand tonnes. Down about sixteen percent from last October.
+
+MAC: Sixteen percent's huge.
+
+NORA: It sounds huge. But last October was a strong month, about a hundred and twenty-one thousand. So it's partly a tough comparison. Codelco was down about five percent to about a hundred and five thousand tonnes. Chile overall, about four hundred and twenty-two thousand tonnes, down about seven percent.
+
+PRIYA: And Cochilco thinks Chile's whole year is down about eight percent, to about four point nine million tonnes.
+
+NORA: Right. Those mine numbers are as reported, I couldn't read Cochilco's own release.
+
+MAC: Noted.
+
+NORA: But that's our copper supply thread. The biggest copper country in the world is going backwards. Now, here's the weird part. Codelco's chair said its smelters could lose up to eight hundred million dollars in cash this year. He called smelting, quote, "currently a very bad business."
+
+MAC: Hold on. Less copper coming out of the ground and the smelter's losing money? I'd have thought scarce is good.
+
+NORA: Scarce is good if you own the mine. If you own the smelter, scarce is terrible. I'll explain that properly in Classroom, because it's the line in JJ's model. Short version: China has about half the world's smelting capacity. Chile has about six percent. Too many smelters chasing too little concentrate.
+
+PRIYA: And the people who win are the miners selling concentrate. That's Cerro Verde.
+
+NORA: Exactly. Hold that. Next, gold costs. There was a big conference in London this week, and Northern Miner wrote it up. The theme was costs aren't coming down. Alamos said its all-in sustaining cost was about nineteen fifty-six an ounce last quarter, up forty-two percent from a year ago. Eldorado about twenty fifty.
+
+MAC: All-in sustaining cost. Remind me.
+
+NORA: A-I-S-C. The cash cost to mine an ounce, plus what you spend just to keep the mine going: replacing trucks, raising the tailings dam, a slice of head office, royalties. Doesn't include building a new mine. Gold companies quote it because it's closer to "what does an ounce really cost us."
+
+PRIYA: And there was a nice quote from one of the executives. "Shareholders don't own ounces in the ground; they own businesses."
+
+NORA: Which is the polite version of: stop telling me about your resource, tell me about your margins.
+
+PRIYA: And that's NexGold. Thursday they put out a new feasibility study on Goldboro, their gold project in Nova Scotia. Stock fell thirty percent to seventy-nine cents.
+
+MAC: Thirty percent. What was in it?
+
+PRIYA: Capex, the cost to build, went to six hundred and seventy-six million Canadian. In twenty twenty-one it was two seventy-one. So two and a half times. All-in sustaining cost up eighty-two percent to fifteen forty-two US an ounce. And the grade fell, from about two point three grams a tonne to about one point three.
+
+NORA: Grade's how much gold's in each tonne of rock. A gram's about a paperclip. So you're moving almost twice the rock for every ounce. Costs are per tonne, revenue's per ounce. That's why the cost per ounce jumped.
+
+PRIYA: And at a gold price of thirty-five hundred, the study gets a twenty-six percent after-tax return. Fine. But gold's at about thirty-seven twenty this morning. So their price assumption's only about six percent under spot. That isn't much cushion.
+
+MAC: And the money?
+
+PRIYA: That's the problem. In US dollars, the build is about four seventy-three million. They've got a non-binding letter from Appian for up to a hundred and seventy-five million of debt. That's a start. And their whole company's now worth about two hundred million Canadian. So they need to raise more than they're worth, after a thirty percent drop.
+
+NORA: Now compare that to Rio. Yesterday we told JJ Rio sold the silver from Kennecott, in Utah, to Franco-Nevada for two and three quarter billion. We've read the terms now.
+
+PRIYA: They're textbook. Franco gets silver equal to ninety-five percent of what's in Kennecott's concentrate, with payability fixed at ninety percent. After ninety-five million ounces, that drops to about sixty-three percent. Franco pays fifteen percent of the silver price for each ounce. First deliveries mid-twenty twenty-seven.
+
+MAC: And Franco bought silver the day before silver fell eight percent.
+
+PRIYA: Doesn't matter much to them. They pay fifteen percent of the price. Silver could fall a lot and they still make money on every ounce.
+
+NORA: Nice.
+
+PRIYA: And how they paid is fun: cash, some money from a royalty buyback, and a new one billion dollar term loan from C-I-B-C and B-M-O. Two Canadian banks. That's the kind of deal you'd see from the inside.
+
+NORA: So, Rio, a running mine, raises almost three billion selling a by-product. NexGold, a mine that isn't built, can't get the money together. Same week.
+
+PRIYA: Money's easy for producing assets and hard for development assets. Especially when rates are going up.
+
+NORA: One more on financing. This morning, Mineral Resources in Australia sold thirty percent of its lithium business to POSCO, the Korean steelmaker, for seven hundred and sixty-five million US.
+
+PRIYA: And look what they do with the money. They're paying off seven hundred and fifty million of bonds that cost them nine and a quarter percent. Saves about sixty-nine million a year in interest.
+
+MAC: Nine and a quarter. Ouch.
+
+PRIYA: Yeah, that's what lithium did to them. So they sell a minority stake to a strategic buyer, keep control, keep operating, and kill their most expensive debt. That's a playbook. You'll see it again.
+
+NORA: Quick hits. G7 critical minerals: Canada's resources minister Tim Hodgson says price floors and offtakes are likely, but gave no numbers. So say "on the table," not "coming."
+
+MAC: Got it.
+
+NORA: Teck is looking at an eight hundred and fifty million dollar expansion at its Trail smelter for germanium, antimony and gallium. And Anglo-Teck is still waiting on China's competition regulator. Teck's CEO said last week he's confident. Target close is by March.
+
+MAC: Freeport?
+
+NORA: Nothing on Grasberg or Cerro Verde. Stock fell with everything else. Priya, thanks.
+
+PRIYA: Anytime. Somebody check on NexGold.
+
+[CLASSROOM]
+
+MAC: Classroom.
+
+NORA: So yesterday we did the equation: payable metal equals tonnes, times grade, times recovery, times payability. Today's the next line down. Treatment and refining charges. T-C-R-Cs.
+
+MAC: The smelter's fee.
+
+NORA: Right. A mine like Cerro Verde's concentrator doesn't make copper metal. It makes concentrate, which is crushed rock that's maybe a quarter copper. Then it sells that to a smelter.
+
+MAC: Okay.
+
+NORA: The smelter pays you for the payable copper at the metal price, and then subtracts a fee for melting it down and refining it. The treatment charge is per tonne of concentrate. The refining charge is per pound of copper.
+
+MAC: Okay. So how does the smelter lose money?
+
+NORA: Because that fee is the smelter's revenue. It's basically all they make. When there's lots of concentrate, miners compete for smelter space, and the fee goes up. When concentrate is scarce, like now, with Escondida and Codelco down, smelters compete for the rock, and the fee goes down. Sometimes way down.
+
+MAC: So Escondida having a bad month is bad for BHP, and worse for every smelter.
+
+NORA: Exactly. And it's good for anyone selling concentrate whose mine is running fine. Because they're paying a smaller fee.
+
+MAC: So where's this in JJ's model?
+
+NORA: In the concentrator revenue. You've got copper price times payable pounds. Then you subtract T-C-R-Cs, and freight to get the concentrate to the smelter. What's left is the net smelter return. That's what the mine actually gets paid.
+
+MAC: And the leach side?
+
+NORA: Doesn't have it. Leach makes cathode right at the mine. Finished metal. No smelter, no fee. So that's another reason to keep the two lines separate. If T-C-R-Cs move, only the concentrator side moves.
+
+MAC: What would you tell him to check?
+
+NORA: Two things. One, what T-C-R-C assumption is in the model, and when was it last updated. If someone put in a number from a couple years ago when smelters had more pricing power, the model's probably too conservative right now.
+
+MAC: Interesting.
+
+NORA: Two, is it hard-coded, or linked to an input? It should be an input. It's one of the things that moves.
+
+MAC: And I'll say this. I don't have today's benchmark T-C number for you, so I'm not going to make one up. But the direction's clear from Codelco. Their chair wouldn't be talking about eight hundred million of losses if fees were healthy.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. An MD comes by and says: "Oil's down five percent this week. How safe is Suncor's buyback?"
+
+NORA: What does JJ build?
+
+MAC: A sensitivity table. Rows are W-T-I, say sixty to ninety in five-dollar steps. Columns are the W-C-S discount, say fifteen, twenty, twenty-five. Start with their own numbers: the twenty twenty-seven deck is seventy W-T-I, fifteen-dollar discount, and they say each dollar of W-T-I is about two hundred million of cash flow.
+
+NORA: And then?
+
+MAC: Take cash flow, subtract their capex, which they've guided to about five point eight to six billion, and the dividend. What's left is what can pay for the buyback.
+
+NORA: Okay.
+
+MAC: Then you see where the line crosses twelve billion. The point isn't to be precise. It's to tell the MD, "they can keep it up unless W-T-I goes below X with the discount at Y."
+
+NORA: And the discount's at twenty-two seventy, not fifteen.
+
+MAC: Right, so that column matters. One honest caveat: Suncor owns refineries, so a wide heavy discount isn't all bad for them. They buy cheap heavy for some of their plants. A good analyst puts that in a footnote. A great one builds it in.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker.
+
+NORA: One, rates. The hikes started to hurt. Futures show about a seventy-three percent chance the Fed goes again in January. The Bank of Canada still looks more likely to pause. Both meet January twenty-seventh.
+
+MAC: Two, heavy oil. W-C-S widened again to twenty-two seventy. Wood Mac sees it wide through twenty twenty-eight. Freight stays expensive, per Goldman.
+
+NORA: Three, copper supply. Escondida down sixteen percent in October, Codelco down five, smelters losing money. Anglo-Teck still waiting on China.
+
+MAC: Four, consolidation. Tamarack's a Clearwater pure-play, Parex wants a hundred and fifteen thousand barrels a day, Tidewater votes Monday.
+
+NORA: Five, oil price. War premium draining. Brent around eighty-six this morning, from ninety Thursday. Russia's output dropping is the thing that could stop the slide.
+
+MAC: Six, AI. The Nscale pause hit everything from Nvidia to Caterpillar. And ERCOT throwing out eleven thousand megawatts of data centres says the same thing from a different angle.
+
+NORA: Seven, streams and mine financing. Rio's Kennecott stream on one side, NexGold's capex blowout on the other. Plus MinRes selling a lithium stake to pay down nine percent debt.
+
+MAC: Watch list. Rig count this afternoon. Sunday and Monday, the G20 near Miami and a possible Carney-Trump meeting. Monday, the Tidewater vote. And around the eighteenth, Saturn closes its Viking deal.
+
+[SIGN-OFF]
+
+NORA: That's the show. Have a good Friday, JJ.
+
+MAC: Enjoy the weekend. Tomorrow's the week in review. See you then.

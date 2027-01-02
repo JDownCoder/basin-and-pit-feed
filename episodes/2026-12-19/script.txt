@@ -1,0 +1,451 @@
+[Basin & Pit. Saturday, December 19, 2026. Episode ten. Week in review. News cutoff about 7:03 a.m. Mountain, Saturday.]
+
+MAC: Good morning, JJ. Saturday, December nineteenth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Saturday, so it's the week in review. Slower pace. Quick look at how Friday closed, and then the week in oil, which went from a four-month low to about ninety bucks Brent in three days.
+
+NORA: In the Patch, Tidewater actually closed its deal on Friday. And South Bow, Kelt, and B.C. quietly opening the door to gas-fired power.
+
+MAC: In the Pit, Sprott wants to buy Yellow Cake. Two funds that hold nothing but uranium in a vault.
+
+NORA: Which sets up the long lesson. Why does a pile of uranium trade for less than the uranium's worth? And what that means for the number at the bottom of your Cerro Verde model.
+
+MAC: Priya's coming by for that one.
+
+[THE TAPE]
+
+MAC: Okay, Friday. Quad witching, so a weird day. But the U.S. had a good one. S&P up about one and a half percent, to about seventy-three hundred. Dow up about six hundred points. Nasdaq up almost two.
+
+NORA: On top of Thursday.
+
+MAC: On top of Thursday, which was the S&P's best day since late November. Up about three percent. By my math, the S&P was up a bit over three percent on the week.
+
+NORA: And that's off a week that started ugly. Tuesday the Dow erased its whole gain for the year.
+
+MAC: Yeah. Then chips ran. Then Micron reported Thursday night and guided a bit light.
+
+NORA: Micron fell more than five percent after hours Thursday. We couldn't confirm how it finished Friday. But the market clearly didn't care.
+
+MAC: T-S-X?
+
+NORA: Up about seven tenths of a percent Friday, to about thirty-four seven-eighty. Energy led, up about two and a half percent. BlackBerry jumped almost nine on a revenue beat.
+
+MAC: Energy leading. That's ninety-dollar Brent showing up in the index.
+
+NORA: On the week, the T-S-X was about flat. Sources disagree on whether it squeaked out a gain or was down a couple tenths, so call it flat.
+
+MAC: Rates.
+
+NORA: U.S. ten-year about four ninety-eight. Up about nine basis points on the week. Markets have about an eighty-five percent chance of a Fed hike in January. And about sixty percent for another one in March.
+
+MAC: Wait. March too?
+
+NORA: That's what Trading Economics says the pricing is. Two hikes in the first quarter is on the table.
+
+MAC: Okay, that's new. A few weeks ago people were arguing about whether the Fed was done.
+
+NORA: And Goolsbee, from the Chicago Fed, said Thursday that A-I investment is pushing prices up. So the A-I boom is now part of the inflation argument.
+
+MAC: Which is kind of funny. The thing that saved the stock market this week is also the reason rates go up.
+
+NORA: Kind of, yeah. And the U.S. dollar's on its longest winning streak in more than three years, per Reuters. Loonie around a dollar forty-four per U.S.
+
+MAC: And Canadian data?
+
+NORA: October retail sales, out Friday from StatCan. Down one percent. Volumes down more. Autos down two and a half. Gas stations up, third month in a row.
+
+MAC: Because gas got more expensive, not because people bought more.
+
+NORA: Right. Nine of ten provinces down. And the early read for November is down another two tenths.
+
+MAC: So the Canadian consumer's tired. Which matters for the Bank of Canada. Their summary of deliberations comes out Wednesday.
+
+NORA: Commodities?
+
+MAC: Oil. W-T-I about eighty-one and a quarter Friday. Brent about ninety. Both up roughly five percent on the week.
+
+NORA: And it hit a four-month low earlier in the week.
+
+MAC: Yeah. Then Wednesday up about three percent, Thursday up about four. The whole thing is the tanker attacks. We'll get to it.
+
+NORA: Gold went the other way. Spot about thirty-six fifty-five, down about one percent Friday, down about two percent on the week. Second weekly loss in a row.
+
+MAC: Strong dollar, hikes coming.
+
+NORA: Gold hates both. Silver about forty-two and a half, also on track for a second weekly drop. Copper around five forty a pound on COMEX, a touch lower Friday.
+
+MAC: And U.S. rigs?
+
+NORA: Up four, to six-twelve. Highest since April of last year. All of the gain was oil rigs.
+
+MAC: Eighty-dollar W-T-I does that. Drillers don't wait for permission.
+
+[OUTSIDE OUR LANE]
+
+NORA: Outside our lane. The big one all week was Iran.
+
+MAC: On Thursday Iran hit at least eight tankers across the Middle East. That's the most in one day since the war started in February. Six of the eight were carrying crude.
+
+NORA: Two got hit by drones loading near Basra, in Iraq. One caught fire. Crews evacuated.
+
+MAC: And the analysts are pretty careful here. One guy, Tim Waterer at K-C-M Trade, said it's adding risk premium, but it's not actually cutting flows through Hormuz yet.
+
+NORA: So the price is pricing fear, not missing barrels.
+
+MAC: Yeah. Which means it can come out as fast as it went in. That's what happened two weeks ago.
+
+NORA: Second. Canada-U.S. trade. At the G20 in Florida last weekend, Carney said there was no real progress, but there's a "landing zone."
+
+MAC: And the U.S. trade rep, Greer, said they're at the "five-yard line." Autos, steel and aluminum are what's left.
+
+NORA: Which is basically everything that matters.
+
+MAC: Pretty much. And the date is January first. Steeper U.S. tariffs on Canadian autos are set to kick in. Carney was asked if Canada can avoid them, and he said, "We'll see about that."
+
+NORA: Not the most confident answer.
+
+MAC: No. He also said Canada won't sign a bad deal to avoid a worse outcome. So, JJ, January first is a real date for anybody covering autos or Ontario manufacturing.
+
+NORA: Third, Trump and Xi had dinner at the G20. About two and a half hours. No deals announced. The U.S.-China trade truce expires January tenth.
+
+MAC: Another cliff.
+
+NORA: Another cliff. And Ukraine. The biggest prisoner swap of the war, about a thousand prisoners, five hundred from each side, with more expected. And short ceasefires over Christmas and New Year's. We'll see.
+
+MAC: And Lee from South Korea is at Mar-a-Lago with Trump. Alaska L-N-G is on the agenda. No readout before we recorded.
+
+NORA: Which matters to us because Alaska competes with B.C. for the same Asian buyers.
+
+[THE PATCH]
+
+MAC: The Patch. Week in review. I'll start with the one that actually closed. Tidewater.
+
+NORA: Finally.
+
+MAC: Friday morning, Tidewater Midstream closed its deal to buy the part of Tidewater Renewables it didn't already own. They owned about sixty-two percent. Now it's a hundred.
+
+NORA: All shares?
+
+MAC: All shares. Point eight eight of a Midstream share for each Renewables share. About twelve point nine million new shares. So old Midstream holders own about sixty-four percent of the combined company, and the Renewables holders own the rest.
+
+NORA: And this is the same idea as South Bow on Thursday. Buy out your partner, clean up the structure.
+
+MAC: Same family of deal. And they refinanced at the same time. Three hundred fifty million of secured facilities. A two-fifty revolver and a hundred million term loan.
+
+NORA: And guidance.
+
+MAC: Twenty twenty-seven adjusted EBITDA, three thirty to three sixty million. Capex only thirty-five to forty-five million.
+
+NORA: That's low.
+
+MAC: It's low because it's mostly maintenance. But watch this part, JJ. They also say they expect thirty to forty million next year from changes to the federal Clean Fuel Regulations.
+
+NORA: Which aren't final.
+
+MAC: Not final. They're still proposed. And the plan assumes those credits show up in the first half of next year.
+
+NORA: So a chunk of next year is a policy bet.
+
+MAC: Thirty to forty million against a guide of three-something hundred. So roughly a tenth. My view: fine deal, but if I'm a lender, I want to see the number without it.
+
+NORA: Okay. South Bow.
+
+MAC: Thursday. South Bow buys PetroChina's half of the Grand Rapids pipeline. About six hundred forty million U.S. Adds about seventy-five million of EBITDA. Contracts run to twenty forty-three.
+
+NORA: And the lawsuit goes away.
+
+MAC: Lawsuits and the arbitration, settled when it closes. Which is the part I like. PetroChina had been trying to buy South Bow's half. Now it's the reverse.
+
+NORA: Leverage, though.
+
+MAC: Four point three times at the end of September. Target is four. They say it goes up a bit in the first half of next year, then back to about four point three by the end of twenty twenty-seven. So no closer to target.
+
+NORA: Which is the question we said you'd get asked. When does it get to four?
+
+MAC: And they don't really say. Then Kelt. That was Thursday too. Twenty twenty-seven budget, four seventy million. Up from three ninety-five.
+
+NORA: Growth?
+
+MAC: Thirty-one percent production growth, to about sixty-five to sixty-seven thousand boe a day. And the deck is seventy-two dollar W-T-I.
+
+NORA: While W-T-I's at eighty-one.
+
+MAC: Right. That's been the theme all week. Producers budget low. They don't trust the war price. And honestly, I wouldn't either.
+
+NORA: Did anything happen with the bigger picture? M-and-A?
+
+MAC: Yeah. Reuters, Wednesday. Canadian oil and gas M-and-A this year is more than forty-eight point eight billion. Up fifty-four percent. Best since twenty fourteen.
+
+NORA: And the record?
+
+MAC: Fifty-four point seven, in twenty twelve. So close, not quite. Seventy-three deals versus forty-six last year. And Shell buying ARC is about forty-five percent of the dollar value by itself.
+
+NORA: So one deal is half the number.
+
+MAC: Yeah, no, that's the asterisk. Take out Shell-ARC and it's a good year, not a record year.
+
+NORA: And B.C.
+
+MAC: Two B.C. things this week. Starting January first, a new royalty regime. And then on Friday, B.C. said it's changing the Clean Energy Act. Right now B.C. has to get a hundred percent of its power from clean sources. They're dropping that to ninety-three.
+
+NORA: So seven percent room for gas.
+
+MAC: That's the idea. BC Hydro and FortisBC get room to build gas-fired power. And cutting emissions no longer gets top priority over everything else.
+
+NORA: That's a big change in tone for B.C.
+
+MAC: It's a big change in tone. In volume, it's small. But it's new local demand for Montney gas. And if you're an AECO bull, you'll take any new buyer.
+
+NORA: Anything on Ottawa?
+
+MAC: Bill C-39 became law. One-year federal reviews for big projects. Pacific Link and LNG all run through that. And Waseca, the heavy oil play in Saskatchewan. Five times the production it had in twenty twenty. About a hundred twenty-five thousand barrels a day now.
+
+NORA: That's a lot of barrels nobody talks about.
+
+MAC: Nobody talks about it. Five companies have about ninety percent of it. That's a short list of buyers and sellers, which, JJ, is exactly where deals come from.
+
+NORA: What didn't happen?
+
+MAC: Saturn's Viking acquisition was supposed to close around Friday. We didn't see a closing release, so I'm not saying it closed. Still no fresh W-C-S print we could trust. And nothing new on Advantage or Greenfire. Their votes are in January.
+
+NORA: And south of the border?
+
+MAC: Diamondback closed its Double Eagle deal in the Permian. Two point one five billion cash plus stock. Shale's still consolidating too. And Goldman says tanker rates stay high until the war ends.
+
+NORA: Which hurts the barrel that has to get on a ship.
+
+MAC: Which is our barrel out of Vancouver. So the war's good for the price, bad for the discount. That's been the push and pull all month.
+
+[THE PIT]
+
+NORA: The Pit. Gold and silver, second down week in a row. Mostly the dollar and the Fed. Copper flat-ish.
+
+MAC: So the deals were the story.
+
+NORA: The deals were the story. First Majestic and Endeavour Silver was Wednesday. We did it Thursday, so quick reminder. All shares, about two point six billion. Endeavour holders end up with about thirty-one percent.
+
+MAC: And the premium shrank because First Majestic's stock dropped.
+
+NORA: Right. Fixed ratio. Then Friday, a weirder one. Sprott Physical Uranium Trust wants to buy Yellow Cake.
+
+MAC: Explain what those are, because they're not mines.
+
+NORA: They're not mines. They're funds that buy uranium and keep it. That's the whole business. Sprott holds about eighty-two million pounds. Yellow Cake's listed in London.
+
+MAC: And the price?
+
+NORA: About one point four six billion pounds sterling. About one point eight seven billion U.S. An eleven percent premium to Thursday's close. Combined, about ten billion dollars, a hundred six million pounds of uranium.
+
+MAC: Wait. Pounds of uranium, and pounds sterling. Same deal.
+
+NORA: Yeah, sorry. Two kinds of pounds. Welcome to London.
+
+MAC: Okay, so why do it?
+
+NORA: So, at Thursday's close, Sprott traded about sixteen percent below the value of its uranium. Yellow Cake was about twenty-four percent below.
+
+MAC: So the market's saying a pound of uranium in Yellow Cake's vault is worth about seventy-six cents on the dollar.
+
+NORA: That's exactly what it's saying. And that's our lesson today, so hold that thought.
+
+MAC: Does it move the uranium price?
+
+NORA: One analyst, David Talbot at Red Cloud, said it doesn't affect spot. It's moving pounds from one vault to another. Not buying new ones. It's not final either. Under U.K. rules Sprott has to make a firm offer or walk by January fifteenth.
+
+MAC: Okay. Chile.
+
+NORA: Codelco. Northern Miner says they're studying keeping the Chuquicamata open pit running to twenty thirty-eight. Right now the plan ends open-pit mining in early twenty twenty-nine.
+
+MAC: Why?
+
+NORA: Because the underground mine isn't working the way they planned. It was supposed to do about a hundred forty thousand tonnes of ore a day by now. It's doing about seventy.
+
+MAC: Half.
+
+NORA: Half. Chuquicamata's copper output is down about twelve percent this year. They took a three-billion-dollar writedown on the division. And Codelco's chairman expects about one point two million tonnes, this year and next. Flat.
+
+MAC: And somebody said it's not closing.
+
+NORA: Management said, "Chuquicamata is not closing." Which is a thing you only say when people are asking.
+
+MAC: Ha. Yeah.
+
+NORA: So for copper supply, the biggest producer in the world can't grow. That's part of why the long-term bulls don't care about this month's low.
+
+MAC: And streams. Wheaton.
+
+NORA: Wheaton put fifty million U.S. into Gold X2's Moss project in northwestern Ontario. For that they get a one and a quarter percent royalty on gold. That's the opening. The bigger prize is a stream of at least five hundred million.
+
+MAC: Explain the buyback.
+
+NORA: Gold X2 can buy the royalty back if they sign a stream of five hundred million plus. But it's expensive. They repay Wheaton plus a fifteen percent return. Plus a bonus tied to any rise in gold.
+
+MAC: So Wheaton gets paid either way.
+
+NORA: Pretty much. It's a foot in the door with a guaranteed return. And keep Moss in mind, because I'm going to use it in the lesson.
+
+MAC: Anything closer to home?
+
+NORA: Alberta wants a lithium industry. Thursday they proposed a two-year royalty holiday for new lithium-from-brine projects. Then one percent of revenue for five years. Then five percent for three. Then nine.
+
+MAC: And Saskatchewan?
+
+NORA: Three percent for the life of the project. Northern Miner ran the math. On a hundred million of annual sales, Alberta collects about twenty million in the first ten years, Saskatchewan about twenty-four. By year eleven, Alberta's ahead.
+
+MAC: So cheap early, expensive later.
+
+NORA: Which is what a developer wants, honestly. Cheap while you're paying back the plant. And one last thing. The U.S. got its first direct bulk copper shipment from Angola. About twelve thousand tonnes, through the Lobito rail corridor the U.S. helped pay for. Small. But it's the U.S. building a supply route that doesn't touch China.
+
+MAC: Freeport? Anglo-Teck?
+
+NORA: Nothing new on either. Anglo-Teck's still waiting on China.
+
+[CLASSROOM: WHY THINGS TRADE BELOW NAV]
+
+MAC: Okay, the long lesson. Priya's here. Hi, Priya.
+
+PRIYA: Morning, Mac. Morning, JJ.
+
+NORA: So JJ, you've built a NAV for Cerro Verde. You add up all the future cash, discount it, and get a number. Today's question is why the market almost never pays that number.
+
+MAC: And Yellow Cake is the cleanest example you'll ever see.
+
+PRIYA: It really is. Because there's no model risk. Yellow Cake's NAV is just pounds of uranium times the uranium price. Nobody argues about grade or recovery. And it still traded twenty-four percent below that.
+
+MAC: So why? Like, why wouldn't somebody just buy the shares and get cheap uranium?
+
+PRIYA: Because you can't get the uranium out. As a shareholder, you can't walk into the vault and take your share. You can only sell to another shareholder. So the share price floats on whatever the next buyer will pay.
+
+NORA: There's no redemption.
+
+PRIYA: Right. With a normal E-T-F, if it trades below its holdings, big traders buy the shares and swap them for the underlying stuff. That closes the gap. Here, you can't. So the gap just sits there.
+
+MAC: What else?
+
+PRIYA: Costs. The fund pays fees and storage every year. Uranium doesn't pay a dividend. So holding it costs money and earns nothing until you sell. The market charges for that.
+
+NORA: And sentiment.
+
+PRIYA: Sentiment's a big one. When people are excited about uranium, these things trade at a premium and the funds sell new units to buy more. When people cool off, the discount opens up. It's kind of a mood ring for the sector.
+
+MAC: So how does a deal fix it?
+
+PRIYA: It doesn't fix it so much as split it. Let's do rough math. Mine, not the article's. If Yellow Cake trades at about seventy-six percent of NAV, and you pay an eleven percent premium on that, you're paying about eighty-four percent of NAV.
+
+MAC: So Yellow Cake holders get a bump, but they're still selling uranium for about eighty-four cents on the dollar.
+
+PRIYA: Yep. And the buyer gets uranium for eighty-four cents. That's the pitch.
+
+NORA: Unless the buyer pays in its own units.
+
+PRIYA: That's the question I'd ask first. The article we read doesn't say how it's paid. If Sprott pays with its own units, and those trade sixteen percent below their own NAV, then you're kind of swapping one discount for another.
+
+MAC: Discount for discount.
+
+PRIYA: The NAV math looks different from the share-price math. JJ, that's the thing to check on any all-share deal between two companies trading below NAV. Same lesson as First Majestic on Thursday. What's the currency worth?
+
+NORA: Okay. Now take that to a mine, because it gets worse.
+
+MAC: Worse how?
+
+NORA: Yellow Cake has a twenty-four percent discount with zero model risk. A mine has all the Yellow Cake problems. You can't redeem the copper, it costs money to run, sentiment swings. And then on top of that, your NAV might just be wrong.
+
+MAC: Codelco.
+
+NORA: Codelco's the perfect example. Somebody built a NAV for Chuquicamata underground that assumed a hundred forty thousand tonnes a day. It's doing seventy. Three billion dollars written off. That's the kind of thing the market is pricing when it says "I'll pay eighty cents."
+
+PRIYA: And capex. Northern Miner's headline this week was that I-80 Gold's capital cost at one project more than doubled. If you double the capex in a NAV, a lot of the value just goes away.
+
+NORA: Then there's the development stage. That's where Moss comes in. Gold X2's study says Moss is worth about two point two billion Canadian after tax, at a five percent discount rate.
+
+MAC: And the company's worth?
+
+NORA: About five hundred fifty-eight million. By my math, the market's paying about a quarter of the study NAV.
+
+MAC: A quarter. Okay, that's a lot.
+
+NORA: But think about what's still missing. It needs about two billion of capital to build. That study's an early-stage one. And the gold price in it is twenty-seven fifty. The market's saying, "Show me the money, the permits, and the mine."
+
+PRIYA: And that's why Wheaton's in there. When the market only pays a quarter of NAV for your equity, selling a royalty or a stream can be cheaper money than selling shares.
+
+MAC: Even with Wheaton charging fifteen percent if you buy it back?
+
+PRIYA: Even then, maybe. If your shares trade at a quarter of NAV, every share you sell gives away a lot of value. That's the trade-off a board looks at.
+
+MAC: Okay. So JJ's Cerro Verde. What does he do with this?
+
+NORA: Three things. First, the NAV you build is the starting point, not the answer. When a bank says a copper producer trades at, say, point eight times NAV, that number is market price over your model. So the model has to be honest or the multiple means nothing.
+
+MAC: Second.
+
+NORA: Know what drives the discount for your asset. For Cerro Verde, it's a big producing mine with a long life, so you're not paying the Moss discount. But you're in Peru, with community and tax risk. And it's a minority stake for anyone who isn't Freeport.
+
+PRIYA: Which ties back to Friday's lesson. If you own part of Cerro Verde, you're getting the attributable slice of the NAV, and maybe a minority discount on top.
+
+NORA: Third. When you run a sensitivity, add a line for the multiple, not just the copper price. Copper at the long-term price, discount rate, and then what happens at point seven, point eight, one times NAV. Because in a deal, that multiple is what moves the share price.
+
+MAC: So the multiple is an input too.
+
+NORA: It's an input. Most of the arguing in a deal is about the multiple, not the copper price.
+
+PRIYA: And one more for the deal side. When a target trades well below NAV, it's a target. That's literally the Yellow Cake story. Somebody looked at a twenty-four percent discount and said, "I'll take that."
+
+MAC: Okay. Thanks, Priya.
+
+PRIYA: Anytime. Have a good weekend, JJ.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say it's Tidewater, after the close.
+
+NORA: First page, the EBITDA bridge. Guidance of three thirty to three sixty, and a version with no Clean Fuel benefit. Show both, and be clear which one the thirty to forty million sits in.
+
+MAC: Then leverage.
+
+NORA: Net debt over EBITDA on both versions. And the revolver steps down from two-fifty to two-twenty by the end of March, so show how much room they actually have.
+
+MAC: And the share count.
+
+NORA: Pro forma shares, with the twelve point nine million new ones. And cash flow per share, before and after. Did buying the rest of Renewables help per share, or just make the company bigger?
+
+MAC: And if you were on the uranium deal?
+
+NORA: Two columns for each fund. Price, NAV per share, discount. Then the offer as a percent of NAV, not just a premium to price. That's the page the board actually reads.
+
+[THREAD TRACKER AND WEEK AHEAD]
+
+NORA: Thread tracker.
+
+MAC: Rates. Ten-year about four ninety-eight. Markets price a January hike at about eighty-five percent, and March is live. Canadian retail sales fell one percent.
+
+NORA: Heavy oil. Still no W-C-S print we trust. Goldman says freight stays high. Waseca is quietly a hundred twenty-five thousand barrels.
+
+MAC: Copper. Flat-ish. Codelco can't grow, Chuquicamata's underground is at half speed. Anglo-Teck still waiting on China.
+
+NORA: Consolidation. Tidewater closed. South Bow buys out PetroChina. Canadian M-and-A near a record. Saturn not confirmed closed.
+
+MAC: Oil price. Brent from a four-month low to about ninety in a week on tanker attacks. Producers still budget low.
+
+NORA: A-I. Big chip rally Thursday. Micron guided light. And now the Fed's talking about A-I as an inflation source.
+
+MAC: Streams. Wheaton's in at Moss with a path to a five-hundred-million stream.
+
+NORA: Freeport. Nothing new.
+
+MAC: West Coast. Lee and Trump talking Alaska L-N-G. B.C. opens the door to gas power.
+
+NORA: And the week ahead. It's Christmas week, so it's light. Wednesday, the Bank of Canada's summary of deliberations. U.S. P-C-E inflation next week. And the Ukraine holiday ceasefires, if they hold.
+
+MAC: Then the January pile. January first, B.C.'s new royalties, Alberta's lithium royalty if it goes ahead, and the U.S. auto tariffs. January seventh, Advantage votes. January tenth, the U.S.-China truce runs out. January twelfth, Greenfire. January fifteenth, Sprott's deadline on Yellow Cake.
+
+NORA: Tomorrow's Sunday. One deep explainer and the full calendar.
+
+[SIGN-OFF]
+
+MAC: That's the week. If someone asks you about the uranium deal on Monday, say, "Yellow Cake traded at about three-quarters of what it owns, and Sprott wants the discount." That's the whole thing.
+
+NORA: And ask how they're paying.
+
+MAC: See you tomorrow, JJ.

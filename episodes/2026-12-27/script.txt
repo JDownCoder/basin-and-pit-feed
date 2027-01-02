@@ -1,0 +1,515 @@
+[Basin & Pit. Sunday, December 27, 2026. Episode eighteen. Sunday deep explainer: the oil sands. News cutoff about 8:04 a.m. Alberta time, Sunday. Markets shut since Thursday; oil trades again Monday; T-S-X shut Monday, back Tuesday.]
+
+MAC: Good morning, JJ. Sunday, December twenty-seventh. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Sunday, so one big explainer and then the week ahead. And today it's the oil sands. The whole thing. Where the oil is, how it comes out of the ground, what it costs, and why it sells at a discount.
+
+NORA: Which, for a guy about to work in Calgary natural resources, is kind of the job.
+
+MAC: Kind of the job. We've got a mining engineer coming in for the mining part, because an oil sands mine is just a very big mine.
+
+NORA: Before that, a weekend check. Los Bronces got a court ruling last night. And there were two more tanker hits near Saudi Arabia.
+
+MAC: And at the end, the calendar. Short week again. New Year's.
+
+[WEEKEND CHECK]
+
+NORA: Okay. Los Bronces first, because it moved.
+
+MAC: Yesterday you said the court hadn't ruled.
+
+NORA: It hadn't at our cutoff. It ruled later Saturday. Chile's Second Environmental Court approved the regulator's request. The halt at Anglo's mine now runs to January fifteenth.
+
+MAC: The regulator asked for up to thirty days.
+
+NORA: Right, and the court gave it to the fifteenth. That's from Diario Financiero, BioBio, and Reuters picked it up this morning. It stops mining and processing. Safety and monitoring work keeps going.
+
+MAC: So January fifteenth is the restart date?
+
+NORA: No. That's the important bit. There's a separate closure order from Sernageomin, the mining safety regulator. That one doesn't have an end date. So January fifteenth is the earliest the environmental halt could lift. It's not when trucks start moving.
+
+MAC: Two locks on the door.
+
+NORA: Two locks. And the timing's awkward. The minister said back on the twenty-first that the snowmelt peaks around January tenth to fifteenth.
+
+MAC: So the halt runs out right at the peak.
+
+NORA: Right at the peak. Which is exactly when they'd want to see the water system hold.
+
+MAC: How's the water this weekend?
+
+NORA: Better. The government's update this morning says no new discharges. Inflow from the melt averaged about thirty-eight hundred cubic metres an hour Saturday. Friday was about forty-two sixty. The peak was fifty-one hundred on the nineteenth, the spill day.
+
+MAC: And what can they treat?
+
+NORA: The minister's number is about forty-five hundred an hour. So Saturday they were running around eighty-five percent of capacity. My math. And the holding pools are sixty percent full, down from sixty-seven.
+
+MAC: That's real headroom, compared to last week.
+
+NORA: It is. Last week it was about two percent. And the government says today that even a repeat of the fifty-one hundred peak could now be handled. That's their claim, we can't check it. But it's a cool weekend in late December. The hard part's in two weeks.
+
+MAC: And the Sunday test we flagged yesterday?
+
+NORA: So, small correction to how we put it. It's not a treatment test. It's a pumping system at the Pérez Caldera dam, which was supposed to start running nonstop today. No result yet. And fewer than half of the seventeen fixes the regulator wants are done. The minister says six, another count says seven.
+
+MAC: Then the meeting. The minister and Anglo's Chile boss.
+
+NORA: They agreed to set up a joint team on compensation, "regardless of legal responsibilities." That's in Anglo's own release. No amounts, no deadline, no list of who qualifies.
+
+MAC: So Anglo's agreed to pay, they just don't know how much yet.
+
+NORA: That's how I'd read it. And meanwhile three Santiago municipalities filed a criminal complaint Saturday. That's on top of the state's complaint and the environmental damage suit.
+
+MAC: Put a number on the lost copper.
+
+NORA: A consultant quoted in La Tercera puts it at about five hundred tonnes a day. Roughly a hundred and eighty million U.S. dollars of revenue a month. That's gross revenue, one estimate. From the nineteenth to the fifteenth, that's about fourteen thousand tonnes. My math, again.
+
+MAC: And for context, the mine made what, last year?
+
+NORA: About a hundred sixty-five thousand tonnes in twenty twenty-five. So about a month's worth. That's not the problem. The problem is nobody knows the end date.
+
+MAC: We said two to three months was the base case.
+
+NORA: Still my base case. January fifteenth is a floor. And if the melt peak goes badly, another extension's easy to imagine.
+
+MAC: Copper market cares?
+
+NORA: Chinese smelters didn't set any first-quarter processing fee guidance. Eighth quarter in a row. Spot treatment charges were minus a hundred seventy-two dollars a tonne on the eighteenth. Minus. Smelters are paying miners to take concentrate.
+
+MAC: We covered T-C-R-Cs on day two.
+
+NORA: Right. And Los Bronces makes that worse. Less concentrate, more fighting over it.
+
+MAC: Okay. The Gulf.
+
+NORA: Go.
+
+MAC: Two things. A second tanker got hit off Jubail, on Saudi Arabia's Gulf coast. U-K-M-T-O, the British maritime agency, says an unknown projectile hit about sixty-nine nautical miles northeast of the port. Engine room hit, fire on deck, crew safe.
+
+NORA: That's separate from the Christmas Day one?
+
+MAC: Separate. That one was about sixty-six miles out. So two in two days, nowhere near Hormuz.
+
+NORA: Huh.
+
+MAC: And Iran's army says two more tankers hit mines east of the strait and caught fire this morning. Same deal as every one of these. No ship names. Nobody's confirmed it.
+
+NORA: And Saudi itself?
+
+MAC: Houthi missile Saturday. It was intercepted over Riyadh, but the debris killed two women and hurt twenty-four. First deadly attack on the capital since October. No oil facility reported hit.
+
+NORA: And Iraq.
+
+MAC: Iraq's the one I'd watch Monday. Kataib Hezbollah, the militia, told people to stay away from the U.S. embassy in Baghdad after some of its members were arrested. Iraq put forces on top alert around the Green Zone. And Baghdad says more than ten tankers have been attacked off its south coast in recent days.
+
+NORA: But exports are flowing.
+
+MAC: Port officials said southern exports were normal. One security official said otherwise for one day. So, mixed.
+
+NORA: Where does that leave Monday's open?
+
+MAC: My view, it leans up. Brent closed Thursday at about ninety eighty, W-T-I about eighty-one. Since then, more hits and more noise. But Hormuz flows were about seventy percent of normal last week, and the market's been fine with that. And holiday trading's thin, so it can swing either way. I wouldn't bet the bonus on it.
+
+NORA: You don't have a bonus yet.
+
+MAC: That's the joke.
+
+NORA: Quick one from China. Industrial profits for November were up just under five percent from a year ago. October was up twenty. And the year to date is up almost fifteen. Inside that, non-ferrous mining profits are up about fifty-six percent.
+
+MAC: That's copper and gold prices, mostly.
+
+NORA: Mostly. Also, China's commerce ministry finished its two probes into U.S. trade barriers and didn't publish the findings. That's a card they're holding while Trump decides on the chip bill. He said he'd sign. Still unsigned as of this morning.
+
+MAC: And the last one, which matters for the explainer. The Canadian Press ran a piece this morning on what's coming in twenty twenty-seven for the patch. Pacific Link files with the Major Projects Office in January. Ottawa expects to set conditions in September. Start-up, twenty thirty-two at the earliest.
+
+NORA: Cost?
+
+MAC: C-P says thirty-five to forty-seven billion. We've had thirty-five to about forty-four from a government answer. So there's a range of ranges.
+
+NORA: Classic.
+
+MAC: Trans Mountain's optimization is four billion, takes it from nine-eighty to about one point one nine million barrels a day. The regulator's deadline is April thirteenth. A T-D Cowen analyst thinks the final decision could slip to the back half of next year over a power-cost fight. And the Pathways carbon capture agreements slipped from mid-November to the first quarter.
+
+NORA: So twenty twenty-seven is a paperwork year.
+
+MAC: Permits and final decisions. T-D Cowen called upstream spending next year "relatively muted," with the bigger pickup in twenty twenty-eight. Which is a nice lead into the explainer, because every one of those pipes exists to move oil sands barrels.
+
+[THE OIL SANDS, PART ONE: WHAT IT IS]
+
+MAC: Okay. The oil sands. Nora, you're the geologist. What is it?
+
+NORA: It's sand, clay and water, with bitumen stuck around the grains. Bitumen's oil that's so heavy and thick it won't flow at room temperature. Picture cold molasses. Or a hockey puck if it's cold enough.
+
+MAC: Where?
+
+NORA: Three deposits in Alberta. Athabasca, the big one, around Fort McMurray. Cold Lake, east of Edmonton near the Saskatchewan border. And Peace River in the northwest. Together about a hundred and forty-two thousand square kilometres.
+
+MAC: That's huge.
+
+NORA: Alberta's number. It's a lot of muskeg.
+
+MAC: And how much oil?
+
+NORA: The regulator, the A-E-R, puts proved plus probable reserves at about a hundred eighty-seven billion barrels. That's as of the end of twenty twenty-three. Proved alone, about a hundred sixty-seven billion.
+
+MAC: You'll see a hundred sixty-five billion quoted a lot too, JJ. That's an older measure, "remaining established." Don't mix the two in one table.
+
+NORA: And the key number for everything that follows. Only about three and a half percent of the area is shallow enough to mine. That's all in Athabasca, roughly the top seventy-five metres. The rest is too deep. So you drill for it.
+
+MAC: But in barrels it's more than three and a half percent.
+
+NORA: Yeah. In reserves, about eighteen percent is mineable, about eighty-two percent is in situ. In situ just means "in place," you leave the sand underground and bring up the oil.
+
+MAC: Production?
+
+NORA: Twenty twenty-five, about three point seven million barrels a day of raw bitumen, up about four and a half percent. Roughly half and half. About fifty-two percent in situ, forty-eight mined.
+
+MAC: Share of Canada?
+
+NORA: About two thirds of Canada's crude. That's our math off StatCan and the regulator.
+
+MAC: So when someone says "Canadian oil," mostly they mean this.
+
+[THE OIL SANDS, PART TWO: THE MINES]
+
+MAC: The mines. We've got a mining engineer with us. He's done open pits on three continents and he's been very patient while we talked about copper all month.
+
+GUEST: Morning. Happy to finally get a mine with no copper in it.
+
+NORA: So, how does it work?
+
+GUEST: Honestly, it looks a lot like any big open pit. You strip off the overburden, that's the dirt and muskeg on top. Then trucks and shovels. Big shovels loading big haul trucks. Moving a lot of dirt.
+
+MAC: And then?
+
+GUEST: Then it goes to crushers and gets mixed with hot water. The bitumen separates and floats up as a froth. Then you treat the froth, often with a solvent, to clean out the water and fines. Alberta's rule of thumb is about two tonnes of sand for one barrel of synthetic crude.
+
+NORA: Two tonnes for a barrel. So the strip ratio matters a lot.
+
+GUEST: Massively. Same as a copper pit. Strip ratio is how much waste you move per tonne of ore. And ore grade is the bitumen content. I've seen about ten percent quoted for decent ore. I'd treat that as a ballpark.
+
+MAC: And the water?
+
+GUEST: Alberta's figure is two to four barrels of water per barrel of synthetic crude. A lot of it gets recycled. What's left over, sand, clay, water and leftover bitumen, goes into tailings ponds.
+
+NORA: Which is the thing everyone's heard of.
+
+GUEST: Right. More than one and a half billion cubic metres of fluid tailings, per the province. Plus about three hundred sixty-five million cubic metres of mine water.
+
+MAC: And that's the framework we did last week. Alberta's guidance on treating and releasing that water. It doesn't actually authorize any release.
+
+GUEST: And none expected before twenty thirty-one. So the cleanup sits on the balance sheet for a long time.
+
+NORA: That's your closure-cost lesson from Christmas, JJ. A huge obligation, a long way off, very sensitive to what the regulator decides.
+
+MAC: Then the upgrader.
+
+GUEST: Most mined bitumen goes into an upgrader. That cracks it into a light, sweet synthetic crude. S-C-O. Easier to sell, closer to W-T-I in price. But an upgrader is a refinery-sized plant. Expensive to build and run.
+
+MAC: Who owns the mines?
+
+NORA: Canadian Natural is the biggest. They now own all of the Albian mines after the swap with Shell. Their synthetic crude ran about five hundred forty thousand barrels a day in the third quarter, during a turnaround. Suncor has the Base Plant, Fort Hills and a big chunk of Syncrude. Imperial runs Kearl.
+
+GUEST: And costs?
+
+MAC: Canadian Natural's mining and upgrading operating cost was about twenty-six Canadian dollars a barrel in the third quarter.
+
+GUEST: That's good for a mine that size.
+
+MAC: Thanks for coming in.
+
+GUEST: Cheers. Back to the copper.
+
+[THE OIL SANDS, PART THREE: IN SITU]
+
+MAC: Okay, the other eighty percent. In situ. This is my side. I did reservoir work for years.
+
+NORA: Go.
+
+MAC: The main method is S-A-G-D. Steam-assisted gravity drainage. You drill two horizontal wells, one about five metres above the other. Pump steam down the top one. The steam heats the bitumen, it gets runny, gravity pulls it down to the bottom well, and you pump it up.
+
+NORA: So you're basically melting it out.
+
+MAC: Basically. There's an older method at Cold Lake called C-S-S, cyclic steam stimulation. One well. You steam it, let it soak, then produce out of the same well. Then repeat.
+
+NORA: How big's each?
+
+MAC: CAPP's numbers for twenty twenty-five, about one point four million barrels a day from SAGD, about a quarter million from C-S-S.
+
+NORA: What's the number an analyst watches?
+
+MAC: Steam-oil ratio. S-O-R. Barrels of water you turn into steam, per barrel of oil you get back. Typical is about two to three. Lower is better. Canadian Natural has pads at Pike running about one point seven.
+
+NORA: Why does it matter so much?
+
+MAC: Because steam costs gas. A lower ratio means less gas burned per barrel, so lower cost and lower emissions. If a company's S-O-R creeps up, the reservoir's getting worse or they've moved to poorer rock.
+
+NORA: So it's like grade.
+
+MAC: It's a lot like grade. Same idea as copper grade in Cerro Verde. Worse rock, more effort per unit.
+
+NORA: Who runs it?
+
+MAC: Cenovus is the big one. Christina Lake and Foster Creek. In the third quarter, Christina Lake was about three hundred eighty thousand barrels a day and Foster Creek about two hundred fifty. Cenovus bought MEG last year for eight point six billion, so they own the other Christina Lake project too. Then Athabasca Oil, which closed this month.
+
+NORA: What are the costs on in situ?
+
+MAC: That's the punchline. Cheap. Canadian Natural's thermal operating cost was about ten dollars a barrel in Q3. Cenovus's oil sands operating cost about ten, and about twenty-one if you add sustaining capital.
+
+NORA: Versus twenty-six for the mine.
+
+MAC: Right, but the mine's selling synthetic crude, a better product. Not apples to apples. That's the classroom later.
+
+[THE OIL SANDS, PART FOUR: WHY IT SELLS AT A DISCOUNT]
+
+NORA: Okay, the in situ barrel comes up. It's bitumen. It won't flow down a pipe.
+
+MAC: So you thin it. You blend in diluent, usually condensate. About seventy percent bitumen, thirty percent diluent, as a rule of thumb. That's dilbit. Diluted bitumen.
+
+NORA: And the condensate comes from?
+
+MAC: A lot of it from the Montney. That was our Sunday explainer two weeks ago. That's why liquids-rich Montney gas gets paid. The oil sands need it.
+
+NORA: Then the blend becomes W-C-S.
+
+MAC: Western Canadian Select. The benchmark heavy blend. And it trades below W-T-I for three reasons. It's heavy. It's sour, meaning more sulphur. And it's a long way from the refineries, with limited pipe.
+
+NORA: How wide's the discount?
+
+MAC: Last year it averaged about eleven dollars. The year before, almost fifteen. That's the Trans Mountain effect. More pipe, narrower discount.
+
+NORA: And now?
+
+MAC: Now it's about twenty-four under. The last print we could actually read on a page was twenty-four twenty, on the twenty-third. Which is our heavy oil thread. It's widened even with the new pipe.
+
+NORA: Why?
+
+MAC: Part of it's the war. Freight costs blew out, which hurts a barrel that has to travel. And my guess is the pipes are filling up again as production grows. That one's my view.
+
+NORA: So the discount's basically a pipe-capacity gauge.
+
+MAC: Mostly a pipe-capacity gauge, plus the quality. And that brings us to egress.
+
+[THE OIL SANDS, PART FIVE: GETTING IT OUT]
+
+MAC: Egress. How the oil leaves Alberta.
+
+NORA: Enbridge Mainline first.
+
+MAC: The big one. About three million barrels a day moved last year, per CAPP. Down to the U.S. Midwest. Keystone, about five hundred eighty thousand. And Trans Mountain, to Burnaby. About seven hundred thousand last year on average.
+
+NORA: Capacity on Trans Mountain?
+
+MAC: Eight hundred ninety thousand since the expansion opened in May twenty twenty-four. Then the drag-reducing chemicals get it to about nine-eighty. Then the optimization, if it goes ahead, gets it to one point one nine million.
+
+NORA: And customers?
+
+MAC: Still mostly the U.S. About ninety percent of Canada's crude exports went to the U.S. last year, per the Energy Regulator.
+
+NORA: Which is the whole point of Pacific Link. A million barrels a day to the coast.
+
+MAC: That's the pitch. Asian buyers, a second customer. But we just heard the timeline. Twenty thirty-two at the earliest.
+
+NORA: So for your models next summer, JJ, the pipes you have are the pipes you have.
+
+MAC: Yeah. Any barrel added in the next five years goes down the optimizations, rail, or squeezes the discount.
+
+[THE OIL SANDS, PART SIX: THE ECONOMICS]
+
+NORA: Okay, money. Why do people love these assets if the oil sells at a discount?
+
+MAC: One word. Decline.
+
+NORA: Explain it for JJ.
+
+MAC: A shale well falls off fast. CAPP says some U.S. plays drop more than forty percent in the first year. An oil sands project declines about four percent a year. So once it's built, it just runs.
+
+NORA: So you build it once and then you don't have to keep redrilling.
+
+MAC: That's it. Shale's a treadmill. Every year you drill a pile of new wells just to stand still. The oil sands, you spend sustaining capital and the plant keeps going for decades. Cenovus talks about a twenty-eight-year reserve life.
+
+NORA: And the cost to build?
+
+MAC: The regulator has supply costs. That's the oil price you need to cover everything, including capital and a return. For SAGD, about forty-six to fifty-eight U.S. dollars W-T-I. For mining, fifty-two to eighty-one, depending on whether it's an expansion of an existing site or brand new.
+
+NORA: So a new mine needs eighty-dollar oil.
+
+MAC: Roughly. Which is why nobody's building a new mine. All the growth is in situ and debottlenecking.
+
+NORA: And the existing ones?
+
+MAC: Existing ones are cash machines. Canadian Natural says its breakeven, covering maintenance capital and the dividend, is low to mid forties U.S. Cenovus says it funds base capital and the dividend at forty-five.
+
+NORA: With W-T-I at eighty-one.
+
+MAC: With W-T-I at eighty-one. That's why they're all buying back stock.
+
+NORA: Royalties. We did the slice that isn't yours, back on the twelfth.
+
+MAC: Quick reminder, then. Before a project pays back its costs, the royalty is one to nine percent of gross revenue. After payout, it's the greater of that or twenty-five to forty percent of net revenue. And both slide with the oil price, between fifty-five and a hundred twenty Canadian dollar W-T-I.
+
+NORA: And the payout part matters now.
+
+MAC: It matters a lot. CAPP says thirty-eight projects are moving to post-payout. So the province's take goes up a lot on those projects, even at the same oil price. Royalties were about seventeen billion in the last fiscal year.
+
+NORA: Which is why Alberta's budget swung.
+
+MAC: Partly. Varcoe's year-end column had the province going from a nine point four billion deficit in the budget to an eight and a half billion surplus pace.
+
+[THE OIL SANDS, PART SEVEN: THE ISSUES]
+
+NORA: The issues. Tailings we did.
+
+MAC: Kearl's the example people remember. Seepage seen in twenty twenty-two. Communities found out in February twenty twenty-three, after an overflow of about five point three million litres.
+
+NORA: And the outcome?
+
+MAC: Imperial pleaded guilty this June to one of nine charges. Fine was a hundred and twenty thousand dollars.
+
+NORA: That's it?
+
+MAC: That's it. Compare that to Los Bronces. The money fine is small. The real cost is the trust and the permits. That's the same lesson both sides of the show.
+
+NORA: Emissions.
+
+MAC: Two bits. The federal emissions cap. Ottawa committed in November twenty twenty-five not to go ahead with it. We didn't find a formal withdrawal document, so I'd call it shelved, not dead.
+
+NORA: And Pathways.
+
+MAC: Pathways is the big carbon capture project. Capture the CO-two and pipe it underground for storage. A non-binding deal with Ottawa and Alberta in July, about six million tonnes a year captured by twenty thirty-five. The binding company agreements were due in mid-November. Missed. Now first quarter.
+
+NORA: And it matters because?
+
+MAC: Because the deal ties production growth to Pathways getting built. If Pathways slips, the growth story gets harder to sell in Ottawa.
+
+NORA: So that's the one to watch.
+
+MAC: For me it's the one to watch in January.
+
+[THE OIL SANDS, PART EIGHT: WHERE THE GROWTH COMES FROM]
+
+NORA: Last part. Who's growing?
+
+MAC: Suncor gave twenty twenty-seven guidance in early December. Upstream about eight-forty to eight-seventy thousand barrels a day, and capex about six billion. Imperial, four-fifty to four-seventy thousand, with Kearl around two-ninety on a hundred percent basis.
+
+NORA: Canadian Natural and Cenovus?
+
+MAC: We couldn't find twenty twenty-seven budgets for either as of this morning. So I'm not going to guess. Canadian Natural's twenty twenty-six guidance was about one point six to one point seven million barrels of oil equivalent a day.
+
+NORA: And M&A?
+
+MAC: Consolidation's basically done at the top. Cenovus bought MEG last year and closed Athabasca Oil this month. Canadian Natural took all of Albian from Shell. The big four own almost everything.
+
+NORA: So what's left to trade?
+
+MAC: Smaller in situ players, and infrastructure stakes. And maybe a foreign buyer. BOE Report's prediction list had a foreign buyer in the Montney, not the oil sands. Nobody new wants to own a mine.
+
+NORA: That's a view.
+
+MAC: That's a view. Fine.
+
+[CLASSROOM: THREE DIFFERENT COSTS]
+
+NORA: Classroom. And it's the trap from earlier. Ten dollars versus twenty-six.
+
+MAC: Right. Three different numbers. Operating cost. Breakeven. Supply cost. People mix them up constantly.
+
+NORA: Start with operating cost.
+
+MAC: Operating cost is cash spent to run the plant this quarter, divided by barrels. Labour, gas for steam, chemicals, maintenance. No capital. That's the ten-dollar thermal and twenty-six-dollar mining number.
+
+NORA: And it's per barrel of what?
+
+MAC: That's the catch. Canadian Natural's mining number is per barrel of synthetic crude, after upgrading. The thermal number is per barrel of bitumen, before you've bought diluent. Different product, different price. So the cheap one isn't necessarily the better business.
+
+NORA: Then breakeven.
+
+MAC: Breakeven adds sustaining capital, and usually the dividend. "What W-T-I keeps the company whole." That's the forty-five dollar number.
+
+NORA: And supply cost.
+
+MAC: Supply cost is the full-cycle number. Build it from scratch, earn a return on the capital. That's the forty-six to eighty-one range.
+
+NORA: And the mining version of this, JJ, you already know. Operating cost is like C-one cash cost. Breakeven is close to all-in sustaining cost, A-I-S-C. Supply cost is like the incentive price, the copper price needed to build a new mine.
+
+MAC: That's a good mapping.
+
+NORA: It's not perfect. C-one takes off by-product credits, like moly at Cerro Verde. Nobody gets a moly credit in Fort McMurray.
+
+MAC: Sulphur, a little.
+
+NORA: A little. And the reason it matters for your Cerro Verde model. When you write "cost per pound," write which one. C-one, AISC, or full cycle. And per pound of what. Payable copper, or copper in concentrate.
+
+MAC: Same rule as the price sticky note from Christmas Eve. Price, contract, date, source. Now cost: which cost, which unit, which year.
+
+NORA: Because the comparison tables are where the mistakes show up. Someone puts a mine's C-one next to another company's AISC and calls the first one cheaper.
+
+MAC: And the M-D catches it in about four seconds.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. It's January fourth. Somebody says "build me an oil sands comp sheet."
+
+NORA: The columns.
+
+MAC: Production split, mined versus in situ. Synthetic crude versus bitumen. Operating cost per barrel, and label what barrel. Steam-oil ratio for the in situ names. Reserve life. Breakeven W-T-I, from each company's own deck. Then a W-C-S sensitivity, because the discount moves cash flow more than people think.
+
+NORA: Sources?
+
+MAC: Q3 releases for the operating numbers. The A-E-R's supply and demand data. Company presentations for breakevens. And a footnote on every breakeven, because each company defines it differently.
+
+MAC: And the mining side.
+
+NORA: Los Bronces. Push the restart case. Base case, the halt runs to the fifteenth but Sernageomin's order keeps it shut longer. Add a line for the compensation fund, even if it's a placeholder. Label it a placeholder.
+
+[THE WEEK AHEAD]
+
+MAC: The week ahead. All times Alberta.
+
+NORA: Monday. Oil trades for the first time since Thursday, with a weekend of tanker news to price. T-S-X is shut. U.S. stocks open. Two-year and five-year Treasury auctions.
+
+MAC: Tuesday. T-S-X reopens. Seven-year auction.
+
+NORA: Wednesday. The February Brent contract expires. Fed minutes from the December meeting, one p.m. our time. One outlet had it Thursday, so check. Then about seven-thirty that evening, China's official factory numbers.
+
+MAC: Minutes matter more than usual, because the market's at about eighty-five percent for a hike on January twenty-seventh.
+
+NORA: Thursday, New Year's Eve. U.S. jobless claims. U.S. bond market closes early. Russia's holiday pause is supposed to start around then.
+
+MAC: Friday, New Year's Day. Everything's shut. Around then is the reported deadline for Trump to sign or veto the chip bill. Reports say the first or the second. B.C.'s new royalty starts.
+
+NORA: And Zimbabwe?
+
+MAC: Its lithium concentrate export ban starts, unless they delay it, which Reuters says they might. And the threat of a fifty percent U.S. tariff on Canadian cars, which the ambassador says could slip if talks go well.
+
+NORA: Then January. Seventh, Advantage vote. Eighth, U.S. jobs. Twelfth, Greenfire vote. Thirteenth, Alberta land sale and U.S. C-P-I. Fifteenth, Los Bronces halt ends, and the Sprott-Yellow Cake deadline. Eighteenth, Canadian C-P-I. Twentieth, Anglo's response to the regulator's charges. Twenty-seventh, Fed and Bank of Canada.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Nothing traded. Fed still about eighty-five percent for a January hike. Minutes Wednesday.
+
+NORA: Heavy oil. W-C-S about twenty-four under. Trans Mountain optimization deadline April thirteenth. Pacific Link files in January, twenty thirty-two at the earliest.
+
+MAC: Copper squeeze. Los Bronces halt extended to January fifteenth. Second lock from Sernageomin with no end date. Inflow down to about thirty-eight hundred an hour. Joint compensation team, no numbers. Base case still two to three months.
+
+NORA: Consolidation. Quiet. Advantage on the seventh, Greenfire on the twelfth.
+
+MAC: Oil price fight. Second tanker hit off Jubail. Iran claims more mine hits, unconfirmed. Houthi debris killed two in Riyadh. Iraq on top alert in Baghdad. First trade Monday.
+
+NORA: A-I trade. Chip bill still unsigned. China holding back its trade probe findings.
+
+MAC: Freeport. Nothing new, again.
+
+NORA: West Coast. Pathways deals slipped to Q1. Watch that, because a lot hangs off it.
+
+[SIGN-OFF]
+
+MAC: That's the oil sands. If anyone at a New Year's party asks you what a steam-oil ratio is, you're ready.
+
+NORA: Nobody's going to ask that, Mac.
+
+MAC: Someone in Calgary will.
+
+NORA: Tomorrow, oil's back and we'll see what the weekend did to it. See you then, JJ.

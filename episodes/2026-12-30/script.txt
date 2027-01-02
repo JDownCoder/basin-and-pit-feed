@@ -1,0 +1,415 @@
+[Basin & Pit. Wednesday, December 30, 2026. Episode twenty-one. News cutoff about 8:04 a.m. Alberta time, Wednesday. Fed minutes at 1 p.m. Alberta, after we're done.]
+
+MAC: Good morning, JJ. Wednesday, December thirtieth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Second-last trading day of the year, and it's quiet. Like, really quiet. Half the usual volume in Europe.
+
+NORA: Quiet on screens. Not quiet in the Gulf.
+
+MAC: No. So, today. Oil is down about two percent this morning, even though the Houthis say they hit Saudi oil sites and told Red Sea ports to clear out. We'll get into why the market doesn't care, and why your twenty-twenty-seven budget deck should.
+
+NORA: In the Pit, Indonesia's sixty percent levy got a lot clearer overnight. And Peru just declared a five-month power emergency, and Cerro Verde runs on that grid.
+
+MAC: Which is your mine, JJ. That's the classroom. Power, the input nobody puts in the model.
+
+NORA: Plus the bond market had a rough auction, and the loonie's weaker again. Fed minutes today.
+
+MAC: The tape.
+
+[THE TAPE]
+
+MAC: Tuesday on Wall Street, another small down day. S&P off about a third of a percent, to seventy-three ninety-three. Nasdaq down six-tenths. Dow basically flat, fifty thousand four fifty-six.
+
+NORA: Second straight down day.
+
+MAC: Yeah, and Fortune's already writing the "no Santa rally" story. The S&P's down since the twenty-fourth. Micron dropped about four and a half percent. Alphabet down about one and a half, we'll get to why.
+
+NORA: And Toronto finally opened.
+
+MAC: Toronto opened and went up. T-S-X up seventy-three points, about two-tenths of a percent, to thirty-five thousand five thirty-three. Energy up almost two percent. Materials down almost two, because gold's sliding.
+
+NORA: So oil stocks up on a day oil fell.
+
+MAC: Right. Hold that, it's the Patch. This morning, U.S. futures a bit higher. S&P up a tenth, Nasdaq up about half a percent, as of eight-twenty-four Eastern. T-S-X futures flat.
+
+NORA: Rates.
+
+MAC: Rates is the story again. The seven-year auction yesterday, forty-four billion. It came at about four point nine eight five percent. Last month it was four seventy-one.
+
+NORA: And demand?
+
+MAC: Weak. Seeking Alpha's headline was weakest demand in years. The reported bid-to-cover was about two point three, lowest since twenty-twenty-one, per those reports. And it tailed again, about a basis point and a half. Biggest seven-year tail since December twenty-twenty-three.
+
+NORA: So that's the two, the five and the seven, all sloppy this week.
+
+MAC: All three. Ten-year's around five-oh-eight this morning. Thirty-year near five forty-eight. Fed odds for a January hike are about eighty-five percent on C-N-B-C's read of the CME tool. And the minutes from the December meeting come out at one o'clock our time.
+
+NORA: That's the meeting where they went to four to four and a quarter.
+
+MAC: Unanimous. What people want from the minutes is how many of them want to go again in January. Our view, keep it simple. If the minutes say "most," that eighty-five goes to ninety-plus.
+
+NORA: Canada?
+
+MAC: Canadian ten-year was about three seventy-four, seventy-five on Tuesday, dragged up with everybody else. And the loonie. About one forty-four thirty this morning, so about sixty-nine and a third U.S. cents. Weaker. The Fed's hiking harder than the Bank of Canada, and that gap's what's pulling it down.
+
+NORA: Yen?
+
+MAC: The yen jumped overnight. Dollar-yen went from about one sixty-two eighty to one sixty-two oh-five, then drifted back. People thought for a second Tokyo stepped in. Strategists in the Japan Times reporting say too small, probably just profit-taking before Japan's New Year break.
+
+NORA: Okay. Oil.
+
+MAC: Tuesday, February Brent settled at eighty-nine thirty-seven, down about eighty cents. West Texas seventy-eight ninety-three, down about a buck. Both were up more than a percent during the day on the attacks, then sold off.
+
+NORA: And this morning?
+
+MAC: Down about two percent more. Brent around eighty-seven and a half, West Texas around seventy-seven. Main reason, an industry report Tuesday night showing U.S. crude stocks up eight and a half million barrels last week. Analysts were looking for a small draw.
+
+NORA: And February Brent expires today.
+
+MAC: Today. March Brent settled at eighty-seven eighteen Tuesday, about two bucks under February. So tomorrow the screens roll to March and Brent will look like it fell two bucks overnight. It didn't. We said this yesterday and I'll say it again tomorrow.
+
+NORA: My stuff. Gold's weak. About thirty-five thirty to thirty-five sixty an ounce this morning, depending on the quote. One report calls it a one-month low. Silver about forty-one.
+
+MAC: Gold's down on the year, right?
+
+NORA: Down a lot. It ended last year around forty-three hundred, so it's off about eighteen percent in twenty-twenty-six. And it hit a record around fifty-six hundred back in January. So, yeah. Rough year for gold bugs.
+
+MAC: Down because of yields?
+
+NORA: Yields over five and a strong dollar. The dollar index is near a twenty-two-month high, around one-oh-six seventy-seven. Gold pays you nothing, and the ten-year pays you five. Copper's soft too. London closed Tuesday about eleven eight seventy-five a tonne, down about one percent. Around eleven nine twenty this morning.
+
+MAC: And gas?
+
+NORA: Your side.
+
+MAC: Henry Hub. The January contract expired Tuesday, up about nine cents, so around three-oh-eight, per one trade report. Short covering after Monday's beating. February's the front month now, about two-eighty this morning. Bitcoin about forty-eight and a half thousand, up a percent.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Cuba, day three. Trump says Rubio's talks with Cuba are going, quote, "extremely good," with no details. He also said "Phase 1 is not the end."
+
+NORA: Those two don't really go together.
+
+MAC: They don't. And he said Iran may be the source of what he called "powerful" weapons in Cuba. The U.N. Secretary-General condemned the strikes as a breach of international law. Britain, France, Russia and China criticised them. Canada, Mexico and Brazil urged restraint.
+
+NORA: Congress?
+
+MAC: Senate Democrats want written answers by January fourth. House vote on a war powers resolution expected next week. And one market angle. Two L-N-G tankers turned away from the Florida Straits after the strikes and went the long way, through the Yucatan Channel.
+
+NORA: How much longer?
+
+MAC: About five hundred nautical miles, a day and a half, per Reuters using ship-tracking data. Six others kept going through the Straits. One analyst called the risk to flows very small. I agree. But it's a small freight cost on Gulf Coast L-N-G that a B.C. cargo to Asia doesn't pay.
+
+NORA: Ukraine.
+
+MAC: Russia hit Ukraine hard overnight, hours before the New Year pause. Zelensky says more than fifty missiles and about three hundred fifty drones, aimed mostly at energy, heating and water.
+
+NORA: And the miners.
+
+MAC: Yeah. Two hundred twenty-three miners were trapped underground in Kryvyi Rih after the power went out. Rescue under way as of the last report we read. We don't have an update. The pause is supposed to start at about three p.m. our time today. And the two sides started a prisoner swap, three hundred fifty each.
+
+NORA: Google.
+
+MAC: A hacker copied code for Gemini Four over Christmas, using an employee's login, per A-P. Google says it's working with law enforcement. Alphabet fell, cybersecurity stocks rallied, and they're up again this morning. Okta, CrowdStrike, Palo Alto, all up three, four percent pre-market.
+
+NORA: Somebody's always selling the shovels.
+
+MAC: Always. And the auto tariff. The threat is up to fifty percent on Canadian cars, trucks and parts from Friday. As of last night, no order signed. Carney says LeBlanc and the U.S. trade rep had "in-depth" talks with more scheduled. And Greer reportedly floated a delay of a few weeks if a deal looks doable.
+
+NORA: Reportedly.
+
+MAC: Reportedly. Ontario's trade minister is spending most of January in the States. So, my view, Friday probably slips. But if it doesn't, that's the loonie's Friday, and markets are closed, so Monday's open gets it all at once.
+
+[THE PATCH]
+
+MAC: The Patch. Start with the thing that looks weird. More attacks, oil down.
+
+NORA: Run me through the attacks first.
+
+MAC: Okay. Iran's navy claims four tankers caught fire overnight east of the Strait, three of them from mines. The Revolutionary Guards separately claim two more exploded. No ships named, and nobody else has confirmed mines.
+
+NORA: So, Iran says.
+
+MAC: Iran says. The U.K. maritime agency did report an inbound tanker hit by an unknown projectile late Tuesday, crew safe. And a joint maritime centre counts sixteen ships struck in the Strait since December first.
+
+NORA: Sixteen in a month.
+
+MAC: Sixteen. But the new one's the Red Sea. The Houthis in Yemen say they hit Saudi energy sites, storage at Najran and Jazan, and an Aramco pumping station east of Yanbu. Saudi hasn't confirmed. And the U.K. agency says a tanker at the Jazan refinery got hit by a projectile early this morning. Crew safe.
+
+NORA: Why does Yanbu matter?
+
+MAC: Because Yanbu's the way around Hormuz. Saudi pipes crude across the country to the Red Sea coast so it doesn't have to go through the Strait. If the Houthis are now going after that side, and they've told seven Red Sea ports including Yanbu to evacuate, the backup route has a target on it too.
+
+NORA: So that should be bullish. Way more bullish than a tanker.
+
+MAC: You'd think. And oil's down two percent.
+
+NORA: Okay, so why?
+
+MAC: Three reasons, and I'll keep them quick. One, the barrels are still moving. Nothing's been confirmed shut.
+
+NORA: Okay.
+
+MAC: Two, that inventory build, eight and a half million barrels when people expected a draw. Three, the year-ahead picture is a glut. The I-E-A has a two-and-a-half-million-barrel-a-day surplus for twenty-twenty-seven. And the Reuters columnist Clyde Russell says some forecasts run as high as five million.
+
+NORA: Five million a day.
+
+MAC: That's the high end. And he points out China's been the swing buyer. Seaborne imports were down about forty percent in the middle of this year, and China's sitting on at least one point two billion barrels in storage.
+
+NORA: So China can just stop buying.
+
+MAC: China can stop buying, which caps the upside. One analyst in Singapore put it pretty plainly, per Reuters, "fundamentals are increasingly arguing for lower oil prices."
+
+NORA: And the deal angle?
+
+MAC: The budget deck. Every Calgary producer's twenty-twenty-seven budget is built on a price. Kelt, a couple weeks ago, reportedly used seventy-two dollar West Texas. The U.S. government's own forecast has Brent eighty-five for next year, seventy-seven by the fourth quarter.
+
+NORA: And spot is still higher than that.
+
+MAC: Spot's still higher. West Texas about seventy-seven, Brent eighty-seven. So the market is paying you today for a war that the curve says fades. If you're on the sell side of an asset sale, you want to sell into this spot. If you're the buyer, you want the price set off the back of the curve.
+
+NORA: Which is why buyers are always "disciplined."
+
+MAC: Ha. Buyers are always disciplined. Okay, second thing. Toronto.
+
+NORA: The oil stocks up while oil's down.
+
+MAC: Right. Energy index up about two percent Tuesday. Suncor up about two and a half percent, to just under a hundred bucks, ninety-nine sixty-five. Imperial up almost three. C-N-Q up almost two, Enbridge up over one.
+
+NORA: Is that catch-up? The T-S-X was shut Monday.
+
+MAC: Mostly catch-up, I think. That's a view. Toronto missed Monday while New York traded, and the loonie got weaker. A weaker loonie helps a Canadian producer that sells in U.S. dollars and pays its people in Canadian.
+
+NORA: And Suncor at a hundred?
+
+MAC: Suncor at a hundred's a headline. It's a buyback machine and the market likes that. But if you're modelling it, use the deck, not the screen.
+
+NORA: Gas?
+
+MAC: Gas. So we said Tuesday that January gas had its worst day in ten months. February is now the front month, about two-eighty. Weather forecasts for early January are mild, output's at a record pace, and U.S. storage is about six and a half percent above the five-year average.
+
+NORA: Even with record L-N-G exports.
+
+MAC: Even with that. Which brings me to B.C. Friday's the day the new B.C. royalty starts. The government's page confirms it. New wells pay a five percent minimum until they get their capital back, then a rate that goes up with price.
+
+NORA: And wells already drilled?
+
+MAC: Anything spud by tomorrow, December thirty-first, keeps the old flat five percent starter rate. And one older break, the low-productivity well reduction, ends tomorrow.
+
+NORA: So, a spud rush?
+
+MAC: Maybe. I'd look for that in the first-quarter numbers. And my view from Monday still stands. At gas this cheap, the price-linked piece barely bites. The royalty only really hurts you when gas is high, which, right now, it's not.
+
+NORA: Anything on deals?
+
+MAC: Quiet. It's December thirtieth. Two dates. Advantage holders vote January seventh on C-N-Q's thirteen fifty-five cash offer. Proxy deadline is January fifth. Gas down hard just makes that cash look better.
+
+NORA: And Greenfire.
+
+MAC: Greenfire's vote on the Strathcona deal is January twelfth, court on the thirteenth. Founder Robert Logan is against it. It needs a majority of the minority, which matters because Waterous's funds own about seventy-two percent of Greenfire, per reporting.
+
+NORA: So the people who decide are the other twenty-eight.
+
+MAC: Exactly. And one small one. New Stratus, the Calgary small-cap in Venezuela we mentioned yesterday. Turns out the shareholder agreement isn't signed yet. Expected, quote, "within the next few days." So it's a deal on paper, not done.
+
+[THE PIT]
+
+NORA: The Pit. Indonesia first, because we know a lot more than yesterday.
+
+MAC: Sixty percent levy. Go.
+
+NORA: So. The rule is called P-M-K ninety-five of twenty-twenty-six. The big thing, and Indonesian business media has it, it's not automatic. Only companies the government designates have to pay. And if the state already gets sixty percent of the "total benefit," you pay nothing extra.
+
+MAC: Who gets designated?
+
+NORA: Nobody knows yet. No list. And the energy minister, Bahlil, said on Wednesday he still needs to read the rule.
+
+MAC: The energy minister hasn't read it.
+
+NORA: That's what the reporting says. Okay, Freeport. There's a good analysis from S-M-M, the Shanghai metals group, published this morning. They say they can't tell if P-T-F-I, Freeport's Indonesian company, clears the sixty percent test.
+
+MAC: Why not?
+
+NORA: Because the Indonesian state owns fifty-one percent of P-T-F-I. Freeport owns about forty-nine. So the question is whether the dividends the state gets count as "state revenue." If they do, Freeport probably clears it easily. If they don't, it's closer.
+
+MAC: Huh. So the state owning the majority might be the shield.
+
+NORA: Might be. That's a view, and it's exactly what nobody's confirmed. And there's a second wrinkle. For the calculation, mining costs are capped at fifty percent of revenue.
+
+MAC: Meaning?
+
+NORA: Meaning if your real costs are higher than half your revenue, they pretend they're only half. That makes your profit look bigger on paper, so the state's share looks smaller, so you owe more. S-M-M says P-T-F-I's cost ratio was about fifty-five percent in twenty-twenty-five.
+
+MAC: Just over the cap.
+
+NORA: Just over. In one illustration, they get an extra payment of up to about two hundred forty million dollars. But that's their illustration, assuming there's a shortfall at all, on a reading of the rule that may not be right.
+
+MAC: And P-T-F-I's size?
+
+NORA: Twenty-twenty-five revenue about eight point six billion, pre-tax profit about three point eight billion. So two-forty is real money, but it's not a sixty percent hit. That's the headline versus the math.
+
+MAC: Freeport stock?
+
+NORA: We didn't get a clean close for Tuesday, so I won't guess. Indonesian mining stocks fell about three and a half percent Tuesday in Jakarta. One unrelated Freeport item. P-T-F-I finished paying off some bonds due twenty-twenty-seven. Routine.
+
+MAC: Okay. Peru.
+
+NORA: Peru. The government's declared a preventive power-system emergency from January first to May thirty-first. Supreme decree, dated December twenty-seventh. They cite El Niño heat, higher demand, and not enough transformer and line capacity.
+
+MAC: Blackouts?
+
+NORA: No curtailment announced. It's preventive. And to be careful, the decree doesn't name mines, as far as we read. But a Peruvian mining outlet, writing before the decree, listed three big mines that depend on reliable power. Cerro Verde, Quellaveco and Las Bambas.
+
+MAC: There it is.
+
+NORA: There it is. So it's a watch item, not an outage. Classroom in a minute.
+
+MAC: Los Bronces?
+
+NORA: The tone changed. Yesterday the environment minister said the emergency wasn't under control. Now, per Reuters, the mining minister, Daniel Mas, says inspectors found no more leaks on Tuesday. And Anglo says there have been "no new operational discharges."
+
+MAC: But the regulator?
+
+NORA: The regulator still says the risk of new spills is high. Snowmelt's coming.
+
+MAC: Contained. So, good news?
+
+NORA: Good-ish. Nothing about the timeline moved. The halt still runs to January fifteenth. Five days to empty and waterproof the ponds, which by our count lands around the second or third. First river report on the fourth. And the separate mines-agency closure still has no end date.
+
+MAC: And Anglo still hasn't told us the production hit.
+
+NORA: Nope. They said they'll assess it, quote, "in due course." So I'd keep our two to three months. Maybe stop leaning longer, but not shorter either.
+
+MAC: Copper overall?
+
+NORA: Two China numbers. Importers are paying about five fifty a tonne over London to get metal into China. And Chinese stocks are under fifty thousand tonnes, versus over two hundred ten thousand a year ago.
+
+MAC: A quarter of last year.
+
+NORA: Less than a quarter. Meanwhile the forecasters can't agree if twenty-twenty-seven's a surplus or a deficit. The international copper study group says a surplus of about three sixty-eight thousand tonnes. Chile's Cochilco, about two fifteen thousand surplus. I-N-G, a small deficit.
+
+MAC: So, nobody knows.
+
+NORA: Nobody knows the sign. Which tells you how thin the margin is. And smelters, still no Chinese guidance on treatment charges, eighth quarter running. Spot T-Cs were about minus one seventy-two a tonne.
+
+MAC: Negative. We did that Monday. The smelter pays the miner.
+
+NORA: Right. Two deals. Lifezone Metals signed an exclusive agreement with Lygend, a Chinese nickel company. Eight hundred thirty-one million dollars, pre-tax, for Kabanga Nickel's eighty-four percent of the Tembo project in Tanzania. Tanzania owns the rest.
+
+MAC: Binding?
+
+NORA: Not yet. Sixty days exclusivity. And nickel's around fourteen-four-fifty a tonne, a one-year low. So a Chinese buyer picking up a Western-backed nickel project near the bottom.
+
+MAC: Classic.
+
+NORA: And Sherritt. Reuters reporting has Sherritt closing up about seventy-five percent Tuesday, at thirty-five cents. Its Moa nickel operation in Cuba is halted and would need a U.S. Treasury licence to restart, per the Northern Miner.
+
+MAC: So people are buying regime change.
+
+NORA: People are buying an option on regime change. That's not the same as nickel.
+
+[CLASSROOM]
+
+MAC: Classroom.
+
+NORA: Power. So, JJ, open your Cerro Verde model. Find the line for electricity.
+
+MAC: There probably isn't one.
+
+NORA: There probably isn't. It's usually buried in a cost-per-pound number. And today's Peru story says you should pull it out.
+
+MAC: Why does a copper mine care that much?
+
+NORA: Because a copper mine is a giant electric machine. Think about the two lines we built back on the eleventh. The concentrator. You're crushing and grinding rock into powder, tens of thousands of tonnes a day. Grinding mills are electricity hogs.
+
+MAC: And the leach side?
+
+NORA: The leach side ends in electrowinning. That's literally pushing electric current through a solution so copper plates onto a cathode. No power, no cathode. Then add pumps, water, and at Cerro Verde, water's pumped and treated too.
+
+MAC: So power shows up in cost and in volume.
+
+NORA: Right, two ways. One, price. If power gets more expensive, your C-one cost goes up. C-one is the cash cost to produce a pound, before sustaining capital. Two, availability. If the grid can't deliver, the mill slows down or stops. That's lost tonnes, not just higher cost.
+
+MAC: Which do you model?
+
+NORA: Both, separately. First, put a power cost line in operating costs. Ideally megawatt-hours used times a price. Freeport's filings and Peru's own regulator data are where you'd look for usage. I'm not going to give you a number on air, because I don't have one from this morning.
+
+MAC: Fair.
+
+NORA: Second, availability. We built a downtime-days line on the twenty-first for shutdowns. Power is one more cause. So you'd have a scenario. Say a few days of curtailment in the hot season. You toggle it.
+
+MAC: And it's an earnings story or a NAV story?
+
+NORA: Like the shutdown lesson. A few days of curtailment is mostly timing. That's earnings. A permanent jump in power prices, that's every year to twenty-fifty-three. That's NAV.
+
+MAC: And the Peru decree runs to May.
+
+NORA: To May thirty-first. Five months. So this is a near-term toggle, not a long-term price change. Unless the grid problem turns out to be structural. Which is what you'd ask management.
+
+MAC: The banker question.
+
+NORA: The banker question is, "Do you have a long-term power contract, and what happens to it in a declared emergency?" Because a lot of these contracts have force majeure clauses. And we did force majeure too.
+
+MAC: On the twenty-first. Everything connects.
+
+NORA: Everything connects. And by the way, the same thing is true for our side. Oil sands upgraders, pipelines, compressor stations. Power's a cost there too.
+
+MAC: Data centres just made it more expensive.
+
+NORA: Right. Speaking of which, N-R-G is up about three percent pre-market on a fifteen-year power deal with a hyperscaler. Everybody's competing for the same electrons.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say an M-D asks, "Does Indonesia's levy hit Freeport?" What do you build?
+
+NORA: A little calculator. One tab. Start with P-T-F-I's twenty-twenty-five numbers. Revenue about eight point six billion. Pre-tax about three point eight.
+
+MAC: Then the state's take.
+
+NORA: Then a column for what the state got. Taxes, royalties. And a toggle. Do dividends to the Indonesian state shareholder count, yes or no?
+
+MAC: And the cost cap.
+
+NORA: A second toggle. Actual costs, or costs capped at fifty percent of revenue. So you get four answers. Two by two.
+
+MAC: And the output?
+
+NORA: The state's share of total benefit in each box. Is it over sixty or under. If under, the top-up in dollars, and that times Freeport's forty-nine percent. Then what that does to Freeport's NAV per share.
+
+MAC: And you put "not designated yet" in big letters at the top.
+
+NORA: In red. Because the whole thing only matters if they get named.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Seven-year auction weakest demand in years, about four ninety-nine. Ten-year about five-oh-eight. Fed odds about eighty-five. Minutes at one today.
+
+NORA: Heavy oil egress. One report has W-C-S about twenty-two forty under on Tuesday, from about twenty-one seventy. Single source, so call it low twenties under.
+
+MAC: Copper and politics. Los Bronces: mining minister says leaks contained, Anglo says no new discharges. Timeline unchanged. Halt to the fifteenth, river report on the fourth. Peru power emergency to May, Cerro Verde on that grid.
+
+NORA: Consolidation. Quiet. Advantage January seventh, proxies due the fifth. Greenfire the twelfth.
+
+MAC: Oil price fight. Houthis claim hits on Saudi sites around the Red Sea bypass, Iran claims four tankers on fire. Oil down two percent anyway on an eight-and-a-half-million-barrel build. February Brent expires today.
+
+NORA: A-I trade. Google's Gemini code stolen. Micron down four and a half. Chip law Friday.
+
+MAC: Streams and mine financing. Lifezone-Lygend nickel deal, eight thirty-one million, not binding yet. Gold down around thirty-five fifty on high yields.
+
+NORA: Freeport. Indonesia's levy only hits designated companies, no list yet. Dividends to the state may be the shield. Cost cap could mean up to two-forty million, in one illustration.
+
+MAC: West Coast. L-N-G tankers detouring around Cuba. B.C. royalty Friday. Spud before tomorrow, keep the old rate.
+
+NORA: Watch. Today, Fed minutes at one, the U.S. oil inventory report, Brent roll. Tonight around seven-thirty our time, China's official factory surveys.
+
+MAC: Thursday, jobless claims, bond market closes early. Friday's New Year's, markets shut, and the auto tariff, chip law, B.C. royalty, Zimbabwe's lithium ban and China's acid exports all land. Then Los Bronces river report on the fourth.
+
+[SIGN-OFF]
+
+MAC: That's Wednesday. If someone asks why oil's down with missiles flying, tell them the barrels are still moving and the tanks are filling.
+
+NORA: And if someone says Indonesia just took sixty percent of Freeport, ask them who's been designated.
+
+MAC: Thanks, JJ. See you tomorrow.

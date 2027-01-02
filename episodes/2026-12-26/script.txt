@@ -1,0 +1,429 @@
+[Basin & Pit. Saturday, December 26, 2026. Boxing Day. Episode seventeen. Week in review plus the Saturday lesson. News cutoff about 8:04 a.m. Alberta time, Saturday. Markets closed; next oil trading Monday; T-S-X shut Monday, back Tuesday.]
+
+MAC: Good morning, JJ. Happy Boxing Day. It's Basin and Pit, I'm Mac.
+
+NORA: I'm Nora. Hope you're not standing in a line at Best Buy right now.
+
+MAC: Saturday, so it's the week in review and one longer lesson. Here's what you're getting. Stocks had a second good week in a row, even with the ten-year sitting around five percent.
+
+NORA: Los Bronces got worse again this morning. Chile's environment regulator wants to keep Anglo's mine shut for up to another month.
+
+MAC: And in the Patch, the deals that closed this week, and two companies with very different ideas about where oil's going. Which sets up the lesson. Hedging. What a producer actually locks in, and how it shows up in your model.
+
+NORA: And Dev's joining us for that, because half of hedging in Canada is the currency.
+
+MAC: That's the show.
+
+[THE TAPE: THE WEEK]
+
+NORA: Okay, the week. Four trading days, Christmas Eve was a half day. S&P closed Thursday at seventy-four thirty-one. Up about one point eight percent on the week.
+
+MAC: Second week up in a row.
+
+NORA: Second in a row. Up about eight and a half percent on the year. And it's about five percent below the record from October sixth.
+
+MAC: So we've made back a chunk of that slide.
+
+NORA: A good chunk. A-P says at last week's low it was almost twelve percent off the record. Dow, fifty thousand five thirty-nine, up about one point nine on the week. Nasdaq, twenty-five one eighty-seven, up about one point two.
+
+MAC: TSX.
+
+NORA: Thirty-five four sixty Thursday. The Friday before, it closed at thirty-four seven seventy-nine. So up about two percent on the week, my math. One source has it up almost twelve percent on the year, but that's one source, so call it roughly.
+
+MAC: Rates. Because that's the thing that should've stopped the rally and didn't.
+
+NORA: U.S. ten-year about five percent. Two-year about four eighty-six. Thirty-year about five forty-four. And the reason it's there is Wednesday's inflation number. Core P-C-E, three point four percent year over year. Highest in about three years.
+
+MAC: And jobs aren't helping the doves either.
+
+NORA: Jobless claims a hundred and eighty-one thousand. The four-week average is the lowest since nineteen sixty-nine. There's an asterisk, some states had cyberattacks that messed with the data. But nothing in there says the Fed should stop.
+
+MAC: So, odds.
+
+NORA: FedWatch about eighty-five percent for a hike on January twenty-seventh.
+
+MAC: And Canada's the other way.
+
+NORA: Canada's the other way. October G-D-P up two tenths. Mining, oil and gas up three point two percent in the month, biggest jump since December twenty-twenty. But November's early estimate is down a tenth. And the Bank of Canada's notes this week said there was a clear consensus to take rates to two seventy-five. Most people expect a hold in January.
+
+MAC: Which is why the loonie's where it is.
+
+NORA: Right. U-S-D C-A-D one forty-three forty-five Thursday. About sixty-nine point seven cents. That's up a little on the week. But Reuters has it down about four point three percent for the year.
+
+MAC: And the U.S. dollar had a down week, which is news in itself.
+
+NORA: It is. The dollar index slipped a bit. That ended eight straight weekly gains.
+
+MAC: Oil.
+
+NORA: Oil went nowhere, which is the strange part. February Brent settled ninety eighty Thursday. Up about nine tenths of a percent on the week. February W-T-I eighty ninety-three, roughly flat on the week.
+
+MAC: With tankers getting hit every day.
+
+NORA: With tankers getting hit every day. The National says crude coming out through Hormuz averaged about eleven point nine million barrels a day in the week to December twenty-second. That's about seventy percent of the pre-war level. And the market's decided that's enough.
+
+MAC: Next trade's Monday.
+
+NORA: Monday. So there's a whole weekend of headlines that oil hasn't priced yet. W-C-S. EnergyNow, citing Stockwatch, had it about twenty-three seventy under on Thursday. That's narrower than the twenty-five and a half we had Monday.
+
+MAC: Still almost four bucks wider than the twenty under in Saturn's deck. Gas.
+
+NORA: Henry Hub about three forty-four. Down on the week. Mild weather. And still no AECO print anyone published, so I'm not giving you one.
+
+MAC: Metals.
+
+NORA: Gold about thirty-six forty. Third weekly loss in a row. Down about fifteen percent on the year. Silver about forty-two fifty. Copper, L-M-E three-month about twelve thousand dollars a tonne Thursday. Uranium about ninety, though the last print I've got is from the eighteenth.
+
+MAC: Copper up, gold down. That's a mining story, not a macro one.
+
+NORA: It's Chile. We'll get there. One more. Bitcoin, which trades on holidays, was about forty-nine thousand three hundred this morning. It's down about forty-four percent on the year.
+
+MAC: Not our lane. But your friends will ask.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Ukraine first.
+
+NORA: The Christmas pause ended at eleven p.m. Kyiv time last night. About an hour later Russia hit Kyiv with missiles. One person killed, thirteen hurt, per C-B-S. A power plant was hit, and parts of the city lost power and water.
+
+MAC: And the pause doesn't get extended.
+
+NORA: Ukraine asked to stretch it to January eighth. Moscow said no. Next short pauses are New Year's and Orthodox Christmas.
+
+MAC: So, for oil and gas, the war risk is just sitting there. Iran.
+
+NORA: Iran's military says more tankers hit mines near Hormuz on Friday. Four, in one count. Nobody's confirmed it, and no ship names. And Treasury Secretary Bessent said the Revolutionary Guard leadership is, quote, "lying" about tankers hitting mines.
+
+MAC: So we've got Iran claiming hits and Washington calling it fake.
+
+NORA: Yeah. And Iran's foreign minister said there are no serious talks with Washington. There was also a tanker hit by a projectile off Saudi Arabia, near Jubail, on Christmas Day. Fire out, crew safe. That one's from an aggregator and Gulf News, so call it reported.
+
+MAC: Iraq.
+
+NORA: Iraq's the one I'd watch. Kataib Hezbollah, an Iran-backed militia, threatened the U.S. embassy in Baghdad after Iraqi forces arrested some of its commanders. They told people living within two hundred and fifty metres to leave. That's The National.
+
+MAC: Why's that matter for us?
+
+NORA: Because Iraq's southern exports already have tankers getting hit near Basra. Now there's a fight inside the country too. That's a lot of barrels with two problems.
+
+MAC: Chip bill.
+
+NORA: Trump said Christmas Eve, quote, "I'm going to sign it." He also said it "can cause lots of problems." No signing reported as of this morning. China says it'll take countermeasures.
+
+MAC: And Japan.
+
+NORA: Japan's cabinet approved a record budget, about a hundred and fifty-two trillion yen, around nine hundred and thirty-seven billion U.S. That's from Bloomberg, I only saw the summary. More bonds, more defence. If you care about the yen and Japanese yields, and with the Bank of Japan hiking you should, that's one to file.
+
+MAC: And weather.
+
+NORA: Quebec. About fifty-seven hundred Hydro-Québec customers still without power early this morning, down from about sixty thousand on Christmas Eve. And the U.S. Northeast had storms, more than eighty thousand out.
+
+[THE PATCH: THE WEEK]
+
+MAC: The Patch. BOE Report has posted two articles since Christmas Eve morning. So this is a week in review, and honestly it was a decent week.
+
+NORA: Start with the deal.
+
+MAC: Saturn closed on Monday. Two deals at once. It bought Corex and it bought Baytex's Viking assets. About five hundred million dollars cash, roughly half each, plus about seven million Saturn shares, worth about fifty million.
+
+NORA: And the price?
+
+MAC: Cheap. Saturn says about one point six times next year's net operating income for Corex, and one point one times for the Viking piece.
+
+NORA: One point one times? That's a lot of cash flow for the money.
+
+MAC: It's a lot. And they swapped their bank loan. Last week we did borrowing base versus covenant loans with Priya. Saturn moved to a seven-hundred-and-fifty-million-dollar covenant-based facility that runs to February twenty-thirty.
+
+NORA: And the plan for next year.
+
+MAC: About sixty-one thousand barrels a day. Adjusted funds flow about one to one point one billion. Debt about one times cash flow by the end of the year. And their price deck is eighty-dollar W-T-I, twenty under for W-C-S, and a dollar ninety for AECO.
+
+NORA: Hold that deck. Because the seller had a different one.
+
+MAC: Baytex. Same day, closed the Viking sale. About two hundred and fifty-three million before adjustments. A hundred and twenty-five million of that goes to buybacks, so they're planning two hundred and seventy-five million of buybacks next year.
+
+NORA: And they shrank.
+
+MAC: They shrank. Twenty twenty-seven production guide, sixty-six and a half to sixty-nine and a half thousand. It used to be seventy-six to seventy-nine. Spending down too. Then they say nine to eleven percent growth a year to about eighty-three thousand by twenty twenty-nine.
+
+NORA: And their deck?
+
+MAC: Here's the bit. Baytex says its returns targets use a mid-cycle deck. Seventy-dollar W-T-I. Sixteen under for W-C-S. Two bucks AECO.
+
+NORA: So the buyer's using eighty and twenty. And the seller's planning on seventy and sixteen.
+
+MAC: Different decks for different jobs. Saturn's is a guidance deck, what they think next year looks like. Baytex's is a mid-cycle, are-these-wells-worth-drilling deck. But you can kind of see why the deal happened. The buyer thinks the oil's worth more than the seller does. Ten bucks of W-T-I is a lot of disagreement.
+
+NORA: Even if part of it's apples and oranges.
+
+MAC: Even then. And Baytex's sixteen under on W-C-S is well inside where it trades right now, around twenty-three and a half.
+
+NORA: My view, the risk is Saturn's. It's got the debt. Baytex has the cash.
+
+MAC: And that's the lesson later. If you're Saturn and you think oil's worth eighty, how much of that do you lock in? Hold that.
+
+NORA: What else?
+
+MAC: Trican put out a budget. A hundred and sixteen point six million for twenty twenty-seven. Forty-eight million of that is frac pumps that run on natural gas instead of diesel.
+
+NORA: Because diesel's expensive.
+
+MAC: Diesel's expensive and gas in Alberta is cheap. That's a straight cost trade. AltaGas, the Ridley Island strike's over, six-year deal, and they say twenty twenty-six still comes in at the high end of guidance. So the propane export lane's back.
+
+NORA: Rigs?
+
+MAC: Canada dropped to a hundred and sixty rigs, down sixty-three. That's Christmas, everybody goes home. The useful number is a year ago it was a hundred and eighteen. Oil rigs are up about eighty percent on last year.
+
+NORA: That's oil prices doing their job.
+
+MAC: Now a correction from yesterday. We said Alberta put out the tailings water guidance on Christmas Eve. EnergyNow has it announced December twenty-third. So, a day earlier. And there's more detail.
+
+NORA: Go on.
+
+MAC: No releases before twenty thirty-one, at the earliest. More than one and a half billion cubic metres of fluid tailings, plus several hundred million cubic metres of mine water. And Suncor's proposal at Base Plant, which isn't approved, would put out up to twelve million cubic metres a year for about twenty years. One First Nation downstream, Athabasca Chipewyan, opposes discharge.
+
+NORA: So nothing changes in anyone's model for five years.
+
+MAC: Nothing changes in the cash flow. The liability's still there. It's yesterday's lesson. Closure costs sit far out and look small until something moves them.
+
+NORA: Okay. BOE put out ten predictions for twenty twenty-seven. Pick some.
+
+MAC: Three I'd bet on. Ksi Lisims L-N-G takes F-I-D. That's twelve million tonnes a year. Another big foreign buyer comes for Canadian upstream, probably Montney. And AECO stays weak.
+
+NORA: And one you wouldn't?
+
+MAC: Bay du Nord, offshore Newfoundland, fourteen billion dollars. They're saying F-I-D next year. I'll believe it when there's a press release. Also on the list, a billion-dollar-plus Indigenous equity deal, and the most investment in more than a decade.
+
+NORA: I'd take the Indigenous deal. Pacific Link basically needs one.
+
+MAC: Fair. Votes coming. Advantage, the Canadian Natural deal, January seventh. Thirteen fifty-five a share cash, needs two thirds. Letko Brosseau, about five and a half percent, plans to vote no. Greenfire, Strathcona, January twelfth. The minority vote decides it, because Waterous controls about seventy-two percent and can't vote.
+
+[THE PIT: THE WEEK]
+
+NORA: The Pit. Los Bronces, again. And there's news from this morning.
+
+MAC: Go.
+
+NORA: Chile's environment regulator, the S-M-A, has asked the environmental court to renew its shutdown order for up to thirty more days. The current ten-day order runs out Monday. The superintendent said Anglo "has not given sufficient guarantees." And if a renewed order gets breached, that's a crime.
+
+MAC: No ruling yet.
+
+NORA: No ruling. Quick reminder of the locks on this mine, because there are several. Anglo stopped it itself, fifteen business days from Christmas Eve. By my count that runs to about January eighteenth or nineteenth. Sernageomin, the mine safety regulator, has a closure order. And now the S-M-A wants another month.
+
+MAC: So even if one lets go, the others don't.
+
+NORA: Right. Second thing. The mining minister, Daniel Mas, is meeting Anglo's interim Chile boss today about compensation. That's after our cutoff, so I don't know how it went. But he said, quote, "we will not negotiate compliance with the law."
+
+MAC: Compensation for what, exactly?
+
+NORA: Farmers downstream. One report says thirty-six lettuce growers irrigate with that river water, and their crops are getting destroyed. Small number. But politically it's a terrible picture.
+
+MAC: Water?
+
+NORA: Snowmelt coming in averaged about forty-three to forty-four hundred cubic metres an hour. The peak on December nineteenth was over fifty-one hundred.
+
+MAC: And what can they treat?
+
+NORA: Treatment capacity is about forty-three hundred, depending who you read. The minister says the fix list went from eleven measures to seventeen, with a schedule to the end of January. And there's a test Sunday to see if the fixes work.
+
+MAC: Which is a lot of words for "it's tight and the melt hasn't peaked."
+
+NORA: Peak melt's January tenth to fifteenth. So yeah.
+
+MAC: Week in numbers?
+
+NORA: Anglo shares fell about six percent on Tuesday, to about thirty pounds eighty. La Tercera says about four point seven billion dollars of market value gone over two days.
+
+MAC: Ouch.
+
+NORA: Wanblad, the C-E-O, gave a statement to prosecutors as a suspect, not charged. The government filed a complaint under the State Security Law. And S-M-M figures about five hundred tonnes of copper lost a day.
+
+MAC: And their scenarios.
+
+NORA: Four to six weeks, fourteen to twenty-one thousand tonnes. Two to three months, thirty to forty-five thousand. For scale, the mine made about a hundred and sixty-five thousand tonnes last year.
+
+MAC: And Wednesday we moved our base case to two to three months.
+
+NORA: And an extra month from the S-M-A fits right in that. I'm keeping it.
+
+MAC: Copper market?
+
+NORA: L-M-E three-month about twelve thousand Thursday. Shanghai warehouse stocks down about thirty-six percent in a week. That's the real tightness. But here's the other side. One weekly brief has COMEX warehouses holding more than twice what the L-M-E does. A lot of metal went to the U.S. on tariff fears. So it's tight in China, not everywhere.
+
+MAC: Which is why it's twelve thousand and not fourteen.
+
+NORA: Pretty much. Two more copper things. Teck. More than twelve hundred workers at Highland Valley Copper, in B.C., have been on strike since October twenty-fourth. Talks hit an impasse, pensions are one of the sticking points. Teck offered eighteen and a half percent in wages over five years, straight to the workers. That's Teck's biggest Canadian copper mine, so watch it.
+
+MAC: And Anglo-Teck in China?
+
+NORA: Nothing. Still waiting on China's regulator. My view, a Chilean mine under prosecutors doesn't make it easier to promise China copper supply. That's my inference, nobody's said it.
+
+MAC: Rare earths.
+
+NORA: Correction to how we've been talking about it. The January tenth date was the paper date on China's suspension. With the trade truce pushed to July tenth, twenty twenty-seven, that January cliff's basically gone.
+
+MAC: So what replaces it?
+
+NORA: The new trigger's the chip bill. And there's a separate pause on gallium, germanium and antimony that runs to January twenty-seventh. It's not clear the truce covers that.
+
+MAC: Rest of the week, fast.
+
+NORA: Rio bought Stellantis's stake in McEwen Copper. Two hundred and twenty-eight million at thirty-eight a share. Rio's at thirty-five point four percent.
+
+MAC: Rio keeps buying copper wherever it can.
+
+NORA: Barrick declared force majeure at Reko Diq in Pakistan after the attack that killed eight. Glencore's C-E-O still sees a case for merging with Rio.
+
+MAC: Of course he does.
+
+NORA: Huayou, the Chinese battery materials group, is talking about buying Andrada, an African miner, for about three hundred and twenty-two million, roughly a seventy percent premium. And Zimbabwe might delay its lithium concentrate export ban, which was meant to start New Year's Day.
+
+MAC: Freeport?
+
+NORA: Nothing. Cerro Verde, Grasberg, quiet all week.
+
+[SATURDAY LESSON: HEDGING]
+
+MAC: Okay. The Saturday lesson. Hedging. And Dev's here. Dev does rates and F-X out of Toronto. Morning, Dev.
+
+DEV: Morning. Happy Boxing Day. I'm holding a coffee and a leftover tart, so be patient with me.
+
+MAC: So here's where we start, JJ. Saturn just bought a bunch of oil production with a lot of debt, and its plan assumes eighty-dollar oil. If oil goes to sixty, what happens?
+
+NORA: The debt doesn't go down.
+
+MAC: The debt doesn't go down. So companies lock in some of their price in advance. That's a hedge. You give up some upside so the bad case doesn't kill you.
+
+DEV: And the lender usually cares more than the shareholder does.
+
+MAC: Right. Let's do the tools. Simplest one's a swap. Made-up numbers. You agree today that for next year, on, say, a third of your oil, you get seventy-five dollars W-T-I. If oil's ninety, you pay the difference. If it's sixty, you get paid.
+
+NORA: So you're basically selling the oil now.
+
+MAC: Basically. You've fixed the price on that slice. Second tool's a collar. You buy a floor, say sixty-five. And to pay for it, you sell a ceiling, say ninety. Between sixty-five and ninety, you just get the market price. Below sixty-five you're protected. Above ninety you give it away.
+
+NORA: Which is what most producers like, I'd guess.
+
+MAC: It's popular, because it can cost close to nothing up front. You're paying for the floor with the upside you sold.
+
+NORA: Okay, here's my dumb question for JJ. If I hedge W-T-I, am I hedged?
+
+MAC: No. And this is the Canadian bit. You sell W-C-S, not W-T-I. Your price is W-T-I minus the differential. A W-T-I swap does nothing if the differential blows out from fifteen to thirty.
+
+NORA: Which it did this year.
+
+MAC: Which it did. So Canadian heavy oil producers hedge the differential separately. You can lock in, say, eighteen under for part of next year. Gas producers do the same thing with AECO versus Henry Hub.
+
+NORA: So two hedges for one barrel.
+
+MAC: Sometimes three. Which is Dev's part.
+
+DEV: Yeah. Oil's priced in U.S. dollars. A Calgary producer's costs are mostly in Canadian dollars. Salaries, services, royalties. So the producer is long U.S. dollars, whether it likes it or not.
+
+NORA: And the loonie's down about four percent this year.
+
+DEV: Which has been a nice tailwind for them. Every U.S. dollar of oil buys more Canadian costs. Now, what we've been saying all month. The Fed's still hiking, the Bank of Canada's done. That gap keeps pressure on the loonie.
+
+MAC: So why would anyone hedge the currency, if it's working for them?
+
+DEV: Because it can turn. If the Fed stops and the Bank of Canada has to hike again, the loonie can rip higher. Then your Canadian-dollar oil price drops even if W-T-I doesn't move. Some companies hedge part of it. Some just borrow in U.S. dollars, so the debt moves with the revenue. That's a natural hedge.
+
+NORA: Explain that one slower.
+
+DEV: Okay. You earn U.S. dollars. If you borrow U.S. dollars too, then when the loonie strengthens, your revenue in Canadian dollars falls, but so does your debt in Canadian dollars. They partly cancel. No derivative needed.
+
+MAC: And the catch?
+
+DEV: U.S. rates are higher. Ten-year about five percent there, about three point seven here. So you pay more interest for that protection. That's the trade we talked about last week. Where do you issue the debt.
+
+MAC: Okay. Now JJ's question. What does this do to a model?
+
+NORA: This is the bit I want. Go slowly.
+
+MAC: Three things. First, it's a separate line. Don't bury hedges in the realized price. You have the unhedged revenue, then a line for hedging gains or losses. Because the hedge book runs out. In two years those contracts are gone, and the company's back on the market price.
+
+NORA: So if you bake the hedge into the price, you're overstating the out years.
+
+MAC: Or understating, if the hedges lose money. Second, realized versus mark-to-market. When the oil price moves, the company marks the whole hedge book to market and the paper gain or loss goes through earnings. That's noise. The cash only moves when each month settles.
+
+DEV: Which is why reported earnings at producers jump around so much.
+
+MAC: Right. Strip that out. Third, valuation. In a N-A-V, you usually value the reserves on the price deck, unhedged. Then you add the value of the hedge book as a separate item, plus or minus. That way you can see how much of the value is the rocks and how much is the contracts.
+
+NORA: And for a deal?
+
+MAC: In an acquisition, the buyer often adds hedges on the bought volumes right at close. Lenders like it. So when you look at a deal like Saturn's, one question is how much of next year is locked in, and at what price. If it's a lot, at decent prices, the eighty-dollar deck matters less in year one.
+
+NORA: Okay. Mining. Because it's really different.
+
+MAC: Go.
+
+NORA: Big copper miners mostly don't hedge copper. That's the general rule, not a figure. Shareholders buy a copper miner because they want copper exposure. If you hedge it away, they'll say, why do I own you?
+
+MAC: So who does hedge?
+
+NORA: Smaller miners building a mine with a lot of debt. The project lenders often want a chunk of the first years' gold or copper locked in. Same logic as Saturn. Debt changes the answer. Gold developers do it a lot.
+
+DEV: And the miners still have the currency question. A Peruvian or Chilean mine sells in dollars, and a lot of costs are in soles or pesos.
+
+NORA: Which brings it to JJ's model. Cerro Verde. Two things. First, check whether there's any hedge at all. For a big copper producer you'll probably find there isn't. So price moves flow straight through. Which is why the provisional pricing line we built a couple of weeks ago matters so much. That's the exposure.
+
+MAC: The provisional pricing thing being, the concentrate gets priced on a later average, so a falling copper price hits you twice.
+
+NORA: Right. Second, the currency. Cerro Verde reports in U.S. dollars, but a lot of the costs are local. So add a row for the sol. If the sol strengthens, costs in dollars go up. Small sensitivity, but an M-D will ask.
+
+MAC: And on the energy side, at J-P Morgan, you'll see this all the time. Hedging's one of the first things a lender asks about. The bank's commodities desk may even be the one selling the hedge.
+
+DEV: Which is a fee, and nobody hates fees in January.
+
+MAC: So the checklist. What's hedged, what instrument, what price, how long. W-T-I, differential, gas, currency. Separate line. Realized only. And never let the hedge book make the out years look better than they are.
+
+NORA: One more thing I'd add. A hedge isn't a view. People think hedging means the company thinks oil's going down. Mostly it just means they can't afford to be wrong.
+
+DEV: That's how I hedge my mortgage.
+
+MAC: Thanks, Dev.
+
+DEV: Anytime. Back to my tart.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. It's January fourth.
+
+NORA: Saturn hedge page. Pull the hedge book from their filings. Volumes by quarter, swap and collar prices, W-T-I and differential separately. Then rerun their twenty twenty-seven funds flow at sixty, seventy and eighty W-T-I, with and without the hedges, against that covenant facility.
+
+MAC: And the Baytex comparison.
+
+NORA: One page. Saturn's deck, eighty and twenty. Baytex's mid-cycle, seventy and sixteen. Run both companies on both decks. See which one breaks first.
+
+MAC: Mining?
+
+NORA: Los Bronces. Add a case for the S-M-A's thirty days on top of Anglo's own stop. And add the compensation line, even if it's a placeholder. Label it a placeholder.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Fed about eighty-five percent for a hike in January, Bank of Canada likely holds. Loonie up a touch on the week, still down about four percent on the year.
+
+NORA: Heavy oil. W-C-S about twenty-three seventy under. Saturn's deck says twenty. Baytex says sixteen in the long run.
+
+MAC: Copper squeeze. Los Bronces. S-M-A wants up to thirty more days. Minister meets Anglo today. Test on Sunday. Melt peaks mid-January.
+
+NORA: Consolidation. Saturn closed. Advantage on the seventh, Greenfire on the twelfth.
+
+MAC: Oil price fight. Brent flat on the week. Iran claims more mine hits, Washington says it's lying. Iraq's got a militia standoff in Baghdad. Oil trades again Monday.
+
+NORA: A-I trade. Trump says he'll sign the chip bill. No signature yet. China says countermeasures.
+
+MAC: Freeport. Nothing. West Coast. Ridley's back, and the tailings rules mean no releases before twenty thirty-one.
+
+NORA: Week ahead. Monday, the court on the S-M-A request, T-S-X shut, U.S. open, two- and five-year Treasury auctions. Tuesday, T-S-X back. Wednesday, Fed minutes. Thursday, China's official factory numbers. New Year's Day, markets shut, B.C.'s new royalty, and Zimbabwe's lithium ban, maybe.
+
+[SIGN-OFF]
+
+MAC: That's the week. If you're at a Boxing Day sale, the thing on sale this week was the U.S. dollar. First down week in two months.
+
+NORA: And Anglo, apparently.
+
+MAC: Tomorrow's the Sunday explainer and the full calendar. Enjoy the leftovers, JJ.
+
+NORA: See you tomorrow.

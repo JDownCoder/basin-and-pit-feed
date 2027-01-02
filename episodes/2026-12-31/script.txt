@@ -1,0 +1,401 @@
+[Basin & Pit. Thursday, December 31, 2026. Episode twenty-two. News cutoff about 8:03 a.m. Alberta time, Thursday. Last trading day of the year.]
+
+MAC: Good morning, JJ. Thursday, December thirty-first. Last trading day of twenty-twenty-six. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: And yesterday I said it was quiet. That aged badly.
+
+NORA: Like, overnight.
+
+MAC: Overnight. So, today. Oil's up about six percent this morning, because the New York Times says Trump is weighing new strikes on Iran. We'll get into what that does to the twenty-twenty-seven decks you'll be running.
+
+NORA: And in the Pit, the big one. The U.S. put a fifteen percent tariff on refined copper, starting tomorrow. Copper spiked, Freeport's up double digits pre-market, and Canada's not exempt.
+
+MAC: Which is the classroom. Why a tariff on copper metal but not on copper concentrate is a gift to one very specific business.
+
+NORA: Plus the Fed minutes were hawkish, the auto tariff deadline is midnight, and W-C-S got wider.
+
+MAC: The tape.
+
+[THE TAPE]
+
+MAC: Wednesday on Wall Street, third straight down day, and a real one this time. S&P down about eight-tenths of a percent, to seventy-three thirty-one. Dow down about one percent, just under fifty thousand again. Nasdaq down about eight-tenths.
+
+NORA: Under fifty thousand. That didn't last.
+
+MAC: It did not. And it was broad. All eleven sectors down. Materials worst. The only real winners were cybersecurity names, still riding the Google hack story.
+
+NORA: Toronto?
+
+MAC: T-S-X down two hundred fourteen points, six-tenths of a percent, to thirty-five thousand three nineteen. It was actually up in the morning. Then the miners rolled over. Every single basic materials stock in the index fell, all fifty-six.
+
+NORA: That's gold. That was before the copper news.
+
+MAC: Right, gold had a bad day. But here's the year. With one session left, the T-S-X is up about eleven and a half percent on twenty-twenty-six. S&P's up about seven. So Toronto beat New York.
+
+NORA: Because of oil.
+
+MAC: Energy and banks. Investing dot com has Suncor up about sixty-two percent on the year, C-N-Q up more than forty. And this morning, U.S. futures are down. S&P and Dow about half a percent, Nasdaq about six-tenths. If it holds, that's four down days to end the year.
+
+NORA: No Santa rally.
+
+MAC: Not even a Santa jog. Okay, rates. The Fed minutes came out yesterday afternoon, from the December meeting where they hiked to four to four and a quarter.
+
+NORA: And?
+
+MAC: Hawkish. The line is, quote, "almost all participants judged that further increases" in the rate "would likely be appropriate." And a couple of them said they saw "some merit" in going fifty basis points in December, not twenty-five.
+
+NORA: Fifty. They talked about fifty.
+
+MAC: They talked about it. A couple of them. They also said high energy prices are still feeding inflation, and that the data centre build-out is pushing up input prices. So it's oil and A-I, in the Fed's own minutes.
+
+NORA: So January's locked?
+
+MAC: Odds of a January hike still about eighty-five percent. Same as yesterday. The minutes didn't move that much, because the market was already there. And jobless claims this morning, one eighty-eight thousand. Up six thousand. Still very low. No help for anyone hoping for a pause.
+
+NORA: Yields.
+
+MAC: Ten-year around five-fourteen this morning, up about eight basis points, per C-N-B-C. And they point out, if the ten-year closes the year above five-ten, that's the highest year-end close since two thousand.
+
+NORA: Since two thousand. Wow.
+
+MAC: Thirty-year around five and a half. Bond market closes early today, two p.m. Eastern, noon our time.
+
+NORA: Canada?
+
+MAC: Canadian ten-year was about three seventy-two on Wednesday, per the Bank of Canada. And the loonie closed at sixty-nine thirty-two U.S. cents. About one forty-four, a bit above. Oil's up six percent and the loonie didn't care, because the U.S. dollar's strong. Dollar index around one-oh-seven this morning.
+
+NORA: The dollar's had a year.
+
+MAC: Up about nine percent on the year. Best since twenty-fifteen, reportedly. Okay. Oil. And there's a trap, so listen.
+
+NORA: The roll.
+
+MAC: The roll. February Brent expired yesterday at about eighty-seven. But March Brent, which is the front month now, settled at eighty-four thirty-two. Down more than three percent. West Texas settled seventy-six thirty-six, down about two and a half bucks.
+
+NORA: Why down?
+
+MAC: The U.S. government's inventory report. Crude stocks up five million barrels last week. Analysts expected a draw of about two.
+
+NORA: And then overnight.
+
+MAC: Then overnight. As of about eleven-thirty London time, March Brent eighty-nine forty-six, up about five bucks, six percent. West Texas eighty-one twelve, also up six percent.
+
+NORA: So if your screen says Brent's up two bucks from eighty-seven, it's wrong.
+
+MAC: It's up five from eighty-four. That's the trap. Brent's up something like forty-seven, forty-eight percent on the year, depending what minute you check. Biggest annual gain since twenty-twenty-one.
+
+NORA: My stuff. Gold about thirty-five fifty this morning, up a bit less than one percent. But on the year, down about eighteen. Worst year since twenty-thirteen, per Il Sole twenty-four Ore's numbers.
+
+MAC: And silver?
+
+NORA: Around forty-two, up a few percent today. Down more than forty on the year. Copper, I'm saving. Henry Hub, about two-seventy for February. Weak.
+
+MAC: Two-seventy. With Europe's gas price up about a hundred and thirty percent this year.
+
+NORA: That's the L-N-G pitch in one line.
+
+MAC: Bitcoin about fifty-one thousand this morning, up about four percent. Still down about forty percent on the year. And China's official factory survey last night, forty-nine and a half. Third month under fifty.
+
+NORA: So China's still soft. Remember that when we get to copper.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Iran first. The New York Times and Axios say Trump met his national security team at Mar-a-Lago last night about new major strikes on Iran. Reports say no decision's been made.
+
+NORA: And Iran?
+
+MAC: Iran's foreign minister reportedly says their forces are "loaded and locked." And Iran's army claims seven tankers caught fire after hitting mines near Hormuz overnight. Reuters couldn't verify that. So, Iran says.
+
+NORA: And Saudi.
+
+MAC: The Saudi-led coalition says it shot down a ballistic missile aimed at the Riyadh area. No casualties or damage reported. The Houthis had told people to clear out of a fifty-four-storey tower in Riyadh.
+
+NORA: Autos.
+
+MAC: Midnight tonight. The threat is to double the tariff on Canadian cars and parts, from twenty-five to fifty percent. As of the latest reports this morning, no order has been signed.
+
+NORA: Any sense of where it's at?
+
+MAC: A report this morning says the car issues are mostly sorted, and steel's the sticking point. The U.S. offering twenty-five percent with a quota, Canada wants lower and a bigger quota. The Canadian vehicle makers' lobby says they're optimistic Trump holds off. But it's a weekend with markets shut, so if it happens, Monday's open eats it.
+
+NORA: Ukraine.
+
+MAC: The New Year pause started last night, forty-eight hours. Russia already claims hundreds of Ukrainian violations. But there was a second prisoner swap this morning, three-fifty each. And Putin's New Year speech, quote, "together we will prevail."
+
+NORA: So, not a peace.
+
+MAC: A pause. China. Trump signed a law banning Chinese cars from the U.S. through at least twenty-forty-two. And the chip export law kicks in with the new year, without his signature. He called it "ridiculous." China's called the car ban protectionist.
+
+NORA: Watch rare earths.
+
+MAC: Always. And A-I. Reuters reports Anthropic saw hacking attempts around the same time as the Google breach and says nothing was taken. Quick disclosure, Anthropic makes Claude, which makes this show.
+
+NORA: Noted.
+
+MAC: And Oracle lined up as much as fifteen point seven billion in financing at five and a half percent to buy chips for OpenAI. C-N-B-C says the lender's reportedly Broadcom, the chip maker.
+
+NORA: The supplier lending the customer money to buy the supplier's chips.
+
+MAC: You said it. Last one, Congress. The new House, Democrats in charge, plans a war powers vote on Cuba next week. Trump would likely veto.
+
+[THE PATCH]
+
+MAC: The Patch. Start with the oil move, because it changes your twenty-twenty-seven conversation.
+
+NORA: Go.
+
+MAC: So the war premium's back on the last day of the year. But Reuters put out its year-end poll this morning. Twenty-nine analysts. Average Brent for twenty-twenty-seven, eighty-two thirty-three. That's down from eighty-four oh-five in November. West Texas seventy-six ninety.
+
+NORA: So the street's below the screen.
+
+MAC: Well below. Spot Brent's about eighty-nine and a half. The poll's eighty-two. And they see a surplus around two and a half million barrels a day next year. So everybody's model says prices drift lower, and everybody's screen says war.
+
+NORA: Which one does the banker use?
+
+MAC: Both, labelled. We did this on the twenty-eighth. Strip, house deck, company deck, outside deck. And now you've got a nice fresh outside deck, the Reuters poll, dated today.
+
+NORA: Where's that versus the producers?
+
+MAC: Let's line them up. Baytex's mid-cycle deck is seventy West Texas. Kelt's budget is seventy-two. The poll's about seventy-seven. Saturn's guidance deck is eighty. Spot's about eighty-one.
+
+NORA: So the poll's right in the middle of the producer decks.
+
+MAC: Right in the middle. My view, a seller in January waves around spot. The buyer underwrites somewhere near that poll. And the gap between them is the negotiation.
+
+NORA: And the gap's bigger today than it was yesterday.
+
+MAC: Five bucks bigger. Okay, second, the Canadian barrel. W-C-S. Stockwatch has the discount at twenty-four ten under West Texas on Wednesday. From twenty-two forty on Tuesday.
+
+NORA: That's a big jump for one day.
+
+MAC: A buck seventy in a day. One source, so let's say it's about twenty-four under. And compare that to Saturn's deck, which assumes twenty under. So about four bucks wider than a company that just took on debt to buy assets.
+
+NORA: Why wider?
+
+MAC: Nobody's explained it this morning. Holiday trading's thin, so I wouldn't read too much into one day. But it's been more than twenty under pretty much all month. That's not a twenty deck anymore.
+
+NORA: Noted.
+
+MAC: The scorecard. B-O-E Report ran Reuters pieces on the year. Refiners were the big winners in the U.S. Marathon and Valero more than doubled. Crack spreads up about sixty percent on the year. U.S. energy stocks up about forty percent. Devon-Coterra, fifty-eight billion, biggest deal of the year down there.
+
+NORA: And up here?
+
+MAC: Up here, the deal of the morning is small. Ensign Energy is selling its Argentina drilling business for forty-five million U.S. Buyer's Patterson-U-T-I. Two big rigs plus parts. Closing in the first quarter, money goes to debt.
+
+NORA: Classic.
+
+MAC: Sell the non-core international stuff, pay down debt. That's the playbook for a levered driller. Then Canacol. Colombia's gas regulator rejected an Alberta court's ruling that let Canacol walk away from two gas contracts. Canacol's the Calgary-based Colombian gas producer that's been going through an Alberta court process.
+
+NORA: So a Calgary court said one thing and Colombia said no.
+
+MAC: Right. And about half a dozen parties are reportedly circling the assets, but they want the contract issue settled first. That's the lesson. A Canadian court order doesn't travel as far as the lawyers hope.
+
+NORA: L-N-G?
+
+MAC: Good news in the trade data. StatCan numbers via Global News. Canadian L-N-G exports to countries other than the U.S. were up about seventy-five percent in October versus a year ago. That's L-N-G Canada running. Total gas exports up about three percent. Gas to the U.S. down about five.
+
+NORA: So the diversification story finally shows up in actual numbers.
+
+MAC: It does. And tomorrow, B.C.'s new royalty kicks in. Five percent minimum until a well pays back, then five to forty percent depending on price. And today's the spud deadline to stay on the old rate.
+
+NORA: And the Fed minutes, high oil, and a strong U.S. dollar. Does any of that help Canadian producers?
+
+MAC: The weak loonie helps. You sell in U.S. dollars, you pay costs in Canadian. At sixty-nine cents, that's a tailwind. The higher rates hurt anyone refinancing. So, mixed.
+
+NORA: Anything on the calendar for the patch?
+
+MAC: Canadian Press ran a twenty-twenty-seven list. January, Pacific Link goes to the Major Projects Office, and the Trans Mountain hearings start. Late February, the Ridley Island export terminal opens. April thirteenth, the T-M-X expansion deadline. Mid-year, South Bow's Prairie Connector decision. And Advantage votes January seventh, Greenfire the twelfth.
+
+[THE PIT]
+
+NORA: The Pit. Copper. Okay, JJ, this is a big one, so I'm going to go slow.
+
+MAC: Go slow.
+
+NORA: Yesterday the White House announced a Section two-thirty-two tariff, that's the national security tariff law, on refined copper imports. Fifteen percent starting tomorrow. Thirty percent starting January first, twenty-twenty-eight.
+
+MAC: What counts as refined?
+
+NORA: Cathodes, which are the copper plates you get at the end of the process. Wire bar, billets, unwrought alloys. What it does not cover is ore, concentrate and scrap.
+
+MAC: Hold on. Concentrate's excluded?
+
+NORA: Concentrate's excluded. Hold that thought, that's the classroom.
+
+MAC: Who gets hit?
+
+NORA: No country's exempt. Chile's the big supplier, Reuters says Chile's forty-six percent of U.S. refined copper imports. Canada's in there too. Reuters says Congo passed Canada as the number two cathode supplier this year.
+
+MAC: Is there a way out?
+
+NORA: Commerce can pause or change it for countries that reach a trade deal by January twenty-twenty-eight. And there's a refund for copper that gets re-exported, and Canada's one of the countries eligible for that.
+
+MAC: So it's a bargaining chip.
+
+NORA: That's how I'd read it. Chile's foreign ministry said this morning it's not aimed specifically at Chile, and they'll raise it with Washington. The mining minister told people to stay calm.
+
+MAC: The price.
+
+NORA: The price was wild. London copper jumped as much as nine percent overnight. Then it faded. By about twelve-twenty London time it was up about two percent, around twelve thousand two forty a tonne.
+
+MAC: And New York?
+
+NORA: New York's the one that stays up. The COMEX contract jumped as much as fourteen percent in Asian hours, to about six twenty-seven a pound. One report had it still up about nine percent, near six bucks, later in the morning. Shanghai went up about eight percent and nearly hit the limit.
+
+MAC: So why does London give it back and New York doesn't?
+
+NORA: Because the tariff only applies to copper going into the U.S. Copper in London, or Shanghai, or Chile, is still the same copper. But copper inside the U.S. is now worth more, because anything new coming in pays fifteen percent.
+
+MAC: So watch the gap more than the price.
+
+NORA: It's the gap between New York and London. Remember on the twenty-fourth, which price is the price. Now the answer depends on where the metal is.
+
+MAC: And the U.S. has a bunch already?
+
+NORA: About one point seven million tonnes, per C-R-U, roughly a year of use. Because traders saw this coming and shipped it in all year. That's partly why China's been so short. Chinese stocks under fifty thousand tonnes, from over two hundred ten thousand a year ago.
+
+MAC: Who wins?
+
+NORA: Freeport, first. Freeport says it makes about seventy percent of America's refined copper. It's got the big Arizona mines and the Miami smelter. Pre-market it's up almost eleven percent, per Reuters. Southern Copper up about nine. Hudbay up almost twelve. Teck up about six.
+
+MAC: Wait. Canada's not exempt. Why's Hudbay up twelve?
+
+NORA: Good question. Mostly because the price everywhere jumped, at least for a bit. And pre-market moves on a holiday are thin. But Teck's smaller move kind of fits. A lot of Teck's copper is sold as concentrate, and the tariff doesn't touch concentrate at all.
+
+MAC: Okay, that's the tell.
+
+NORA: That's the tell. Anglo in London was up about four percent this morning too.
+
+MAC: Anglo needed a good day.
+
+NORA: It did. Los Bronces. Anglo put up a hundred million U.S. dollar fund for farmers, businesses and people affected by the spills, plus an independent expert panel. First phase, no details on how it pays out. And the company says it's not admitting liability.
+
+MAC: A hundred million.
+
+NORA: A hundred million. El Mostrador pointed out that's half the dividend Anglo's Chilean unit paid out in the first half of this year. My view, treat it as a floor on the cost, not a ceiling.
+
+MAC: And the water?
+
+NORA: The mining minister, Mas, says the snowmelt was running about four thousand six sixty cubic metres an hour. On the nineteenth, when it spilled, it was fifty-one hundred.
+
+MAC: So it's about nine percent under the spill level.
+
+NORA: About nine percent, my math. The minister says the infrastructure should hold up through the melt, and fourteen of twenty-two fixes are done. But also said, quote, "the emergency isn't over yet." That's my translation.
+
+MAC: Timeline still the same?
+
+NORA: Same. Halt runs to January fifteenth. The first monitoring report on the river is January fourth. And still no production guidance from Anglo. Base case still two to three months.
+
+MAC: And Freeport's other headache.
+
+NORA: Indonesia. Nothing new on whether Freeport's Indonesian unit is on the list for that sixty percent levy. Still no list. So Freeport's week is, possible hit in Indonesia, definite win in Arizona.
+
+MAC: And Chile's output?
+
+NORA: Weak, reported. Chile's November production about four hundred thirty-two thousand tonnes, down about four percent. Codelco's own mines down about twenty-one percent, per B-N-Americas. So supply's weak and now the trade map's shifting.
+
+MAC: And gold?
+
+NORA: Bank calls for twenty-twenty-seven we saw in snippets run from about forty-two hundred to five thousand. All well above today. I'd take them with salt. Look at this year.
+
+MAC: And nickel.
+
+NORA: Nothing new. Lifezone's deal with Lygend, still non-binding.
+
+[CLASSROOM]
+
+MAC: Classroom. Why exclude concentrate?
+
+NORA: Okay. Think back to the twenty-eighth. Spread businesses. A smelter buys concentrate, which is ground-up, floated rock that's mostly copper minerals, and turns it into nearly pure copper cathode. Its margin is the price of the cathode, minus what it pays for the concentrate, minus the cost to process.
+
+MAC: The conversion spread.
+
+NORA: Right. And right now, globally, that spread's terrible. Treatment charges are negative. Smelters are paying miners to take their concentrate.
+
+MAC: Because there's not enough concentrate.
+
+NORA: Exactly. Now put a fifteen percent tariff on cathode coming into the U.S. but zero tariff on concentrate. What happens to a U.S. smelter?
+
+MAC: Its output price goes up. Its input price doesn't.
+
+NORA: So the spread widens. For a U.S. smelter only. That's the whole point, my read. Washington wants more copper smelting at home. They protected the converter, not the miner.
+
+MAC: And Freeport owns the converter.
+
+NORA: Freeport owns the Miami smelter, Rio owns the other big one at Kennecott. Those are the only two primary smelters in the U.S., per Reuters.
+
+MAC: Okay, so your model. JJ's model.
+
+NORA: Cerro Verde. Peru. Cerro Verde makes two things, remember. Cathode from the leach side, and concentrate from the mill.
+
+MAC: The concentrate's untouched.
+
+NORA: Untouched. That goes to smelters, mostly overseas. The cathode, if it ever goes to the U.S., pays fifteen percent. Peru's not exempt either. So the new row in your model is, price by destination.
+
+MAC: Explain that.
+
+NORA: Until now, you probably had one copper price. L-M-E. Now there's an L-M-E price, and a U.S. price, which is roughly L-M-E plus whatever the tariff premium is that day. So for each product, you ask, where does it go? Asia gets L-M-E minus freight. The U.S. gets the U.S. price minus the tariff, if you're the one paying it.
+
+MAC: Which wipes out the premium.
+
+NORA: Which mostly wipes it out. So for a Peruvian mine, the tariff doesn't help. A U.S. mine with a U.S. smelter, that's who gets it. That's why Freeport the company and Cerro Verde the mine can have very different days.
+
+MAC: And it's an earnings thing or a NAV thing?
+
+NORA: Depends how long it lasts. It's set to go to thirty percent in twenty-twenty-eight, unless deals happen. If you think it's permanent, it's NAV for U.S. assets. If you think it's a bargaining chip, it's a couple of years of earnings. Same lesson as the shutdowns. Timing versus forever.
+
+MAC: And on our side, this is basically the oil sands upgrader story.
+
+NORA: Same idea. An upgrader lives on the light-heavy spread. A smelter lives on the cathode-concentrate spread. Change the tariff on one side, you change the spread.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. M-D walks over Monday. "What's the tariff worth to Freeport?"
+
+NORA: Okay. One page. Start with Freeport's U.S. refined volumes, from their filings. Not their total copper. Just what gets refined and sold in the U.S.
+
+MAC: Then the premium.
+
+NORA: Then a premium row. COMEX minus L-M-E, at three or four levels. Zero, half the tariff, full tariff. Because the premium won't sit at exactly fifteen percent. It moves.
+
+MAC: Then time.
+
+NORA: Then two cases on time. Fifteen percent for twenty-seven, thirty for twenty-eight on, versus it goes away in a deal. And then a separate box, Indonesia. So the M-D sees both stories on one page. The win in Arizona, and the open question in Indonesia.
+
+MAC: And your one-line answer?
+
+NORA: "It's the U.S. volumes times the premium, and the premium's a range, not fifteen percent." And don't forget the concentrate's excluded, so Freeport's non-U.S. mines get nothing from this.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Minutes hawkish, a couple wanted fifty in December. Ten-year about five-fourteen. January hike odds about eighty-five.
+
+NORA: Heavy oil. W-C-S about twenty-four under, from about twenty-two forty. One source. Wider than the Saturn deck by about four.
+
+MAC: Copper. Fifteen percent U.S. tariff on refined copper tomorrow, thirty in twenty-twenty-eight. Concentrate excluded. Los Bronces: hundred-million fund, snowmelt under the spill level, halt to the fifteenth.
+
+NORA: Consolidation. Ensign sells Argentina, forty-five million. Advantage January seventh, Greenfire the twelfth.
+
+MAC: Oil price fight. Trump weighing new Iran strikes, Brent up six percent. Reuters poll says eighty-two next year. March is the front month now, so mind the roll.
+
+NORA: A-I. Chip law kicks in with the new year. Oracle's chip financing. Anthropic says it blocked hacking attempts.
+
+MAC: Streams and financing. Gold down about eighteen percent on the year. Nothing new on Lifezone.
+
+NORA: Freeport. Big winner on the tariff, up about eleven pre-market. Indonesia still undecided.
+
+MAC: West Coast. L-N-G exports outside the U.S. up seventy-five percent in October. B.C. royalty tomorrow.
+
+NORA: Watch. Midnight, the auto tariff. Tomorrow, markets shut, chip law, B.C. royalty, Zimbabwe's lithium ban, China's acid exports. Then Monday, Toronto reopens, and the Los Bronces river report.
+
+[SIGN-OFF]
+
+MAC: That's twenty-twenty-six. If someone asks you at a party tonight why copper jumped, tell them Washington taxed the metal and not the rock.
+
+NORA: And if they ask why you know that, tell them you were listening on the train.
+
+MAC: Happy New Year, JJ. See you tomorrow.
+
+NORA: Happy New Year.

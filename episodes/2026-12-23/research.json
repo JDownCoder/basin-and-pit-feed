@@ -1,0 +1,175 @@
+{
+ "date": "2026-12-23",
+ "cutoff_utc": "2026-12-23T14:03Z",
+ "fact_check": "sonnet checker; corrections applied: Henry Hub 3.579 dropped (unverified), Anglo close 3,077p ~-6% (not -4.7%), USD/CAD/yields labelled Tue close, LNG $20 = 2026 average price (not explicitly Asian spot), Los Bronces 2025 output ~165kt",
+ "items": [
+  {
+   "topic": "US PCE Nov",
+   "facts": "headline +0.1% m/m, 3.8% y/y (cons 3.7); core +0.2% m/m, 3.4% y/y (Oct 3.3, highest since Nov 2023); income +0.3%, spending +0.4%, saving 4.2%",
+   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+   "status": "confirmed"
+  },
+  {
+   "topic": "US Q3 GDP 3rd est",
+   "facts": "4.3% annualized, unrevised",
+   "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "US durables Nov",
+   "facts": "-1.6% to $340.6B vs ~-0.6% exp; core capex orders -1.5%",
+   "url": "https://stockanalysis.com/news/us-durable-goods-orders-november-2026/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "US claims",
+   "facts": "181k unchanged vs 190k exp; cyberattacks in >=17 states may distort",
+   "url": "https://finance.yahoo.com/economy/articles/us-weekly-jobless-claims-unchanged-135102556.html",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Conference Board confidence",
+   "facts": "92.2 from 102.4; expectations 73.8",
+   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Canada Oct GDP",
+   "facts": "+0.2% (Sept -0.3%); Nov adv -0.1%; goods +1.2%, services -0.2%; mining/O&G +3.2% (largest since Dec 2020), oil sands +6.2%, O&G extraction +4.0%; retail -1.3%, wholesale -1.9%",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261223/dq261223a-eng.htm",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Tue closes",
+   "facts": "S&P 7,318.07 -0.42%, Dow 49,781.23 -0.04%, Nasdaq 24,745.98 -1.08%, SOX -4.57%; TSX 34,952.24 -4.32 (briefly >35k), Teck B ~-6.2%, Celestica ~-7.2%",
+   "url": "https://www.bnnbloomberg.ca/markets/tsx/2026/12/22/sptsx-composite-edges-lower-on-materials-stocks-us-markets-also-negative/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Fed odds/yields/FX",
+   "facts": "FedWatch Jan ~83% (Reuters via Kitco), Mar ~60%; US10y 5.02 Tue close; Can10y 3.73 Tue; USD/CAD ~1.434-1.437",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gold-holds-steady-ahead-key-us-inflation-data",
+   "status": "confirmed; FX range"
+  },
+  {
+   "topic": "Chip bill / Nvidia",
+   "facts": "Trump 'We'll see'; S&P cut Nvidia AA to AA-, negative; NVDA -4.6%",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "status": "confirmed"
+  },
+  {
+   "topic": "China rare earths",
+   "facts": "weighing broader curbs, possibly ban (Reuters, 2 sources); licences cover 7 of 17; suspension expires Jan 10; MP +13.9% Tue",
+   "url": "https://www.mining.com/web/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Oil",
+   "facts": "Tue settles Brent Feb 93.90 (+3.6%), WTI Feb 84.34 (+3.3%); Wed 8:21 ET Brent -2.6% to 91.45 snapping 5-day 13% gain, WTI -2.3% to 82.36; Trump no 'immediate plan' after Eisenkot meeting; Capital Economics: escalation needed for >$100; Gulf loadings up",
+   "url": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran",
+   "status": "confirmed"
+  },
+  {
+   "topic": "API",
+   "facts": "crude +2.48M, gasoline +4.056M, distillate +3.798M; EIA after cutoff",
+   "url": "https://boereport.com/2026/12/23/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Shipping incidents",
+   "facts": "Iran navy claims another tanker mine strike; UKMTO tanker hit near Basra; LNG tanker hit off UAE (Al Shaheen named by Qatar company)",
+   "url": "https://www.yahoo.com/news/world/articles/iran-reports-another-oil-tanker-100000443.html",
+   "status": "claims, partly secondary"
+  },
+  {
+   "topic": "VLCC freight",
+   "facts": "MEG-China WS700 Dec 21, ~10x 2025 avg 73; peak 1,423 Oct; freight ~quarter of delivered cost some cargoes",
+   "url": "https://boereport.com/2026/12/22/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "WCS/AECO/HH",
+   "facts": "WCS latest -22.40 Dec 14 (stale); AECO no print; WCSB gas avg $1.50/GJ 2026 (Neufeld via EnergyNow); HH ~3.50",
+   "url": "https://energynow.ca/2026/12/discount-on-western-canada-select-oil-unchanged/",
+   "status": "stale/approx"
+  },
+  {
+   "topic": "Canada trade diversification",
+   "facts": "US share 69% vs 76.5% (10M 2026 vs 2024); non-US exports +C$73.71B to C$225.49B, gold ~45% of increase",
+   "url": "https://boereport.com/2026/12/22/canada-diversifies-trade-in-tariff-free-sectors-while-manufacturers-struggle/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Pacific Link economics",
+   "facts": "Aspenleaf's Gould: debottlenecks (TMX, South Bow, Enbridge) look cheaper; open season",
+   "url": "https://energynow.ca/2026/12/show-me-the-math-making-sense-of-the-economics-of-pacific-link-maureen-mccall/",
+   "status": "read by BOE agent"
+  },
+  {
+   "topic": "BOE 2027 predictions",
+   "facts": "Ksi Lisims FID, US/intl buyer of Cdn upstream, weak AECO, $1B+ Indigenous equity deal",
+   "url": "https://boereport.com/2026/12/22/10-predictions-for-the-canadian-oil-and-gas-industry-in-2027/",
+   "status": "read"
+  },
+  {
+   "topic": "LNG",
+   "facts": "2027 supply 442-460Mt, demand +40Mt (Kpler), 2026 avg ~$20/MMBtu",
+   "url": "https://boereport.com/2026/12/23/asia-europe-lng-competition-to-keep-market-tight-despite-2027-supply-gains/",
+   "status": "confirmed, wording caveat"
+  },
+  {
+   "topic": "Los Bronces",
+   "facts": "Wanblad apology quote; summoned as imputado Wed 09:00 Chile (outcome unknown); CDE criminal complaint vs Los Bronces GM Felipe Rau and env manager Kattherine Ferrada; SMA: discharges continued Mon 10 L/s, third complaint (false info), Anglo denies, expert offer rejected; Perez Caldera ~97% full; no sectoral permits per govt; snowmelt peak Jan 10-15, discharges possible to Jan 29; fines up to US$13.8M; AA Sur 50.1/20.4/29.5; 2025 output ~165kt; Anglo closed 3,077p ~-6%",
+   "url": "https://www.northernminer.com/news/anglo-american-ceo-apologizes-for-chile-spill-crisis/1003903816/",
+   "status": "confirmed with corrections"
+  },
+  {
+   "topic": "DRC",
+   "facts": ">=8 of 45 cleared to ship copper; cobalt suspension stays",
+   "url": "https://www.mining.com/congo-clears-eight-miners-to-resume-copper-shipments/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Glencore Mutanda",
+   "facts": "studying cobalt metal plant up to 28kt/y 2028; 40% stake sale to US-backed group Q1 2027",
+   "url": "https://www.mining.com/web/glencore-studies-cobalt-metal-plant-as-congo-restricts-exports/",
+   "status": "figure confirmed, time unverified (13:53 UTC per mining agent)"
+  },
+  {
+   "topic": "Spodumene",
+   "facts": "Australia 2027 forecast US$1,588/t from 2,336; spot ~1,165",
+   "url": "https://www.mining.com/australia-slashes-its-own-2027-spodumene-price-forecast-by-almost-a-third-on-rising-supply-ev-doubts/",
+   "status": "confirmed (secondary)"
+  },
+  {
+   "topic": "Metals prices",
+   "facts": "gold 3,602.53 1229 GMT, -16% YTD, ~34% below ~5,595 Jan record; silver 41.36; LME Cu official Tue cash 11,858 / 3M 11,910; COMEX ~5.43",
+   "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+   "status": "confirmed; COMEX single source"
+  },
+  {
+   "topic": "Ukraine",
+   "facts": "Russian pause from 00:01 Moscow Dec 24; Kyiv strikes at least 7 killed (prelim); Zelensky-Trump call, air defence expected",
+   "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+   "status": "confirmed, count prelim"
+  },
+  {
+   "topic": "Canada-US",
+   "facts": "50% auto/parts tariff Jan 1, no order signed; Hoekstra: could be delayed",
+   "url": "https://www.cbc.ca/news/politics/carney-trump-trade-negotiations-interview-9.7467811",
+   "status": "no new news"
+  },
+  {
+   "topic": "Eastwood",
+   "facts": "died at 96, family confirmed Dec 22",
+   "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+   "status": "confirmed"
+  },
+  {
+   "topic": "Freeport/Cerro Verde",
+   "facts": "nothing new",
+   "url": "",
+   "status": "checked"
+  }
+ ]
+}

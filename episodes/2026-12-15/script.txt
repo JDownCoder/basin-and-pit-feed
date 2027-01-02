@@ -1,0 +1,415 @@
+[Basin & Pit. Tuesday, December 15, 2026. Episode six. News cutoff about 7:03 a.m. Mountain, Tuesday.]
+
+MAC: Good morning, JJ. Tuesday, December fifteenth. Basin and Pit, I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: So, today. Copper hit a one-year low overnight. And on the same day, Rio Tinto says, cool, we're putting four billion more into copper.
+
+NORA: Which I love. We'll get into whether that's brave or dumb.
+
+MAC: Then Advantage put out its circular for the Natural takeover, and it tells you exactly how a sale process works. Five bidders. Priya's on to walk through it, and why it's kind of awkward for Strathcona and Greenfire.
+
+NORA: And oil. Iran says five tankers are on fire now. Oil did... nothing.
+
+MAC: Nothing. Literally a penny. Tape first.
+
+[THE TAPE]
+
+NORA: Okay. Monday was ugly. S&P down a bit over one percent, to just under seven thousand. Dow down about four hundred ninety points. Nasdaq down about one percent too.
+
+MAC: And us?
+
+NORA: T-S-X down about three hundred points, just under one percent, to about thirty-four four. And the miners were the worst of it. Agnico down almost four percent, Barrick about four.
+
+MAC: Banks too, right?
+
+NORA: Banks too. Royal, T-D, B-M-O all down around two. Energy was kind of fine. Suncor up a little.
+
+MAC: Why'd the U.S. sell off?
+
+NORA: Same story as last week. Banks fell on worries about lending into the AI build-out, the dollar's strong, and people are betting the Fed hikes again.
+
+MAC: Okay. And then overnight, Oracle.
+
+NORA: Oracle reported after the bell. Revenue about twenty-two billion, up thirty-eight percent. Beat. Cloud infrastructure up a hundred forty-six percent, to about ten billion.
+
+MAC: So AI's fine.
+
+NORA: Demand's fine. The cash isn't. Going by the call coverage, they spent about thirty-one billion on capex in the quarter, and free cash flow was negative about twenty-four billion. In one quarter.
+
+MAC: Wait. Negative twenty-four?
+
+NORA: Negative twenty-four. That's from coverage of the call, we didn't see the release itself. But that's the whole debate in one number. Anyway, U.S. futures are up about half a percent this morning on it.
+
+MAC: And producer prices came out at eight-thirty Eastern.
+
+NORA: Yeah, U.S. P-P-I for November. Headline fell a tenth of a percent on the month. Five point seven percent over the year, which is still really high, but down from six and a half in October.
+
+MAC: That sounds good.
+
+NORA: The headline's good, because energy goods fell. But core, which strips out food, energy and trade margins, was up four tenths in a month. Services up half a percent. So the sticky stuff is still sticky.
+
+MAC: Which doesn't help the "Fed's done" crowd.
+
+NORA: Not at all. Rates. U.S. ten-year around four point eight seven. Canada's ten-year hit about three point five seven yesterday after our soft C-P-I. That's a four-month low.
+
+MAC: So Canadian yields down, U.S. yields up. Loonie?
+
+NORA: About sixty-nine and a third cents. U.S.-Canada about one forty-four and a quarter. The dollar index hit its highest since April twenty-twenty-five on Monday.
+
+MAC: Oil.
+
+NORA: Monday settles. Brent eighty-four seventy-eight, up one cent. W-T-I seventy-seven fifty-two, up about thirty cents. This morning both are down about a percent. Brent around eighty-three and a half, W-T-I around seventy-six and a half.
+
+MAC: W-C-S was twenty-two forty under again. Unchanged three days. And BOE says that's narrower than last month.
+
+NORA: Gas. Henry Hub around three ninety-three. No AECO print again, sorry. U.S. production's at a record, over a hundred fifteen B-c-f a day, and the forecasts are warm through Boxing Day.
+
+MAC: Which is not what you want if you're long gas.
+
+NORA: No. Metals. Gold fell about two percent Monday, bounced a bit this morning, sitting around thirty-six ninety. Aluminum down almost two percent. And copper, we'll do in the Pit.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. G-20 day one.
+
+NORA: So the big moment. Putin spoke by video and said Russia didn't invade Ukraine. Called it self-determination.
+
+MAC: At a G-20.
+
+NORA: At a G-20. Lavrov was there in person. Meloni said it's an invasion they still condemn. Merz asked Lavrov how many soldiers Russia's willing to lose.
+
+MAC: And Trump?
+
+NORA: Trump said he'd just talked to Putin, didn't push back in the room, and said it "takes two to tango." That Zelenskyy has to act too.
+
+MAC: Carney?
+
+NORA: Carney called the war unjust and illegal. But he also gave the U.S. credit for brokering a temporary Christmas ceasefire. And still no one-on-one with Trump. He's got meetings with Lula and Sheinbaum instead.
+
+MAC: So trade deal's still an early-next-year thing.
+
+NORA: That's what everyone's saying. Today's day two. The morning session is about getting leaders to commit to more energy production, then Trump hosts an AI session. And nobody's sure they'll even agree a joint statement. Could just be a chair's statement.
+
+MAC: And tonight, Xi.
+
+NORA: Trump and Xi have dinner at Doral tonight. Fourth meeting this year. The White House said, quote, "Just like at Shenzhen, we are not expecting any announcements."
+
+MAC: Lowering the bar.
+
+NORA: On purpose. The truce expires January tenth. If it lapses, China could bring back the rare earth export controls. And there's a side mess. U.S. prosecutors say a Chinese businessman routed servers with advanced Nvidia chips to China through a Singapore company. Senators want some Nvidia export licences pulled. White House says it won't come up at dinner.
+
+MAC: One more for our lane. Trump says he's working on a deal to ship U.S. crude to China for refining. First time since early twenty-twenty-five. No volumes, no timeline.
+
+NORA: Why do you care?
+
+MAC: Because China's one of the main buyers of what goes out of Trans Mountain. More U.S. barrels into China is more competition for our barrels. That's a view, and it's early. But I'd watch it.
+
+[THE PATCH: HOW A SALE ACTUALLY RUNS, WITH PRIYA]
+
+MAC: The Patch. Advantage Energy filed its circular for the Canadian Natural deal yesterday. We've had the headline for a while. Thirteen fifty-five a share cash, about two and a half billion enterprise value. What's new is the background section. Priya's on. Priya, morning.
+
+PRIYA: Morning. Morning, JJ. This is my favourite part of any circular, honestly.
+
+NORA: The boring part?
+
+PRIYA: It's the opposite of boring. The "background to the arrangement." It's the only place a company tells you, in writing, how the deal really got done.
+
+MAC: So what does it say?
+
+PRIYA: Advantage started a strategic review back in March twenty-twenty-five. Then in October and November this year, five potential buyers sent in non-binding proposals. Canadian Natural was one of them.
+
+NORA: Five. Okay. JJ, a non-binding proposal is basically, here's roughly what we'd pay, subject to more diligence. Right?
+
+PRIYA: Right. Usually a price or a range, how you'd pay for it, what you still need to check. Then the banker narrows it down, the finalists get into the data room, and you ask for binding offers.
+
+MAC: And the price ended up where?
+
+PRIYA: Thirteen fifty-five cash. About a twenty-five percent premium to the November thirteenth close, and about the same over the thirty-day average.
+
+MAC: Twenty-five's fine for an oil deal.
+
+PRIYA: It's fine. Not huge. But here's what makes it hard to argue with. A real process, five bids, all cash. Unanimous board. Directors and officers with about three percent of shares signed support agreements. And the Competition Bureau already sent a no-action letter on November twenty-seventh.
+
+NORA: What's a no-action letter?
+
+PRIYA: Basically the Bureau saying, we're not planning to challenge this right now. Takes the regulatory risk off the table.
+
+MAC: And the vote?
+
+PRIYA: January seventh, eight a.m., in Calgary. Needs two thirds of the votes cast, plus court approval. Close in January.
+
+NORA: So what's awkward about it?
+
+PRIYA: Put it next to Strathcona and Greenfire.
+
+MAC: Yeah. I was waiting for that.
+
+PRIYA: Robert Logan's whole complaint, from his letter last week, is that Greenfire never got shopped. No market check. And the same fund, Waterous, controls both sides.
+
+NORA: And now there's a deal three weeks earlier on the calendar where you can point and say, this is what a market check looks like.
+
+PRIYA: Exactly. Five bidders. If you're a Greenfire minority holder, that's your exhibit A. I'd be surprised if Logan doesn't use it.
+
+MAC: To be fair to Strathcona, Advantage is a Montney gas company and Greenfire's oil sands. Different buyer universe.
+
+PRIYA: Totally fair. Fewer natural buyers for a small thermal oil company. But "fewer" isn't "none." And the circular is where the special committee has to explain why they didn't test it.
+
+MAC: Greenfire vote's January twelfth. Five days after Advantage's.
+
+NORA: Okay, so JJ, if you're on the sell-side team for something like Advantage, what are you actually doing in those months?
+
+PRIYA: Early on? A lot of the work is the teaser, the management presentation, the data room, the model buyers will tear apart. Then when bids come in, a bid comparison. Price, form of payment, conditions, financing, how much diligence they still want. The highest number doesn't always win.
+
+MAC: Thanks, Priya.
+
+PRIYA: Anytime.
+
+[THE PATCH: OIL]
+
+MAC: Oil. So, Iran's navy says five tankers caught fire in the Strait of Hormuz Monday. They blame mines. And OPEC's own report says Saudi output fell more than ten percent in November.
+
+NORA: And Brent closed up one cent.
+
+MAC: One cent. Then down a percent this morning.
+
+NORA: Okay, explain that to me like I'm JJ.
+
+MAC: The market's looking past the war and at next year. The I-E-A still sees a big surplus in twenty-twenty-seven. Smaller than they thought, they cut it by more than a third, but still a surplus. And Gulf flows have been creeping back.
+
+NORA: And there's China.
+
+MAC: Yeah. Clyde Russell had a column. China's crude storage jumped in November, the most in almost a year, because imports ran ahead of what refineries used.
+
+NORA: So China's been buying for the tank, not to use.
+
+MAC: Right. Which props up prices while it lasts. He thinks it may ease. If China stops filling tanks, you lose a buyer.
+
+NORA: And Breakingviews had a column too.
+
+MAC: "Oil prices will peak in twenty-twenty-seven and then crash." It's a column, it's a view. And Sinopec put out an outlook saying oil demand in China could peak before twenty-thirty.
+
+NORA: So the bear case is getting written down.
+
+MAC: It's getting written. But I'd say, don't get too comfy. Brent's in the mid-eighties with an actual shooting war around Hormuz. The Houthis claimed attacks on Saudi targets over the weekend, and Saudi says it shot down a missile aimed at Riyadh early this morning. That's reported, we didn't get a second source.
+
+NORA: And W-C-S just sits there.
+
+MAC: Twenty-two forty under. BOE's reasons for it being narrower than last month: cheaper tankers, U.S. refineries running harder after maintenance, fewer Venezuelan barrels landing on the Gulf Coast.
+
+NORA: Which, last week we were worried about freight.
+
+MAC: Right, and I said Gulf freight over thirty bucks a barrel could widen us out. Hasn't shown up yet. Still a view.
+
+[THE PATCH: BP GOES BACK TO OIL]
+
+MAC: One more. BP put out its strategy update this morning. First one under the new C-E-O, Meg O'Neill.
+
+NORA: And?
+
+MAC: Back to oil and gas, basically. Costs down to about sixteen billion, from twenty-two last year. Output growing about two percent a year from twenty-twenty-seven to twenty-thirty.
+
+NORA: Buybacks?
+
+MAC: That's the bit people care about. They stopped them in February. They'll restart at at least two billion a year once debt comes down, gearing between fifteen and twenty-five percent. It was fifty percent at the end of last year.
+
+NORA: Fifty to twenty-five. That's a ways.
+
+MAC: That's a ways. They say end of twenty-twenty-seven, or sooner if prices and refining margins help.
+
+NORA: So compare that to Suncor.
+
+MAC: Yeah. Suncor's planning twelve billion of buybacks next year. A billion a month. Which tells you something about whose balance sheet is in better shape.
+
+NORA: Ha. Okay.
+
+MAC: Quick ones. Tidewater. The vote was yesterday morning. Ninety-nine point nine eight percent in favour. Closes about Friday.
+
+NORA: So not exactly a nail-biter.
+
+MAC: No. And Tenaz, which we covered yesterday, put out more detail. The new Dutch well's on production at a restricted rate while the platform makes room, and they say the platform's got more gas than it can handle for most of next year.
+
+NORA: Good problem.
+
+MAC: Good problem. Okay. The Pit.
+
+[THE PIT: COPPER AT A ONE-YEAR LOW]
+
+NORA: So. Copper. On the London Metal Exchange overnight, it dropped as much as about one and a half percent, to about eleven thousand four ninety a tonne.
+
+MAC: Lowest since?
+
+NORA: Since December twelfth last year. So, a year. And the record was in September, about fourteen thousand seven. So it's down more than twenty percent from the top.
+
+MAC: That's a bear market.
+
+NORA: That's a bear market. And November was copper's worst month since twenty-eleven.
+
+MAC: Why?
+
+NORA: Same stuff that hit stocks. Doubts about AI spending, because data centres are a big new chunk of copper demand. The Fed hiking. A strong dollar, which makes copper pricier for everyone outside the U.S.
+
+MAC: And China.
+
+NORA: And China. We said yesterday, Shanghai warehouse stocks up more than a third in a week. Plus a trader says some Chinese funds are getting out of aluminum and going short copper, tin, zinc and nickel.
+
+MAC: So hot money's leaning on it too.
+
+NORA: Yeah. On the other side, the big Chinese smelters have proposed cutting output by at least ten percent of capacity. That's reported. If it happens, less refined copper later.
+
+MAC: Wait, hold on. If smelters cut, that's less copper metal. Shouldn't that push the price up?
+
+NORA: Eventually, kind of. Less metal coming out. But in the short run it tells you smelters are losing money, which we taught on the eleventh. Treatment charges are so low they can't make it work.
+
+MAC: Right. The smelter's paid to process concentrate, and right now they're barely getting paid.
+
+NORA: Or paying. So cuts are more about smelter pain than a demand signal. Okay. So that's the bad news. Now Rio Tinto.
+
+[THE PIT: RIO TINTO DOUBLES DOWN]
+
+NORA: Rio put out an update yesterday. Headline: they've unlocked about twelve billion dollars of capital. Back in July the target was five to ten.
+
+MAC: Unlocked from what?
+
+NORA: This is the fun part. About three and a half billion upfront from IFM Investors for power assets in Western Australia. About two and a half billion from BlackRock's G-I-P for power generation in Canada.
+
+MAC: Wait, Canadian power. Which plants?
+
+NORA: The release just says Canadian power generation, so I don't want to guess which assets. Then they want to sell sixty percent of their borates business, at an enterprise value of about one point seven billion.
+
+MAC: Borates. Like, Borax.
+
+NORA: Like Borax, yeah. And the Kennecott stream with Franco-Nevada, two point seven five billion. We talked about that last week.
+
+MAC: Oh, so that's part of the same pile.
+
+NORA: Same pile. And they're looking at selling the iron and titanium business, no timeline.
+
+MAC: And what do they do with it?
+
+NORA: Four billion extra to speed up copper. On top of what they were already spending. About two billion back to shareholders. And they're doubling their stake in McEwen Copper. That owns Los Azules, a copper project in San Juan province in Argentina.
+
+MAC: Targets?
+
+NORA: Copper output this year at the top of eight hundred to eight seventy thousand tonnes. Next year eight ninety to nine eighty. And a million tonnes by twenty-thirty.
+
+MAC: And the market?
+
+NORA: Shares down about one percent in London early. Analysts said they want more detail on the growth plan.
+
+MAC: Okay, so here's my sceptic hat. Copper just fell twenty percent. And they're spending four billion more on it. Isn't that the classic miner mistake? Spend at the top?
+
+NORA: That's the classic mistake. But this is kind of the other thing. Spending when it's down. A new mine takes, what, a decade? So the price today barely matters to a mine that opens in the twenty-thirties.
+
+MAC: Unless it's down because AI demand was oversold.
+
+NORA: Totally. That's the real risk. If the data centre story was too hot, the long-run price is lower too. But Rio's betting the long-run supply problem doesn't go away. Chilean output's falling, we covered that. Grades keep dropping.
+
+MAC: And the funding's clever. They didn't sell mines. They sold power plants.
+
+NORA: That's what I like. They sold assets an infrastructure fund values more than a miner's shareholders do. IFM and G-I-P want long, steady, contracted cash. Rio wants to put money into copper.
+
+MAC: It's the same trade as a pipeline company selling a stake in a pipe to a pension fund.
+
+NORA: Exactly that. Or a Canadian producer selling its gas plants to a midstream company and paying a fee to use them. You're swapping an asset for a contract.
+
+MAC: Which has a cost.
+
+NORA: It has a cost. The power doesn't get free. Rio now pays someone for it, for a long time. You're raising money that looks like equity but behaves a bit like debt. And the stream's the same idea. They gave up some future silver for cash today.
+
+MAC: So how do you score it?
+
+NORA: Compare the cost of each pot of money to what the copper projects return. If the power deal costs you, say, seven percent and a copper project makes fifteen, you're ahead. Those are made-up numbers, by the way, just for the logic.
+
+MAC: Noted.
+
+[CLASSROOM: SPOT PRICE VS THE PRICE DECK]
+
+NORA: Classroom. And it falls right out of that argument. Copper's down twenty percent. Does that mean a copper mine is worth twenty percent less?
+
+MAC: My gut says yes.
+
+NORA: Your gut is wrong, which is why this is a lesson.
+
+MAC: Thanks.
+
+NORA: So a mine's value, its N-A-V, net asset value, is all the cash flows over the life of the mine, discounted back to today. For a mine like Cerro Verde that's decades of cash flow.
+
+MAC: And today's price only hits the first bit.
+
+NORA: Right. So, in a proper model, you don't use today's price for all thirty years. You use a price deck. Near years follow the futures curve, the strip. Then you fade into a long-term price. Banks call it the long-term price assumption.
+
+MAC: And that long-term number doesn't move every time copper has a bad week.
+
+NORA: It moves slowly. Research teams update it maybe once or twice a year. So a twenty percent drop in spot might move N-A-V a lot less, because most of the value sits in years priced off the long-term number.
+
+MAC: So, JJ, in his Cerro Verde model.
+
+NORA: Yeah. JJ, if you haven't already, split the price input into two. Near-term years, two or three, off the strip. Then a single long-term copper price cell for everything after, with a fade in between. And a separate long-term moly price, since moly's his by-product credit.
+
+MAC: And yesterday's lesson plugs in.
+
+NORA: Yesterday was provisional pricing. That's a near-term hit, this quarter and next. Today is the other end. How much does the long-run value care? Those are two different questions, and a good model answers both.
+
+MAC: And the trap?
+
+NORA: The trap is the stock. Miners trade a lot on spot, short term. So the market might sell Freeport like spot matters for thirty years. That's when you get P-slash-N-A-V, price to N-A-V, dropping below one. Which is when buyers, like, actually show up.
+
+MAC: Like Rio's doing with McEwen.
+
+NORA: Kind of, yeah. Buying more of a project when everyone's scared.
+
+MAC: Sensitivity table?
+
+NORA: Always. N-A-V on one axis long-term copper, other axis discount rate. And a second table, near-term copper against long-term, so you can show your M-D that spot barely moves it. Or that it does, if the mine's short-lived. Short life, spot matters more.
+
+MAC: Good. That's a real one.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say a Canadian producer calls J-P-M and says, we want to do a Rio. Free up capital without selling barrels.
+
+NORA: What's the first thing you build?
+
+MAC: A monetization menu. Every asset that isn't the reservoir. Gas plants, pipelines, water handling, power, royalty interests on their own land. For each one, what an infrastructure buyer would pay, what fee or royalty the company pays back, and the implied cost of that money.
+
+NORA: Next to what?
+
+MAC: Next to their other options. Debt, equity, just slowing down drilling. And then what they'd do with the cash. Buybacks, debt paydown, or the next drilling program.
+
+NORA: And the sum-of-the-parts.
+
+MAC: Yeah. A sum-of-the-parts showing the market isn't paying for the infrastructure inside a producer. If the gas plants are worth more to a pension fund at a lower cost of capital, that's the pitch.
+
+NORA: And the risk slide?
+
+MAC: Fees that don't go down when volumes do. That's what bites. Ask anyone who signed take-or-pay contracts in twenty-nineteen.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker.
+
+MAC: Rates. U.S. core producer prices up four tenths in November. Canada's ten-year at a four-month low after our soft C-P-I. Fed and Bank of Canada both decide January twenty-seventh.
+
+NORA: Heavy oil. W-C-S twenty-two forty under, three days flat. Freight hasn't widened it yet. And watch Trump's crude-to-China idea.
+
+MAC: Copper. One-year low, about eleven four ninety. Smelter cuts proposed. Rio's putting four billion more in anyway. Anglo-Teck, still nothing from China.
+
+NORA: Consolidation. Advantage circular shows five bidders. Vote January seventh. Greenfire January twelfth. Tidewater approved, closes Friday.
+
+MAC: Oil price. Five tankers on fire per Iran, Brent up a penny. China filled its tanks in November.
+
+NORA: AI. Oracle beat but burned about twenty-four billion of cash. Micron Thursday. Texas regulators Thursday too.
+
+MAC: Streams and financing. Kennecott stream was part of Rio's twelve billion. Infrastructure money buying power assets.
+
+NORA: Freeport. Nothing new. But copper at a one-year low matters for provisional pricing this quarter.
+
+MAC: And today. Trump and Xi tonight. G-20 wraps. Tomorrow, U.S. retail sales and oil inventories.
+
+[SIGN-OFF]
+
+NORA: That's Tuesday. If anyone asks you about copper, say "spot isn't the deck." Sounds smart. Is smart.
+
+MAC: See you tomorrow, JJ.

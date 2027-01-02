@@ -1,0 +1,455 @@
+[Basin & Pit. Saturday, December 12, 2026. Episode three. Week in review. News cutoff about 8:04 a.m. Mountain, Saturday.]
+
+MAC: Good morning, JJ. It's Saturday, December twelfth. Basin and Pit, I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Saturday's the week in review, so it's a bit slower. Quick look at how Friday closed, then the week in oil, which was basically the war premium leaking out of the price all week.
+
+NORA: Then the Pit. Gold and silver had a wild week, and copper got dragged down with everything else.
+
+MAC: And the long lesson today is royalties and streams. The slice of the barrel, or the ounce, that isn't yours. It showed up three different ways this week. B.C. changed its royalties, there's a fight over Strathcona buying Greenfire, and Rio's silver stream.
+
+NORA: And Priya's dropping by to explain why a minority shareholder is yelling about a deal. Which is very much your future job.
+
+[THE TAPE]
+
+MAC: Okay, the tape. Friday first. Pretty mixed. The S&P 500 was up about a quarter of a percent, just over seven thousand sixty-six. The Dow was down about a third of a percent. Nasdaq up about one percent.
+
+NORA: So a bounce, kind of.
+
+MAC: A small one. And the bounce was all chips. The semiconductor index was up about four percent after getting smoked Thursday. Broadcom up almost nine.
+
+NORA: And the losers were the oil names.
+
+MAC: Yeah, the U.S. energy fund was down almost five percent. Exxon and Chevron both down over five. Airlines ripped. United was up about eleven.
+
+NORA: Because jet fuel's the biggest cost they've got.
+
+MAC: Right. Oil down, airlines up. That's about as simple as markets get.
+
+NORA: How'd the week look?
+
+MAC: Ugly. S&P down about three percent on the week, Dow down about three and a half, Nasdaq down two and a half. And the S&P's sitting a bit under ten percent off its October record. So right at the edge of what people call a correction.
+
+NORA: And Toronto?
+
+MAC: TSX was down about a third of a percent Friday, to about thirty-four seven-twelve. Two-week low. And that's one source, an aggregator, so take the exact level loosely. Energy was the drag. The energy sector was down about five and a half percent on the day. Biggest one-day drop in over a month.
+
+NORA: Air Canada was up almost eight, same reason as United.
+
+MAC: I couldn't find a clean weekly number for the TSX, JJ, so I'm not going to make one up.
+
+NORA: Rates.
+
+MAC: U.S. ten-year ended around four point eight eight percent. Down a little from Thursday. Two-year around four seventy-five. The dollar index eased off Thursday's high but it's still around a hundred and five, which is strong.
+
+NORA: And the loonie got close to sixty-nine and a half U.S. cents Thursday. Around a twenty-month low. Bounced a bit Friday, to roughly sixty-nine point seven.
+
+MAC: And the Fed. Futures still have about a seventy percent chance of another hike in January. Depends on the source, but it's in that area.
+
+NORA: Quick reset for the week, because I want you to have this straight. The Fed and the Bank of Canada both hiked on Wednesday. Fed to four to four and a quarter. Bank of Canada to two and three-quarters.
+
+MAC: Right. Decisions Wednesday. Thursday was the C-P-I print and the selloff.
+
+NORA: Good. Macklem called two seventy-five the "neutral zone," and he dropped the line about more hikes. So the market's pricing a pause in Canada in January.
+
+MAC: Commodities. Oil we'll do properly in a minute, but Brent settled about eighty-four seventy-seven Friday. Down six percent on the day. W-T-I about seventy-seven twenty.
+
+NORA: Lowest since August.
+
+MAC: Lowest since August. Henry Hub, the U.S. gas price, went the other way. About three ninety-seven. One wrap had it up almost eleven percent on the week, I couldn't confirm that part.
+
+NORA: Gold. Kitco had gold at about thirty-seven twenty-seven Friday, up a bit over one percent. Silver about forty-three sixty-seven, up one and a half.
+
+MAC: After Thursday.
+
+NORA: After Thursday, when gold fell almost four percent and silver fell eight. So on the week, gold's down a bit, about one and a half percent if you do the math off last Friday. That's my arithmetic, not a published number.
+
+MAC: Copper?
+
+NORA: Comex copper, about five fifty a pound. The sources don't agree on Friday's move. One says flat, one says down a point and a half. On the week, one source has it down a bit over three percent. So, call it "copper had a bad week" and leave it there.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Quick ones. First, no U.S. shutdown. CBS reports the Senate passed the stopgap late Friday, a few hours before the deadline.
+
+NORA: How long does it fund things?
+
+MAC: One report said into March. I couldn't confirm the date, so, into next year, at least.
+
+NORA: Israel. Gadi Eisenkot was sworn in as prime minister after the Knesset backed him fifty-eight to fifty. That's the end of Netanyahu's run.
+
+MAC: And strikes on Gaza kept going Friday, so nobody should be calling it peace yet.
+
+NORA: The G20 is near Miami Monday and Tuesday, at Trump's Doral resort. Carney arrives Sunday. The Canadian Press says there's no confirmed meeting with Trump. Rubio's said he doesn't expect a trade deal there.
+
+MAC: And the White House energy guy, Jarrod Agen, told Semafor they expect, quote, "a bunch of deals on energy" at the G20. Especially L-N-G.
+
+NORA: Which is the U.S. selling gas to everyone. Canada's pitch is basically the same thing plus critical minerals.
+
+MAC: And the AI story from Thursday. Nscale's West Virginia campus for Anthropic. It's what they're calling a "managed ramp-down." Financing isn't secured. They expect to close it in the first quarter next year.
+
+NORA: And the contract lets Anthropic walk if financing or delivery milestones get missed. Reported at about forty-five billion over six years.
+
+MAC: Disclosure again, Anthropic makes Claude, Claude writes this show. Mizuho's take was good, though. The question isn't whether people want AI. It's whether the developers can pay for the buildings.
+
+NORA: Which is a project finance question. That's a banker's question.
+
+MAC: Asia felt it Friday. Korea's Kospi down over five percent. Taiwan down over five, and more than ten on the week.
+
+NORA: Last one, and it's a fun one. Texas bought five hundred million dollars of gold bullion. The state comptroller said U.S. paper money can't be trusted.
+
+MAC: Not a sentence I expected from Texas.
+
+[THE PATCH]
+
+MAC: The Patch. The big story this week was oil, and it's a simple story, honestly. The war premium came out.
+
+NORA: Give him the numbers.
+
+MAC: Brent finished last week around ninety-one sixty. Friday it settled around eighty-four seventy-seven. That's down about seven and a half percent on the week. And it's about twenty-eight percent below where it was on October thirtieth, which was about a hundred and seventeen.
+
+NORA: That's a big round trip.
+
+MAC: Huge. So what did it? Two things Thursday. The U.S. House narrowly passed a resolution to stop the war on Iran unless Congress authorizes it. And Netanyahu got pushed out.
+
+NORA: And Priyanka Sachdeva at Phillip Nova had the line of the week.
+
+MAC: Yeah. She said, quote, "markets are pricing in the possibility of peace, not peace itself."
+
+NORA: Which is a polite way of saying this could reverse.
+
+MAC: Totally. The Senate killed the last one of those resolutions in November. And the White House opposes it. So if this stalls, you could get some of that premium back.
+
+NORA: Anything holding it up?
+
+MAC: Russia. The I-E-A says Russian oil output fell about nine percent in November, about seven hundred sixty thousand barrels a day, because of Ukrainian drone strikes. Down to about eight million barrels a day.
+
+NORA: That's real supply.
+
+MAC: Real supply. But the I-E-A also sees the market tipping back into surplus. And the E-I-A, the U.S. agency, has Brent averaging about eighty-five next year. So everybody's kind of landing in the low to mid eighties.
+
+NORA: Which is where we are now.
+
+MAC: Which is where we are now. So here's what I'd take from it, JJ. Remember Suncor's budget? Brent seventy-five, W-T-I seventy. Brent's now about ten above that. They've still got cushion. But a lot of the smaller guys set budgets in October and November with the war premium in the strip. Those look less comfy.
+
+NORA: How'd the stocks do Friday?
+
+MAC: The oily ones got hit. Morning of Friday, the big four oil sands and integrated names, C-N-Q, Suncor, Cenovus, Imperial, were down five to six and a half percent. Baytex down about seven. Whitecap, Strathcona, Vermilion, five to seven.
+
+NORA: And the gas names?
+
+MAC: Way better. Tourmaline down only about two. Peyto about three. Pipes even less. Enbridge down about one, T-C about two.
+
+NORA: Because U.S. gas had a good week.
+
+MAC: Exactly. Gas and oil are going opposite directions right now. U.S. gas got to its highest close since late January on Thursday. L-N-G feedgas is running at a record pace for December. So if you're a gassy Montney producer, this week was fine.
+
+NORA: Okay, W-C-S.
+
+MAC: W-C-S. Tiny bit of good news. The discount narrowed Friday to twenty-two forty under W-T-I, from twenty-two seventy Thursday. So thirty cents.
+
+NORA: Thirty cents. Wow.
+
+MAC: I know. But the whole week was between twenty-two thirty and twenty-two seventy. Pinned. Dylan White at Wood Mac said lower tanker rates, U.S. refineries running harder after maintenance, and fewer Venezuelan barrels in the Gulf are all helping. But he called the volatility risk high.
+
+NORA: So the trend's a little better, the level's still awful.
+
+MAC: Level's still awful. About ten bucks wider than this time in twenty twenty-four or twenty twenty-five. On a seventy-seven dollar W-T-I, that's a heavy barrel in the mid fifties. That's me doing math, not a quote.
+
+NORA: Rigs?
+
+MAC: Baker Hughes, U.S. count. Six hundred and eight total, up one. Highest since April twenty twenty-four. Oil rigs four seventy-two, highest since May twenty twenty-five.
+
+NORA: So American drillers are adding rigs into a falling oil price.
+
+MAC: They are. They're drilling on the prices from a couple months ago. That's the lag. And it's one more reason the eighty-five dollar Brent forecasts don't have a lot of upside in them. I couldn't get a Canadian rig count this morning, by the way.
+
+NORA: B.C. royalties.
+
+MAC: Yeah, this one actually matters. B.C. announced a new oil and gas royalty system starting January first. The way it works, you pay a five percent minimum rate until you've got your drilling and production costs back. Then it goes from five up to forty percent as prices rise.
+
+NORA: That sounds like Alberta.
+
+MAC: That's what they said. Lines up with key parts of Alberta's system. Energy minister Larry Neufeld said it'll "modernize how B.C. collects royalties." And the province expects to take in more than under the old transitional system.
+
+NORA: Who cares most?
+
+MAC: Anybody with big B.C. Montney acreage. And I'm going to use this in the lesson, so park it.
+
+NORA: Parked. Deals.
+
+MAC: Deals of the week. Quick list. Ovintiv is buying CSV Midstream for about one point two billion U.S., about one point seven Canadian. Five gas plants and a compressor station. Closes in the first quarter.
+
+NORA: A producer buying its own plumbing.
+
+MAC: Yeah. Montney producers want control of processing. You don't want your growth stuck behind someone else's plant.
+
+NORA: What else?
+
+MAC: Cenovus closed the Athabasca Oil deal on December third. AltaGas and Vopak sanctioned a five hundred million dollar expansion at Ridley Island, more propane exports, early twenty thirty. Cardinal raised its budget from about two oh five to three hundred million and is building a seventy-six kilometre pipeline.
+
+NORA: And the Ridley strike?
+
+MAC: Still nothing after December fourth. Last we heard, the propane terminal was running thirty to forty thousand barrels a day versus eighty-five normal. I can't tell you it's settled, so I won't.
+
+NORA: And Strathcona and Greenfire.
+
+MAC: That's the one for Priya. Priya, you there?
+
+PRIYA: I'm here. Hi, JJ. I'm Priya, I did M-and-A for a long time, now I mostly explain it to people.
+
+MAC: So set it up.
+
+PRIYA: Okay. Strathcona is buying Greenfire, an oil sands company. On Friday, Greenfire's founder, Robert Logan, put out a press release saying Strathcona is getting it, quote, "on the cheap." I want to be clear, that's his opinion. He's a shareholder fighting a deal.
+
+NORA: What are his numbers?
+
+PRIYA: He says the deal values Greenfire at about two point seven to two point nine billion of enterprise value. And he compares it to Cenovus buying Athabasca, which he puts at five point seven billion for about forty-five thousand barrels a day. He thinks Greenfire can grow to about forty-five thousand on its own.
+
+MAC: And what's it doing now?
+
+PRIYA: Its main asset, Hangingstone Expansion, made about ninety-six hundred barrels a day in the third quarter, net to Greenfire's seventy-five percent. Plus about fifty-four hundred from the Demo asset.
+
+MAC: So he's comparing a fifteen thousand barrel company today to a forty-five thousand barrel company today. And saying, "but someday I'll be that."
+
+PRIYA: Yeah, that's the weak spot in his argument. "Could grow to" is doing a lot of work. But he's got two other points that are more interesting for you.
+
+NORA: Go.
+
+PRIYA: One. He says Waterous controls both companies. Adam Waterous's firm. So it's a related-party deal. And two, he says there was no market check. Nobody went out and asked other buyers.
+
+MAC: Why does that matter?
+
+PRIYA: Because when the same people are on both sides, the board's whole job is to prove the price is fair anyway. Usually that means an independent special committee, a fairness opinion from a bank, and sometimes a vote where the related party's shares don't count. Majority of the minority.
+
+NORA: Does that apply here?
+
+PRIYA: I don't know from what I read, honestly. You'd check the circular. It's dated November twenty-third. The vote's January twelfth.
+
+MAC: And there's a weird structure.
+
+PRIYA: There is. There's a cash option and a share option, and Logan says the share option is worth two dollars less than the cash option. The top of the consideration is about eleven bucks a share. Exchange ratio of point two five.
+
+NORA: Why would anyone take the lower one?
+
+PRIYA: That's his point. Normally if you give people a choice, the two options are worth about the same, and there's a cap on how much cash there is. If one's clearly worse, it's going to be a question at the meeting.
+
+MAC: And here's where it ties to the lesson. Logan mentions the Burgess royalty kicks in at around sixty dollars W-C-S.
+
+PRIYA: Right. So the value of Greenfire depends a lot on where W-C-S is versus sixty. Which, as Mac just said, is right around there.
+
+MAC: Thanks, Priya. Stick around.
+
+PRIYA: I'm not going anywhere.
+
+[THE PIT]
+
+NORA: The Pit. Week in review. Gold and silver first, because the week was nuts.
+
+MAC: Walk me through it.
+
+NORA: Monday, Metals Focus said gold could struggle for three to six months because the Fed's tightening. Wednesday, the Fed hiked, and gold actually went up. Thursday, the C-P-I came out with core up, stocks dumped, and gold fell almost four percent. Silver fell eight.
+
+MAC: Eight percent in a day. For silver.
+
+NORA: Silver does that. It's a smaller market. Then Friday, oil fell six percent, and gold bounced back above thirty-seven hundred.
+
+MAC: Why does oil falling help gold?
+
+NORA: Kitco's take was that cheaper oil eases inflation worries, which takes a bit of pressure off the Fed hiking even more. And higher rates are bad for gold because gold doesn't pay you anything. So less hiking, a bit better for gold.
+
+MAC: But the dollar's strong.
+
+NORA: Dollar's still above a hundred and five. That caps it. So gold's stuck between "inflation's annoying" and "rates are going up."
+
+MAC: For the gold producers?
+
+NORA: Remember Friday we talked about all-in sustaining costs going up. Alamos around nineteen fifty an ounce. At thirty-seven hundred gold, that's still a fat margin. But the margin's shrinking from both sides. Gold off its highs, costs up.
+
+MAC: Copper.
+
+NORA: Copper got dragged down by the macro stuff. Rates up, AI worries, stocks down. Down a few percent on the week on Comex. But nothing on the supply side changed. Cochilco still has Chile down about eight percent this year, and only up three percent next year.
+
+MAC: And smelters are still losing money.
+
+NORA: Right. Spot treatment charges, the fee a smelter gets for processing concentrate, are below negative two hundred dollars a tonne. Negative. The miner's basically getting paid to send its rock. C-R-U sees next year's benchmark somewhere between negative fifty and negative a hundred. That's about three weeks old, from the Northern Miner.
+
+MAC: So, demand scare, supply still tight.
+
+NORA: That's how I'd put it. I'd be careful saying copper's going down because the stock market's down. The mines are still underproducing.
+
+MAC: Anglo-Teck?
+
+NORA: Nothing new I could find. Still waiting on China's regulator, SAMR. Back in October, Reuters reported China wanted commitments on copper concentrate supply as a condition. Close is expected by March. Freeport, also nothing new this week. No Grasberg or Cerro Verde news.
+
+MAC: One more. An I-P-O.
+
+NORA: Yeah. Aquitaine Metals is trying to raise about a hundred million Canadian in an I-P-O. Vancouver company, gold project in Limousin, France. Kinross and a Peruvian company, Alpayana, put money in a placement in October. That's from a search summary, so the details are light. Watch it Monday.
+
+MAC: Why do we care about a small gold I-P-O?
+
+NORA: Because the mining I-P-O window's been mostly shut. If this one prices fine in a week like this, it says investors still want gold exposure. If it gets pulled, that tells you something too.
+
+[CLASSROOM: THE SLICE THAT ISN'T YOURS]
+
+NORA: Okay, JJ, the long lesson. Royalties and streams. I'll start broad and Mac can do the oil side.
+
+MAC: Go ahead.
+
+NORA: When you build a model of a mine or an oil field, the revenue line looks simple. Production times price. But not all of that revenue belongs to the company. Some of it goes to the government. Some might go to someone who bought a piece years ago. That's the slice that isn't yours.
+
+MAC: And there are a few kinds of slices.
+
+NORA: Three main ones. A royalty, a stream, and taxes. Taxes you know. Royalties and streams are where people get confused.
+
+MAC: Royalty first.
+
+NORA: A royalty is a cut of revenue, or sometimes of profit, paid to whoever owns the mineral rights or bought a royalty. In Alberta, mostly the Crown owns the oil, so the province takes a royalty. In mining, there are government royalties too, plus private ones that companies like Franco-Nevada buy.
+
+MAC: And it comes off the top.
+
+NORA: Usually off the top, before your costs. That's what makes it hurt. A two percent royalty on revenue is a way bigger hit to your profit than two percent.
+
+MAC: Wait, say why.
+
+NORA: Okay. Say you sell a hundred dollars of stuff and it costs you seventy to make. Profit's thirty. A two percent royalty is two bucks. Two out of thirty is almost seven percent of your profit.
+
+MAC: Yeah, that's the part people miss.
+
+NORA: Now the B.C. thing. That's a price-sensitive royalty. Mac, explain the "pre-payout" piece.
+
+MAC: So, B.C.'s new system. You pay five percent while you're getting your costs back on a well. That's called pre-payout, basically. Once the well's paid out, the rate can go up to forty percent depending on price. Alberta works kind of the same way.
+
+NORA: Why build it like that?
+
+MAC: Because the government doesn't want to kill the well before it's drilled. Low royalty early, when you're underwater on the investment. Then once you're making money, they take more. Especially when prices are high.
+
+NORA: So in a model, what changes?
+
+MAC: Two things. Your royalty isn't one number anymore. It depends on price, and it depends on whether each well has paid out. So your royalty rate goes up in high-price cases. Which means your value goes up less than you'd think when you shock oil up.
+
+NORA: That's the key point, JJ. Price-linked royalties flatten your upside.
+
+MAC: And, the flip side, they soften your downside. If oil drops, the royalty drops too.
+
+NORA: Now Greenfire. That Burgess royalty that kicks in around sixty dollars W-C-S. That's a threshold royalty. Below sixty, you don't pay it. Above it, you do.
+
+MAC: So if W-C-S is in the mid-fifties, like we talked about, you're right under the line.
+
+NORA: Which means if you're modelling Greenfire, a few dollars of W-C-S matters more than usual. Below sixty, every extra dollar is all yours. Above it, you share some of it.
+
+MAC: Okay. Streams.
+
+NORA: Streams. This is the Kennecott deal from Tuesday. A stream is different. A streaming company, here Franco-Nevada, pays a big chunk of cash up front. Two point seven five billion U.S. In return, it gets the right to buy a share of the metal for a long time at a low fixed price.
+
+MAC: How low?
+
+NORA: Fifteen percent of the silver price. So when silver's forty-three bucks, Franco pays Rio about six and a half bucks an ounce, and owns an ounce worth forty-three.
+
+MAC: Okay, that's my math alarm. Fifteen percent of forty-three.
+
+NORA: Six forty-five. Yeah, six and a half.
+
+MAC: Good.
+
+NORA: And there's more fine print. Franco gets ninety-five percent of the silver in the concentrate, at a fixed ninety percent payability, until it's taken ninety-five million ounces. After that, it drops to sixty-three point three percent for the rest of the mine life.
+
+MAC: Wait. Fixed payability. Remind him what payability is.
+
+NORA: We did this Thursday. When a mine sells concentrate to a smelter, it doesn't get paid for all the metal in it. The smelter keeps some. The share you get paid for is payability. Here, they just fixed it at ninety percent, so nobody fights about it.
+
+MAC: So why would Rio do this? It's giving away silver cheap.
+
+NORA: Because it gets the cash now. Two point seven five billion today, no new shares, not a normal loan on the balance sheet.
+
+MAC: And Franco?
+
+NORA: Franco gets long-life silver exposure with no operating risk. Rio runs the mine, Franco just takes delivery. And Rio's already said it's extending Kennecott's life to twenty forty-one, so that's a long tail.
+
+MAC: So in a model, what does the stream look like?
+
+NORA: For Rio, two things. You get a big cash inflow on day one. Then, every year after, your silver by-product credit shrinks, because you're selling most of the silver for fifteen percent of the price.
+
+MAC: By-product credit. We did that Wednesday.
+
+NORA: Yeah. That's the revenue from the secondary metals that you subtract from your copper cost. So at Kennecott, after the stream, the copper cost per pound goes up, because there's less silver revenue to offset it.
+
+MAC: Okay. Now make this his.
+
+NORA: Your Cerro Verde model, JJ. Cerro Verde's main by-product is moly. Now, as far as I know there's no stream on it. But imagine someone came to Freeport and offered a big cheque for, say, most of the moly at a small fraction of the price.
+
+MAC: Hypothetical.
+
+NORA: Totally hypothetical. What changes? One, the by-product credit line drops, so C-one cost goes up. Two, revenue drops in every future year. Three, you get a cash lump today. And the decision for the company is whether that lump is worth more than all the moly revenue you gave up, discounted back.
+
+MAC: Which is just a N-P-V question.
+
+NORA: It's a N-P-V question. You discount the moly cash flows you're giving up. If the up-front cash is bigger, the stream looks cheap for the miner. If it's smaller, it's expensive. And usually it's expensive, because the streamer needs to make a return.
+
+MAC: So why do miners take it?
+
+NORA: Because they need the money now and the other options are worse. Selling shares when your stock's down. Or borrowing at nine percent, like MinRes was.
+
+MAC: And there's a rates angle.
+
+NORA: There is. When rates go up, like this week, a stream's up-front cash looks better compared to borrowing. And future metal gets discounted harder. So you'd expect more streams when money gets expensive.
+
+MAC: So the lesson in one line.
+
+NORA: In one line. Before you trust the revenue line, find out who else has a claim on it. Royalties, streams, taxes. And check whether they change with price.
+
+PRIYA: Can I add one banker thing?
+
+NORA: Go.
+
+PRIYA: When you're comparing deal values, like Logan comparing Greenfire to Athabasca, the royalty burden is one of the first things a buyer adjusts for. Two companies with the same barrels can be worth really different amounts if one has a big royalty on it. So "dollars per flowing barrel" only works if the barrels are similar.
+
+MAC: Yeah. That's a good one.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say the team's working on something like the Strathcona-Greenfire deal, or you're helping a fund figure out whether to vote for it.
+
+PRIYA: First thing they'd ask you for is a price sensitivity. Value Greenfire at different W-C-S prices. Say fifty, fifty-five, sixty, sixty-five, seventy. And you'd have to build in that Burgess royalty kicking in at around sixty.
+
+MAC: And then?
+
+PRIYA: Then a comp table. Recent oil sands deals, in dollars per flowing barrel. Including Cenovus-Athabasca. And a footnote on royalties for each one, because of what we just said.
+
+NORA: And the two options.
+
+PRIYA: Yeah. A simple table. Cash option value versus share option value at different Strathcona share prices. Because if Logan's right that one's two dollars worse, someone's going to ask you, "at what share price do they cross?"
+
+MAC: That's a good analyst question. Find where they cross.
+
+[THREAD TRACKER AND WEEK AHEAD]
+
+MAC: Thread tracker. Quick.
+
+NORA: Rates. Both central banks hiked Wednesday. Fed about seventy percent priced for January. Bank of Canada probably pauses. Both meet January twenty-seventh.
+
+MAC: Heavy oil. W-C-S stuck around twenty-two and change under all week. A hair better Friday. Wood Mac sees some help from cheaper tankers. Nothing new on Pacific Link this week.
+
+NORA: Copper supply. No change. Chile's still weak, smelters still losing money, Anglo-Teck still waiting on China.
+
+MAC: Consolidation. New one this week, Strathcona-Greenfire has a fight. Vote's January twelfth. Ovintiv buying midstream. Tidewater votes Monday.
+
+NORA: Oil price. War premium mostly gone. Brent eighty-five. Russia's output drop is the thing that could push it back up. And the Iran resolution still has to get through the Senate.
+
+MAC: AI. Nscale's ramping down while it finds money. Chips bounced Friday. Texas grid regulators meet on large loads on the seventeenth.
+
+NORA: Streams. Kennecott stream is reportedly expected to complete this month. That's the lesson you just got.
+
+MAC: Week ahead. Sunday, Carney lands in Miami. Monday and Tuesday, the G20. Monday's busy. Canada's November C-P-I, Monday per the calendars, consensus around two point six percent, down from three point one, mostly because gas prices fell. Tidewater's vote. And watch for the Aquitaine I-P-O.
+
+NORA: Tuesday, U.S. producer prices. Wednesday, U.S. retail sales and the oil inventory numbers. Thursday the European Central Bank, which is expected to hike. And the Texas regulator. Then around the eighteenth, Saturn closes the Viking deal.
+
+MAC: And tomorrow, Sunday, a deep explainer.
+
+[SIGN-OFF]
+
+NORA: That's the week, JJ. Go do something that isn't finance today.
+
+MAC: Or at least do finance outside. See you tomorrow.

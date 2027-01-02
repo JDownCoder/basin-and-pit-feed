@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-21",
+ "cutoff_utc": "2026-12-21T14:04:00Z",
+ "cutoff_local": "8:04 a.m. America/Edmonton (container tzdata UTC-6)",
+ "method": "5 parallel Sonnet beat agents (BOE, Cdn energy, mining, markets, general) + 1 Sonnet fact-checker. mining.com/Reuters often 403; Trading Economics quotes are CFD reference, untimestamped.",
+ "items": [
+  {
+   "topic": "oil",
+   "status": "CONFIRMED",
+   "source": "Reuters via BOE Report, Dec 21 12:48 AM (0430 GMT)",
+   "url": "https://boereport.com/2026/12/21/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty/",
+   "facts": "Brent 90.53 (+51c, +0.6%); WTI Jan 81.74 (+49c) expires Mon; WTI Feb 81.19 (+50c). Brent +6% last wk (first weekly gain in 3), WTI >5%; 4-month lows earlier in week. Houthi attacks on Saudi facilities incl Jazan refinery (400k b/d); Houthis advancing toward Bab el-Mandeb since taking Red Sea coast in Sept. Hormuz departures below Oct/Nov. Goldman: shipping costs elevated until conflict ends."
+  },
+  {
+   "topic": "OPEC (Bousso column)",
+   "status": "CONFIRMED",
+   "source": "Reuters/BOE Dec 21 5:00 AM",
+   "url": "https://boereport.com/2026/12/21/opec-was-down-in-2026-but-the-world-shouldnt-want-it-out-bousso/",
+   "facts": "OPEC ~21.5 mb/d 2026 = 21% share record low vs 28.3 mb/d 27% 2025 (IEA). Saudi+Iraq+Kuwait exports 7.8 vs 10.9 mb/d thru Nov (Kpler). Iran exports ~0 since US blockade July (1.7 mb/d 2025). UAE left OPEC May. Rystad breakevens: new NA tight oil ~$47 vs new ME onshore ~$29."
+  },
+  {
+   "topic": "Venezuela",
+   "status": "CONFIRMED (fact-checker)",
+   "source": "Reuters/BOE Dec 21 5:00 AM",
+   "url": "https://boereport.com/2026/12/21/oil-producers-in-venezuela-face-mammoth-2027-task-of-repairing-infrastructure-to-boost-output/",
+   "facts": "Nov output 1.25M b/d; target 1.5M b/d by end-2027 needs major repairs."
+  },
+  {
+   "topic": "AltaGas / Ridley Island",
+   "status": "CONFIRMED",
+   "source": "CNW via BOE Dec 21 6:00 AM",
+   "url": "https://boereport.com/2026/12/21/altagas-confirms-resolution-to-ridley-island-labour-disruption-reiterates-2026-guidance/",
+   "facts": "Trigon Pacific Terminals six-year deal with ILWU 523A; return to work Dec 20; dispute since Oct 2; RIPET 85k bbl/d ramping back; 2026 normalized EBITDA toward high end C$2.0-2.1B, EPS high end C$2.35-2.60; welcomed C-39. Lost volumes not quantified."
+  },
+  {
+   "topic": "B.C. Clean Energy",
+   "status": "CONFIRMED",
+   "source": "news.gov.bc.ca 2026EMPR0061 Dec 18; BOE Dec 18",
+   "url": "https://boereport.com/2026/12/18/b-c-government-to-amend-clean-energy-act-remove-green-power-generation-requirement/",
+   "facts": "93% clean requirement instead of 100%; flexibility incl gas-fired power."
+  },
+  {
+   "topic": "Tidewater, Diamondback, rigs, ND",
+   "status": "CONFIRMED (BOE Dec 18 wrap)",
+   "url": "https://boereport.com/2026/12/18/boe-report-daily-wrap-b-c-opens-door-to-natural-gas-power-generation-tidewater-unveils-2027-guidance-and-diamondback-closes-double-eagle-acquisition/",
+   "facts": "Tidewater combination closed; 2027 EBITDA 330-360M incl 30-40M CFR. Diamondback closed Double Eagle. Rigs 612 (oil 476). ND 20-50k b/d offline."
+  },
+  {
+   "topic": "Saturn-Baytex Viking",
+   "status": "UNVERIFIED close",
+   "facts": "Expected ~Dec 18; no closing release found."
+  },
+  {
+   "topic": "WCS/AECO",
+   "status": "NO NEW PRINT",
+   "facts": "Latest WCS Jan -23.00 Dec 3 (BOE). No AECO found."
+  },
+  {
+   "topic": "Los Bronces",
+   "status": "CONFIRMED",
+   "source": "Anglo American release Dec 19",
+   "url": "https://www.angloamerican.com/media/press-releases/2026/19-12-2026",
+   "facts": "Immediate 10-day suspension in line with SMA decision after further discharge from cathode plant into river; earlier discharges tied to record-snowfall meltwater; SMA three charges Dec 17, Anglo rejects most severe. Impact not quantified. Anglo -3% share move UNVERIFIED (dropped). 8kt loss estimate UNVERIFIED (dropped)."
+  },
+  {
+   "topic": "Barrick Reko Diq",
+   "status": "CONFIRMED (corrected)",
+   "source": "Barrick statement Dec 18; Northern Miner",
+   "url": "https://www.barrick.com/English/operations/reko-diq/statement-on-reko-diq-operations",
+   "facts": "Force majeure notice to JV counterparties after Dec 4 terrorist attack; all operations suspended; no restart timeline. Northern Miner: 8 killed (4 employees, 4 contractors). Barrick 50%, rest Pakistan federal govt + Balochistan. Project slowed in March."
+  },
+  {
+   "topic": "copper",
+   "status": "PARTLY CONFIRMED",
+   "source": "Trading Economics Dec 21",
+   "url": "https://tradingeconomics.com/commodity/copper",
+   "facts": "COMEX 5.42/lb +0.72%; support from Los Bronces + weaker USD; 1-yr low 5.25 Dec 15. LME 12,056 (+0.8%, Business Recorder) UNVERIFIED. China Jan-Nov concentrate imports -4.4% y/y (TE). TC talks: Antofagasta ~-200 ask, CRU -50 to -100 (search summaries, reported)."
+  },
+  {
+   "topic": "gold/silver",
+   "status": "CORRECTED",
+   "source": "Trading Economics Dec 21",
+   "url": "https://tradingeconomics.com/commodity/gold",
+   "facts": "Gold ~3,627 (-0.75%), on track for worst year since 2013. Silver Monday level UNVERIFIED (dropped)."
+  },
+  {
+   "topic": "Sprott/Yellow Cake",
+   "status": "CONFIRMED",
+   "source": "Sprott release, Northern Miner Dec 18",
+   "facts": "Advanced talks; ~GBP1.46B, 5.81/sh, 11% premium to 5.25; Panmure: still 16% discount to NAV 693p; combined ~US$10B, 106 Mlb; PUSU Jan 15 2027."
+  },
+  {
+   "topic": "markets",
+   "status": "MOSTLY CONFIRMED",
+   "source": "Trading Economics Dec 21",
+   "facts": "US futures S&P/NQ/Dow ~+0.5%; Alphabet, Oracle ~+4% pre; chip names lag after Senate tightened chip export controls. US10y 5.012 (+3.5bp, back to 5%). US2y 4.85. Can10y 3.73. USD/CAD 1.4404 (-0.19%). DXY 106.08 after 8th straight weekly gain. FedWatch Jan hike ~84% (via TE). Henry Hub ~3.54 (-1%), 2-week low (TE, not fact-checked). TSX futures higher. Fri closes (ledger, AP): S&P 7,301.33, Dow 49,574.63, Nasdaq 24,888.18, TSX 34,779.31."
+  },
+  {
+   "topic": "US-China truce",
+   "status": "CONFIRMED",
+   "source": "AP via Inquirer Dec 17",
+   "url": "https://www.inquirer.com/news/nation-world/china-extending-trade-truce-united-states-20261217.html",
+   "facts": "Commerce Ministry spokesperson Huang Ling: teams will work to further extend implementation of Kuala Lumpur arrangements; no new expiry; truce due to expire in January."
+  },
+  {
+   "topic": "Ukraine",
+   "status": "PARTLY CONFIRMED",
+   "source": "Reuters/BOE Dec 21",
+   "url": "https://boereport.com/2026/12/21/ukraine-secures-3-15-billion-from-canada-for-2027-budget-zelenskiy-says/",
+   "facts": "Zelenskiy: Canada decision secures around $3.15B for 2027 budget (currency/loan vs grant not stated). Christmas truce Dec 24-26 Moscow time per Russian MoD (Al Jazeera/RTE, not opened: reported)."
+  },
+  {
+   "topic": "Canada-US trade",
+   "status": "CONFIRMED (AP Dec 15)",
+   "url": "https://www.wsbtv.com/news/business/carney-rules-out-bad/IJUU3NETNY4Z7P5SOHLAZX5ICQ/",
+   "facts": "Carney: no progress at G20, won't take bad deal; US threatened 50% tariff on Canadian autos and parts in January. No new news Dec 18-21."
+  }
+ ],
+ "dropped": [
+  "LME 12,056 exact (unverified)",
+  "Anglo -3% shares",
+  "Los Bronces 8kt estimate",
+  "silver Monday price",
+  "weekend IRGC mine claims (not re-found)",
+  "Saturn close",
+  "Advantage 5.5% holder against (source unclear)"
+ ]
+}

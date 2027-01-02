@@ -1,0 +1,179 @@
+{
+ "date": "2026-12-22",
+ "cutoff": "2026-12-22T14:03Z (08:03 Mountain)",
+ "items": [
+  {
+   "id": 1,
+   "topic": "Oil spike",
+   "status": "confirmed",
+   "facts": "1329 GMT Brent 93.35 (+2.74, +3.02%), WTI 84.30 (+2.63, +3.22%), nearly +4% earlier, near 3-week high. Houthis claimed attacks on Jazan port, Uthmaniyah gas plant, Aramco Riyadh; IRGC says 4 tankers on fire near Hormuz; Panama-flagged tanker hit at Basra. Mon settles Brent 90.61 (+0.59), WTI Feb 81.64 (+0.95). Goldman/BofA ~80 Brent next year.",
+   "src": [
+    "https://au.investing.com/news/commodities-news/oil-holds-steady-as-middle-east-risks-offset-rising-supply-4848218",
+    "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html"
+   ]
+  },
+  {
+   "id": 2,
+   "topic": "LNG tanker Khor Fakkan",
+   "status": "partial",
+   "facts": "UKMTO: LNG tanker hit 7nm SE of Khor Fakkan 0630 GMT, fire out; operator not confirmed",
+   "src": [
+    "https://arabnews.com/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3017360"
+   ]
+  },
+  {
+   "id": 3,
+   "topic": "Baytex Viking close",
+   "status": "confirmed",
+   "facts": "$253M cash; $125M to buybacks; 2027 buybacks $275M; 2027 prod 66.5-69.5k (was 76-79k); E&D 675-750M (was 775-850M); 9-11%/yr growth 2027-29 to ~83k 2029; 2026 ~71k",
+   "src": [
+    "https://boereport.com/2026/12/21/baytex-completes-portfolio-transformation-with-close-of-viking-sale-targets-9-to-11-annual-growth-through-2029/"
+   ]
+  },
+  {
+   "id": 4,
+   "topic": "Saturn closes Corex+Viking",
+   "status": "confirmed",
+   "facts": "~$500M cash (~252 Corex, ~248 Viking) + ~7M shares ($50M deemed at 7.17); ~1.6x/1.1x run-rate NOI; $750M covenant-based facility ($100M operating + $650M term revolver) to Feb 1 2030, ~$250M liquidity; 2027 ~61k boe/d, AFF 1.0-1.1B, FFF 400-540M, ND/EBITDA 0.8-1.0x; deck WTI 80, WCS diff 20, AECO 1.90",
+   "src": [
+    "https://boereport.com/2026/12/21/saturn-oil-gas-inc-announces-closing-of-both-corex-resources-ltd-and-viking-asset-acquisitions-and-transition-to-new-covenant-based-credit-facility/"
+   ]
+  },
+  {
+   "id": 5,
+   "topic": "Trican 2027 capex",
+   "status": "confirmed",
+   "facts": "$116.6M: 53.1 maintenance, 15.5 expansion, 48.0 gas-fuelled frac pumps (field-ready early 2028)"
+  },
+  {
+   "id": 6,
+   "topic": "Keystone XL ICSID",
+   "status": "confirmed (ruling date unverified)",
+   "facts": "ICSID dismissed Alberta ~$1.6B claim, no jurisdiction; Alberta owes ~US$1.6M US legal costs + nearly US$700k arbitration",
+   "src": [
+    "https://energynow.ca/2026/12/alberta-loses-1-6-billion-keystone-xl-claim-against-u-s-government-as-new-pipeline-proposal-faces-delays/"
+   ]
+  },
+  {
+   "id": 7,
+   "topic": "Pacific Link",
+   "status": "corrected",
+   "facts": "Ottawa targets September 2027 approval (Western Standard Dec 21); not new"
+  },
+  {
+   "id": 8,
+   "topic": "US shale M&A",
+   "status": "confirmed",
+   "facts": "~$96B 2026, could top $100B in 12-18 months (forecast)"
+  },
+  {
+   "id": 9,
+   "topic": "Los Bronces",
+   "status": "partial",
+   "facts": "SMA third summons, testimony Dec 22 08:00 Chile; Kast demands max sanctions; fines up to ~US$13.8M; court granted 10 days vs 30 sought; Anglo shares about -3% Mon (sources conflict)"
+  },
+  {
+   "id": 10,
+   "topic": "Copper",
+   "status": "confirmed",
+   "facts": "LME 3M -0.9% to 11,900 at 1030 GMT Tue, high 12,070, chip curbs; Mon topped 12,000"
+  },
+  {
+   "id": 11,
+   "topic": "China acid exports",
+   "status": "confirmed (per SMM)",
+   "facts": "Resume Jan 1 2027, no quotas; offers ~$180/t FOB (one offer); domestic 931 yuan/t, -52% from July"
+  },
+  {
+   "id": 12,
+   "topic": "Rio-McEwen Copper",
+   "status": "confirmed",
+   "facts": "Rio buys Stellantis 6M sh (18.2%) at $38 = $228M; Rio 35.4%; implied ~$1.25B for 100% (own calc)"
+  },
+  {
+   "id": 13,
+   "topic": "Skeena",
+   "status": "confirmed",
+   "facts": "US$125M Eskay Creek sale-leaseback with Eldridge closed; >85% complete"
+  },
+  {
+   "id": 14,
+   "topic": "Barrick Fourmile",
+   "status": "partial",
+   "facts": "~$4.2B NPV depends on upgrading inferred; indicated-only NPV negative per one source"
+  },
+  {
+   "id": 15,
+   "topic": "Iron ore",
+   "status": "confirmed",
+   "facts": "Singapore -1.7% to $85 Dec 21 0700 GMT, lowest since Nov 2022"
+  },
+  {
+   "id": 16,
+   "topic": "Mon closes",
+   "status": "confirmed",
+   "facts": "S&P 7,349.16 +0.66% (4th gain); Dow 49,799.83 +0.45%; Nasdaq 25,017.28 +0.52%; TSX 34,956.56 +177.25 +0.51%; Shopify +4.4%, BlackBerry +4.7%, Teck B -5.3% to 72.14"
+  },
+  {
+   "id": 17,
+   "topic": "Tue premarket + chip bill",
+   "status": "confirmed",
+   "facts": "8:37 ET NDX fut -1.4%, S&P -0.5%, Dow +35; Micron ~-6%, Nvidia/AMD ~-5%; House passed chip export-control bill 331-0 Mon, goes to Trump"
+  },
+  {
+   "id": 18,
+   "topic": "Rates/FX",
+   "status": "confirmed",
+   "facts": "US10y ~5.02, 2y 4.86; FedWatch Jan hike 85%; Can10y 3.745; USD/CAD 1.4381 (loonie 1-week high)"
+  },
+  {
+   "id": 19,
+   "topic": "Gold/silver",
+   "status": "partial",
+   "facts": "Gold ~3,600, near 3-week low (lowest since Dec 2); silver ~41"
+  },
+  {
+   "id": 20,
+   "topic": "StatCan",
+   "status": "confirmed",
+   "facts": "Nov mfg sales flash +0.3%; Nov NHPI -0.2% m/m"
+  },
+  {
+   "id": 21,
+   "topic": "Calendar",
+   "status": "confirmed",
+   "facts": "Wed: US PCE, Q3 GDP, durables; Cdn Oct GDP (+0.2% exp); BoC SoD 13:30 ET. Thu TSX 1pm ET close. TSX closed Dec 25 & 28"
+  },
+  {
+   "id": 22,
+   "topic": "Ukraine",
+   "status": "confirmed",
+   "facts": "Russia 48-hr strike pauses from 00:01 Moscow Dec 24, Dec 31, Jan 6; Zelensky wants call with Trump Wed"
+  },
+  {
+   "id": 23,
+   "topic": "Henry Hub",
+   "status": "partial",
+   "facts": "around $3.50"
+  },
+  {
+   "id": 24,
+   "topic": "Competition Commissioner",
+   "status": "confirmed",
+   "facts": "Isabelle T. Jacques from Jan 11 2027 (PMO Dec 21)"
+  },
+  {
+   "id": 25,
+   "topic": "B.C. royalty / taxonomy",
+   "status": "confirmed (agent sweep)",
+   "facts": "B.C. framework Jan 1 5-40%; draft taxonomy abated gas power 'transition', comments to Feb 12"
+  }
+ ],
+ "not_verified": [
+  "WCS since Dec 14 -22.40",
+  "AECO",
+  "Tuesday Henry Hub level",
+  "Keystone ruling date",
+  "LNG tanker operator"
+ ]
+}

@@ -1,0 +1,475 @@
+[Basin & Pit. Sunday, December 13, 2026. Episode four. Sunday deep explainer: the Montney. News cutoff about 8:03 a.m. Mountain, Sunday.]
+
+MAC: Good morning, JJ. It's Sunday, December thirteenth. Basin and Pit, I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Sunday's the slow one. We're doing one big explainer and then the week ahead. And today it's the Montney.
+
+NORA: Which, fair warning, is Mac's favourite rock.
+
+MAC: It's everybody's favourite rock in Calgary. It's where almost all of Canada's new gas is coming from. It feeds L-N-G Canada, it feeds the oil sands their diluent, and it's where the big deals were this year. Shell, Canadian Natural, Ovintiv.
+
+NORA: And B.C. just changed the royalties on it, starting January first.
+
+MAC: Before that, a quick weekend check. Then Priya's coming on to talk about what people are paying for Montney barrels. And at the end, the week ahead, which is busy. Canadian inflation tomorrow morning.
+
+[WEEKEND CHECK]
+
+NORA: Okay, weekend check. Honestly, it was quiet. The one real headline is the U.S. didn't shut down. Trump signed the stopgap funding bill Saturday.
+
+MAC: How long's it good for?
+
+NORA: Funds most of the government through March nineteenth. The Senate passed it eighty-two to fourteen late Friday, the House had done it Wednesday. So that's off the table till spring.
+
+MAC: Good. One less thing.
+
+NORA: And a correction from us. Yesterday we said "into March" and couldn't confirm the date. Now we've got it. March nineteenth.
+
+MAC: Friday's close, quickly, for anyone who missed yesterday. S&P up about a quarter percent to around seven thousand sixty-six. Down about three percent on the week. Nasdaq up about one percent. Dow down about a third.
+
+NORA: Oil's the one to remember. Brent settled about eighty-four seventy-seven Friday, W-T-I about seventy-seven twenty. Both down about seven percent on the week. Lowest since August.
+
+MAC: And W-C-S, the heavy Canadian barrel, about twenty-two forty under W-T-I. A hair better than Thursday.
+
+NORA: Gold ended Friday around thirty-seven twenty-seven, up about one percent. Copper about five forty-nine a pound, roughly flat.
+
+MAC: And the energy stocks Friday tell you something that matters for today. The oily names got hit. Big caps like Suncor and Cenovus, down five to six percent in the morning. But the gas names held up. Tourmaline was only down about two. Peyto about three.
+
+NORA: Because gas went the other way this week.
+
+MAC: Right. Oil fell, gas didn't. And gas in Canada mostly means the Montney. So, good segue.
+
+NORA: That was a segue? Okay.
+
+[THE MONTNEY, PART ONE: THE ROCK]
+
+MAC: Okay. The Montney. Start with where it is. Picture the border between Alberta and B.C., up north. Around Dawson Creek, Fort St. John, Grande Prairie. The Montney sits under that, on both sides of the line.
+
+NORA: How big?
+
+MAC: The Canada Energy Regulator puts it at about a hundred and thirty thousand square kilometres.
+
+NORA: Which is, what, bigger than New Brunswick and Nova Scotia together?
+
+MAC: Yeah, roughly. Big. And thick. Up to three hundred metres in places.
+
+NORA: Okay, so this is the part where I get to be the geologist. Can I?
+
+MAC: Go for it.
+
+NORA: The Montney's Triassic. Early Triassic. So about two hundred and fifty million years old. Just after the biggest extinction in Earth's history, actually.
+
+MAC: Cheerful.
+
+NORA: Very. And at the time that area was a coastline. The ocean was to the west. So you've got sand and silt washing off the land, settling in shallow water near the shore and deeper water farther out.
+
+MAC: And that's what we drill?
+
+NORA: That's what you drill. And this is the bit people get wrong. Everyone calls it a shale play. It's mostly not shale. Alberta's geological survey describes it as siltstone and sandstone. Siltstone's grains are bigger than shale but smaller than sand. Really tight.
+
+MAC: Tight meaning?
+
+NORA: Tight meaning the gas is in there, but it can't move on its own. The rock has almost no pathways. Alberta's numbers have porosity, so the empty space in the rock, at about three to four percent in the deep part.
+
+MAC: Versus a regular reservoir?
+
+NORA: A conventional sandstone might be ten, fifteen, twenty percent. So the Montney's like a sponge that's been squeezed almost flat.
+
+MAC: Which is why nobody made real money on it until fracking.
+
+NORA: Exactly. People drilled the Montney in the old conventional way since the fifties. Small pockets. The big shift was horizontal wells with multi-stage fracks. You drill down, turn sideways, run a couple of kilometres along the layer, and crack the rock open in stages.
+
+MAC: Two other things about the rock matter for the money side, JJ. First, it's stacked. Alberta splits it into a lower, middle and upper Montney, and they all produce. So one patch of land can have two, three, sometimes four layers you can drill.
+
+NORA: Which is why companies talk about inventory in "locations." One section of land, six to ten wells per layer, times the layers.
+
+MAC: Second thing, and this is the important one. What comes out changes as you go west.
+
+NORA: Right. It's about heat. The farther west, the deeper it got buried, the more it got cooked. So in the east, shallower, you get oil. Then you move west and you get gas with a lot of liquids in it. Then farther west and deeper, basically dry gas.
+
+MAC: And the liquids part is where the money is. We'll come back to that, because that's the whole investment case.
+
+NORA: Depth, roughly. Somewhere around seven hundred metres in the shallow northeast to about three and a half kilometres in the southwest. Treat those as ballpark.
+
+[THE MONTNEY, PART TWO: HOW BIG IT ACTUALLY IS]
+
+MAC: Okay, size. There's an old number everyone quotes. 2013, the federal regulator, B.C. and Alberta did a joint study. They said four hundred and forty-nine trillion cubic feet of marketable gas.
+
+NORA: Which is a meaningless number to most people.
+
+MAC: Totally meaningless. So, for scale. All of Canada produced about nineteen billion cubic feet a day last year. Four hundred and forty-nine trillion is, like, sixty-five years of all of Canada's gas. From one formation. That's my math, not theirs.
+
+NORA: And the same study had about fourteen and a half billion barrels of natural gas liquids. Plus about a billion barrels of oil.
+
+MAC: But JJ, that's a thirteen-year-old estimate of what's technically recoverable. Not reserves. Nobody books that.
+
+NORA: What's the reserve number?
+
+MAC: Better one. Alberta side only. The A-E-R had McDaniel, the reserve engineers, look at it as of the end of 2023. Proved reserves, about fifty-eight T-C-F of gas and three billion barrels of oil and condensate. About thirty years of inventory, they reckon.
+
+NORA: And that's just Alberta. B.C.'s got the bigger chunk.
+
+MAC: B.C.'s got more of the resource, yeah. In the 2013 study, about sixty percent of the gas was on the B.C. side.
+
+NORA: Okay, production. What's it actually doing today?
+
+MAC: So the C-E-R did a nice breakdown. In 2015, the Montney was about twenty-two percent of Canadian gas. By 2024, about forty-five percent. Eight point three billion cubic feet a day out of eighteen point three.
+
+NORA: So it doubled its share in under ten years.
+
+MAC: More than doubled. And other analysts, StackDX, have it somewhere around half now. And they say basically all of Canada's gas growth for the last five years has come from the Montney. Everything else is flat.
+
+NORA: And Canada set a record.
+
+MAC: Twenty billion cubic feet a day in November last year. And B.C. was the fastest-growing province, up almost five percent.
+
+NORA: What does the regulator think happens next?
+
+MAC: Their outlook has the Montney at about sixty-three percent of Canadian gas by 2035. So two out of every three molecules.
+
+NORA: Wow.
+
+MAC: That's a forecast, not a fact, but that's the direction.
+
+NORA: And the wells are getting better?
+
+MAC: Way better. The C-E-R says more than ninety-five hundred Montney wells were drilled between 2005 and 2025. Before 2015, a typical well started under three million cubic feet a day. Now a B.C. well averages almost seven. Alberta's above four.
+
+NORA: Why's B.C. better?
+
+MAC: Partly rock, partly more of it is the gassier, higher-pressure stuff. And longer laterals. The longest ones are now over five kilometres sideways.
+
+NORA: Five kilometres. Sideways. Through rock.
+
+MAC: Yeah, the drilling guys are kind of unbelievable.
+
+[THE MONTNEY, PART THREE: WHY THE LIQUIDS MATTER]
+
+NORA: Okay, you promised me the money part.
+
+MAC: Right. So, dumb question for JJ. If you're a Montney producer, what do you sell?
+
+NORA: Gas.
+
+MAC: Gas, yes. But the gas in Alberta mostly sells at AECO. And AECO's been terrible. Alberta's regulator had the 2024 average at about a dollar forty-five a gigajoule.
+
+NORA: That's nothing.
+
+MAC: It's barely worth taking out of the ground. So the gas alone doesn't pay. What pays is the condensate.
+
+NORA: Explain condensate for JJ properly.
+
+MAC: Okay. When you bring liquids-rich gas up, some of it drops out as a liquid at the surface. Very light, like a clear, runny oil. Basically natural gasoline. That's condensate.
+
+NORA: And who wants it?
+
+MAC: The oil sands. Bitumen's too thick to go down a pipe. So you thin it out with something light. That's diluent. The C-E-R says bitumen needs about thirty percent diluent by volume.
+
+NORA: Thirty percent. So almost a third of what's in a pipe of "heavy oil" is actually the thinner?
+
+MAC: Roughly, yeah. That's what dilbit is. Diluted bitumen.
+
+NORA: And Canada doesn't make enough condensate.
+
+MAC: Not enough. Canada made about four hundred sixty-five thousand barrels a day of condensate and pentanes last year. And the regulator says about a third of the demand the last couple of years got met by imports from the U.S.
+
+NORA: Imported. Through a pipe. From the States.
+
+MAC: Southern Lights and Cochin. Two pipelines that literally exist to bring American condensate north.
+
+NORA: So a Montney barrel of condensate is basically competing with an import that's paid transport all the way from the U.S.
+
+MAC: Exactly. So it gets priced at a decent level. It's oil-linked. And the oil sands are growing, so the demand keeps going up.
+
+NORA: Okay so that's the whole thing, right? The gas is cheap, the liquids are valuable, and the liquids are what make the well work.
+
+MAC: That's the whole thing. And I've got the perfect number for it. ARC Resources. Biggest pure Montney player until this year. Liquids were about forty percent of what they produced, by volume. And about seventy percent of revenue.
+
+NORA: Forty percent of the barrels, seventy percent of the money.
+
+MAC: Yeah. And JJ, you've literally seen this before.
+
+NORA: Cerro Verde.
+
+MAC: Cerro Verde. Nora, you tell it.
+
+NORA: So in your Cerro Verde model, copper's the main product. But there's molybdenum, moly, coming out of the same rock. And moly's a by-product credit. You knock it off your costs and suddenly your copper looks way cheaper to produce. We did this on episode one.
+
+MAC: Montney's the same thing, just flipped. In the Montney the gas is the main product by volume, but the condensate is the credit that makes the gas cheap. Some people would actually say the gas is the by-product.
+
+NORA: Which is a fun argument to have with a Montney C-F-O.
+
+MAC: Don't do it on your first day.
+
+[THE MONTNEY, PART FOUR: WHO'S IN IT AND WHAT THEY'RE PAYING]
+
+MAC: Okay, the deals. And for this I want Priya. Priya, welcome back.
+
+PRIYA: Thanks. Happy Sunday.
+
+MAC: So this was a big year for Montney M&A. Start with the big one.
+
+PRIYA: Shell buying ARC Resources. Announced in the spring, closed in September. About sixteen and a half billion U.S. including debt, so roughly twenty-two billion Canadian. Thirty-two eighty a share when they announced it, mostly paid in Shell stock. About three-quarters stock, a quarter cash.
+
+NORA: Why does Shell want it?
+
+PRIYA: Shell's the biggest owner in L-N-G Canada, forty percent. And with L-N-G Canada, each partner has to bring its own gas. So Shell needs molecules. ARC gives them that. Plus, per the trade press, it makes Shell Canada's biggest condensate producer.
+
+MAC: So it's gas for Kitimat and condensate as the sweetener.
+
+PRIYA: That's how I'd read it. And it's done. It closed September second.
+
+MAC: What's it worth per flowing barrel?
+
+PRIYA: Okay, so this is the metric you learned this week. ARC made about three hundred seventy thousand barrels of oil equivalent a day last year. Twenty-two billion Canadian divided by that is roughly fifty-nine thousand dollars per flowing barrel. That's my math, off the announced value, not a published number.
+
+NORA: And the next one?
+
+PRIYA: Canadian Natural buying Advantage Energy. Announced in November. Thirteen fifty-five a share, all cash. About two and a half billion Canadian including debt. About seventy-nine thousand barrels a day. And this one did publish the metric. About thirty-two thousand dollars per flowing barrel.
+
+MAC: Wait, hold on. Fifty-nine versus thirty-two? That's almost double.
+
+PRIYA: Yep.
+
+MAC: For the same rock.
+
+PRIYA: Same formation, not the same barrel. That's the point. Advantage is gassier. More of its barrels of oil equivalent are actually gas converted at six to one. ARC's got way more liquids. Plus ARC had a huge inventory and really low costs. Shell itself said ARC's operating costs were about half its peers.
+
+NORA: And there's a control premium for the biggest asset. Nobody else had a position that size.
+
+PRIYA: Right. Scarcity. There's only one ARC.
+
+MAC: And the third one.
+
+PRIYA: Ovintiv. Two pieces. In October, they bought Logan Energy. About eight hundred ninety million U.S. including debt, about twenty thousand barrels a day. And this is in the Montney oil window, in Alberta. So more oil, more condensate.
+
+NORA: And then the pipe.
+
+PRIYA: Then this month, about a week ago, they agreed to buy CSV Midstream for about one point two billion U.S. That's the gas plants and lines in that same area. It handles about six-fifty million cubic feet a day of gas and fifty thousand barrels a day of liquids.
+
+MAC: We talked about this yesterday. Montney producers want to own their processing.
+
+PRIYA: Yeah. If you don't own the plant, your growth plan's sitting in someone else's queue.
+
+NORA: Logan per flowing barrel?
+
+PRIYA: Eight-ninety over twenty thousand. About forty-four and a half thousand U.S. My math again. Higher than Advantage, and the reason's the same. It's oilier.
+
+MAC: Okay so JJ, the lesson from the three of them. The Montney isn't one price. The more liquids, the more you pay.
+
+PRIYA: And for comparison, Saturn paid about twenty-six thousand Canadian per flowing barrel for Baytex's Viking light oil assets. That was the deal from last week. So the Montney, even the gassy end, isn't cheap.
+
+NORA: Who else matters in the basin? Just so JJ has the names.
+
+MAC: Tourmaline, a huge gas producer. Ovintiv. Canadian Natural. Shell now. Petronas, through its Progress Energy subsidiary, which feeds its share of L-N-G Canada. Whitecap, which took over Veren. And on the midstream side, Pembina and Keyera.
+
+PRIYA: And Tourmaline's a good one to know because they're super public about costs. In their calls last year, they put their breakeven in the B.C. Montney at about a dollar forty a thousand cubic feet.
+
+MAC: Their number, not audited.
+
+PRIYA: Company number, yeah. But if it's even close, that's why they can live with a lousy AECO price.
+
+[THE MONTNEY, PART FIVE: THE L-N-G LINK]
+
+NORA: Okay, L-N-G. Because that's the reason any of this matters for the next ten years.
+
+MAC: Right. L-N-G Canada, in Kitimat. First cargo was June thirtieth last year. That's phase one. Fourteen million tonnes a year.
+
+NORA: How much gas does that eat?
+
+MAC: About two billion cubic feet a day, give or take. Estimates I've seen run from one point eight to two point one.
+
+NORA: So, like, a quarter of the Montney's output.
+
+MAC: About that, yeah. And then September twenty-ninth this year, they made the final investment decision on phase two. Thirty-three billion dollars. Doubles it to twenty-eight million tonnes.
+
+NORA: Thirty-three billion. That's huge.
+
+MAC: The Prime Minister's office called it the second-largest private investment in Canadian history. And TC Energy's doing phase two of Coastal GasLink, the pipe that brings the gas to the coast. Construction from 2027.
+
+NORA: And then the others.
+
+MAC: Cedar L-N-G, the floating one with the Haisla Nation, under construction. Woodfibre near Squamish. And Ksi Lisims, the big one up by the Alaska border, twelve million tonnes. One column this week said its final decision has been pushed into the new year.
+
+NORA: That's one column, though.
+
+MAC: One column, so take it as reported.
+
+NORA: And there was that study on Saturday. The L-N-G one.
+
+MAC: Right. Studio Energy and A-T-B Economics. They figure if B.C. gets to fifty million tonnes a year by the mid-2030s, it adds about nineteen billion dollars a year to G-D-P. Which would be bigger than Canada's whole auto manufacturing sector. That was about sixteen point eight billion in 2024.
+
+NORA: Bigger than cars. That's a headline.
+
+MAC: That's a study commissioned by people who like L-N-G. But the direction's not crazy.
+
+NORA: And Carney's target is a hundred million tonnes by 2040.
+
+MAC: Which is ambitious. And this week, the G-20. The White House said they expect energy deals there, especially L-N-G. Which is the U.S. selling the same product to the same Asian buyers.
+
+NORA: So Canada's pitch is basically "we're closer to Asia."
+
+MAC: Yeah. No Panama Canal. Way shorter trip to Japan and Korea than from the Gulf Coast.
+
+[THE MONTNEY, PART SIX: WHAT CAN GO WRONG]
+
+NORA: Okay, risks. Because I don't want JJ walking out of here thinking this is free money.
+
+MAC: Fair. Four of them. Well, let me just go through them. First, pipes. To get gas out of the basin, you need takeaway. The C-E-R had the main Alberta system's eastern exit running a bit over its capacity last year. And Westcoast, the B.C. line south, at or over capacity through the winter.
+
+NORA: So the pipes are full.
+
+MAC: Pretty much. There are expansions coming. Enbridge has one on the B.C. line, targeted late 2028. TC's proposing more on its Alberta system. But until then, any growth past L-N-G has nowhere to go and AECO gets crushed.
+
+NORA: Second.
+
+MAC: AECO itself. When L-N-G Canada started, everyone thought AECO would rip. It didn't. Rystad had spot prices super low in the months after start-up. Because producers had been drilling ahead of it and there was plenty of gas.
+
+NORA: So the market front-ran its own good news.
+
+MAC: Yeah, kind of. Third, earthquakes. Fracking in the Montney causes small earthquakes. B.C.'s regulator has rules where if a quake hits a certain size, you have to stop. There was a reported magnitude four point two near Wonowon in 2024 that tripped that.
+
+NORA: Is that, like, a real risk to a company?
+
+MAC: To a company, it's mostly a delay and cost risk. You lose a pad for a while. To the industry, it's a social licence risk.
+
+NORA: And fourth.
+
+MAC: Land and First Nations. In 2021, a B.C. court ruled that the province had breached Blueberry River First Nations' treaty rights, because of how much land had been disturbed.
+
+NORA: Right, I remember that one.
+
+MAC: Then in 2023 there was an agreement that limits new disturbance in their territory. I've seen it reported as seven-fifty hectares a year. I haven't confirmed the latest on that, JJ, so treat it as background.
+
+NORA: But it means you can't just drill wherever.
+
+MAC: Right. In parts of northeast B.C., you need to plan where your footprint goes, years ahead.
+
+[THE MONTNEY, PART SEVEN: B.C.'S NEW ROYALTIES]
+
+NORA: And then the new one. B.C. royalties.
+
+MAC: Yeah, this is fresh. Friday, B.C. laid out the system that starts January first. Wells pay five percent until they've paid back their drilling and completion costs. Then it goes anywhere from five to forty percent, depending on price.
+
+NORA: Which is the Alberta system, more or less.
+
+MAC: That's what they said. It lines up with Alberta. And yesterday we did this. Pre-payout and price-linked royalties. They let the well pay back fast, then the province takes more when prices are high.
+
+NORA: How much more money for B.C.?
+
+MAC: The province's documents, as reported by Canadian Press, say about five hundred million more over five years than the transitional system. And three economists wrote to cabinet the day before asking them to pause it and get an independent review.
+
+NORA: And the industry?
+
+MAC: CAPP called it an important first step. Which, in industry-speak, is a polite "okay, fine."
+
+NORA: Ha. So for JJ's purposes, if you're valuing a B.C. Montney company in January, you've got to re-run the royalty line.
+
+MAC: Exactly. And we don't have the price thresholds yet. So that's on the list.
+
+[CLASSROOM: THE SIX-TO-ONE PROBLEM]
+
+NORA: Classroom. Short one today, because we kind of did the lesson already. But I want to name it.
+
+MAC: Go.
+
+NORA: The six-to-one problem. When you add up oil and gas into "barrels of oil equivalent," you convert gas at six thousand cubic feet to one barrel. That's based on energy content. Roughly the same heat.
+
+MAC: And the problem is?
+
+NORA: It's not the same money. Six thousand cubic feet of gas at the twenty-twenty-four AECO average is worth maybe ten bucks. A barrel of condensate trades somewhere near a barrel of oil, and W-T-I's about seventy-seven U.S. Way more.
+
+MAC: So a "barrel of oil equivalent" from a gassy company and one from an oily company are not equal.
+
+NORA: Nope. And that's why ARC went for fifty-nine thousand and Advantage for thirty-two. Same unit, different stuff in the box.
+
+MAC: So what do you do instead?
+
+NORA: Two things. First, always ask for the liquids mix. What percent is condensate, what percent is gas. Second, look at revenue or cash flow per barrel, not just volume. Some people call that the netback. What you actually keep per barrel after royalties, operating costs and transport.
+
+MAC: And the Cerro Verde version?
+
+NORA: Same trap. If you only looked at copper tonnes, you'd miss the moly. Two mines with the same copper output can be worth really different amounts because one's got a fat by-product credit. In your model, it's the line that lowers C-one cost. In the Montney, it's the line that lifts the netback.
+
+MAC: Yeah. Ask about the by-product. In mining and in gas.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say a client's thinking about buying a Montney producer.
+
+PRIYA: Comp table first. Every Montney deal in the last two years. Price per flowing barrel. But add columns. Liquids percentage. Gas versus condensate versus oil. Which province. And price per acre or per drilling location.
+
+MAC: Why province?
+
+PRIYA: Because of the royalty thing. Starting January, B.C. and Alberta royalties look more alike, but they're not the same. You'd want a footnote saying which regime each deal was priced under.
+
+NORA: And sensitivity.
+
+PRIYA: Yeah. A grid of AECO and condensate prices. Because the value's mostly the condensate, so that axis matters more than people think. And a takeaway check. Does the target have firm service on the pipes, or is it exposed to getting squeezed?
+
+MAC: And a slide on L-N-G Canada phase two. Who needs gas and when.
+
+PRIYA: Because the buyers are partly the L-N-G partners. That's your list of who might bid.
+
+MAC: That's a good analyst instinct. Who needs the molecules is who bids.
+
+PRIYA: Okay, I'm out. Have a good week, JJ.
+
+MAC: Thanks, Priya.
+
+[THE WEEK AHEAD]
+
+NORA: Okay, the week ahead. It's busy.
+
+MAC: Monday. Big one. Canada's November inflation. Eight-thirty Eastern, so before you're at your desk. We had a date conflict on Friday, and StatCan's own calendar settles it. It's Monday.
+
+NORA: And the number?
+
+MAC: Consensus about two point six percent, down from three point one in October. Mostly because gas prices at the pump fell a lot. National Bank and RBC both have two point five.
+
+NORA: But watch core. RBC actually thinks core goes up, to about two point one from one point eight. Base effects.
+
+MAC: So the headline will look friendly and the core might not. That's the one the Bank of Canada cares about.
+
+NORA: Also Monday, the G-20 starts at Doral, Monday and Tuesday. Carney's there. Agenda's cutting regulations, energy supply chains and AI. Xi's going. Putin isn't.
+
+MAC: And the U.S. trade rep has hinted it might move things toward interim trade deals with Canada and Mexico. Nothing confirmed. But if anything comes out, the loonie moves.
+
+NORA: Monday also, OPEC's monthly report. And Tidewater's shareholder vote on taking out Tidewater Renewables. Nine a.m. Calgary.
+
+MAC: Tuesday, U.S. producer prices. Wednesday, U.S. retail sales and the weekly oil inventory numbers.
+
+NORA: Thursday's central bank day. The European Central Bank and the Bank of England both decide. The ECB's expected to hike.
+
+MAC: And Texas regulators meet on the big data-centre power loads.
+
+NORA: Friday, the Bank of Japan. And around then, Saturn closes the Viking deal and Tidewater closes. Canadian retail sales too.
+
+MAC: And the twenty-third, the Bank of Canada's summary of deliberations. That's where we'll see how close they were to not hiking.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker, fast.
+
+MAC: Rates. Nothing new this weekend. Tomorrow's C-P-I is the next move.
+
+NORA: Heavy oil. W-C-S twenty-two forty under. No pipeline news.
+
+MAC: Copper. Nothing new. Anglo-Teck still waiting on China. Last thing we have is from October.
+
+NORA: Consolidation. Strathcona-Greenfire vote January twelfth. Tidewater Monday. And today we filled in the Montney deals behind it. Shell-ARC, Canadian Natural-Advantage, Ovintiv-Logan.
+
+MAC: Oil price. Brent about eighty-five. The Iran war powers resolution passed the House but the Senate hasn't voted. Israel's new prime minister says he'll back off the push to restart strikes on Iran.
+
+NORA: AI. Quiet weekend. Texas on Thursday.
+
+MAC: Streams. Kennecott stream still expected to complete this month.
+
+NORA: Freeport. Nothing new. We'll keep looking.
+
+[SIGN-OFF]
+
+MAC: That's the Montney, JJ. Next time someone at a dinner says "the Montney's a shale," you can very politely correct them.
+
+NORA: Or just think it really hard. See you tomorrow.

@@ -1,0 +1,465 @@
+[Basin & Pit. Tuesday, December 22, 2026. Episode thirteen. News cutoff about 8:03 a.m. Mountain, Tuesday.]
+
+MAC: Good morning, JJ. Tuesday, December twenty-second. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Oil's jumping again this morning. Brent's up about three percent, back over ninety-three. The Houthis say they hit three more Saudi sites. Iran says four more tankers are burning.
+
+NORA: Claims, so far. Nobody's confirmed the damage.
+
+MAC: Right. In the Patch, the Baytex and Saturn deal finally closed. Saturn also swapped its bank loan for a different kind, and that's today's Classroom.
+
+NORA: In the Pit, Chile's president wants the book thrown at Anglo over Los Bronces. And Rio Tinto just marked up a copper project in Argentina by buying out a car company.
+
+MAC: Priya's in for the lending lesson. Let's go.
+
+[THE TAPE]
+
+NORA: Monday first. S&P closed about seventy-three fifty, up two-thirds of a percent. That's four up days in a row.
+
+MAC: Nasdaq?
+
+NORA: Up half a percent, just over twenty-five thousand. Dow up about half a percent too, just under forty-nine eight hundred.
+
+MAC: And the TSX?
+
+NORA: Up half a percent, to about thirty-four nine fifty-six. Shopify up about four percent, BlackBerry almost five, at a five-year high.
+
+MAC: Miners?
+
+NORA: Not great. Teck was down about five percent. We'll get to why that might be in the Pit.
+
+MAC: Okay. And this morning's a different mood.
+
+NORA: Yeah, it's chips. Monday the House passed a China chip export-control bill, three thirty-one to nothing. It goes to Trump.
+
+MAC: Three thirty-one to zero. You can't get three hundred people to agree on lunch.
+
+NORA: Nope. And as of about six-thirty our time, Nasdaq-100 futures were down about one and a half percent. S&P futures down half. Dow futures basically flat.
+
+MAC: Who's getting hit?
+
+NORA: Micron down about six percent before the open. Nvidia and AMD about five. CNBC's list.
+
+MAC: So yesterday it was A-I up, today it's A-I down. Same theme, other direction.
+
+NORA: Pretty much. Rates. U.S. ten-year closed Monday right around five point oh two. Two-year about four eighty-six.
+
+MAC: Still above five.
+
+NORA: Still above five. And CME FedWatch had about eighty-five percent odds of a January hike as of Monday.
+
+MAC: Canada?
+
+NORA: Canada ten-year about three seventy-five, up about four basis points. And the loonie had a decent day. U.S.-Canada about one forty-three eighty. Reuters called it a one-week high for the loonie.
+
+MAC: Which is still under seventy cents.
+
+NORA: About sixty-nine and a half cents. Yeah.
+
+MAC: Commodities.
+
+NORA: Oil we'll do in the Patch. Gold is about thirty-six hundred this morning. That's a near three-week low. Silver's about forty-one.
+
+MAC: Gold just keeps sliding.
+
+NORA: It's the rate story. Five percent on a Treasury is real competition for a metal that pays you nothing.
+
+MAC: And copper?
+
+NORA: Copper got back above twelve thousand a tonne on the L-M-E Monday. Los Bronces helped. This morning it's back under, about eleven nine hundred at ten-thirty London. Down about one percent. Reuters pinned that on the chip bill.
+
+MAC: Wait, copper's down because of chips?
+
+NORA: Data centres are a big part of the copper bull case. Hurt A-I, and copper feels it.
+
+MAC: Got it. Anything from StatCan?
+
+NORA: Two things this morning. November manufacturing sales, the early estimate, up about three tenths of a percent. And new home prices, down two tenths in November. Alberta was actually up a bit.
+
+MAC: Small stuff. What matters this week?
+
+NORA: Tomorrow. U.S. P-C-E inflation, final Q-three G-D-P, durable goods. Canada's October G-D-P, consensus up two tenths. And the Bank of Canada's summary of deliberations in the afternoon.
+
+MAC: And then everyone goes home.
+
+NORA: Thursday markets close early, one p.m. Eastern. TSX closed Friday and next Monday too.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Three things.
+
+NORA: First is the chip bill, which we just did. It's veto-proof on those numbers, and the E-U already objected. The question for us is whether it messes with the U.S.-China truce. That expires January tenth.
+
+MAC: And Beijing said last week they're working on extending it.
+
+NORA: Right. No terms. And no new news on it since. So the bill's the thing to watch there.
+
+MAC: Second.
+
+NORA: Ukraine. Russia announced three forty-eight-hour pauses on strikes. Starting Christmas Eve, then New Year's Eve, then January sixth. All from one minute past midnight, Moscow time.
+
+MAC: Forty-eight hours. That's a pause, not a ceasefire.
+
+NORA: Yeah. Zelensky says Russia's getting ready for more missile attacks anyway. And he says he wants to talk to Trump on Wednesday, including about air defence.
+
+MAC: Third.
+
+NORA: Small one, but it's your world. Carney named a new Commissioner of Competition. Isabelle Jacques, starting January eleventh.
+
+MAC: That's the person who signs off on mergers.
+
+NORA: The Bureau, yeah. Remember Advantage got its no-action letter from them last month. Every deal in the Patch goes through that office.
+
+MAC: And Canada-U.S. trade?
+
+NORA: Nothing new. The fifty percent auto tariff threat is still out there for January. No deal, no delay announced.
+
+MAC: Nine days.
+
+[THE PATCH]
+
+MAC: The Patch. Oil first, because it's moving.
+
+NORA: Go.
+
+MAC: Monday was calm. Brent settled about ninety and a half. February W-T-I about eighty-one sixty. Then overnight it ran. As of about seven-thirty our time, Reuters had Brent at ninety-three thirty-five, up about three percent. W-T-I eighty-four thirty, up a bit more. Earlier it was up almost four.
+
+NORA: What happened?
+
+MAC: Three things, and they're all claims. The Houthis say they attacked Jazan port, the Uthmaniyah gas plant, and Aramco facilities in Riyadh. Saudi hasn't confirmed.
+
+NORA: Jazan again. We talked about the Jazan refinery yesterday.
+
+MAC: Yeah, and Sunday a tanker at the Jazan oil terminal got hit by a projectile, per U-K-M-T-O. Then Iran's Revolutionary Guards say four tankers are on fire near Hormuz. A Panama-flagged tanker got hit at Basra. And an L-N-G tanker got hit off Khor Fakkan in the U-A-E this morning. Fire's out.
+
+NORA: L-N-G, now. That's new.
+
+MAC: That's new. Up to now it's mostly been crude tankers.
+
+NORA: So how do you read it?
+
+MAC: Same as last week. It's risk premium. Nothing I've read says flows actually dropped today. Monday CNBC had Goldman and B-of-A both seeing Brent around eighty next year.
+
+NORA: So the banks still think it fades.
+
+MAC: They do. And look at the budgets we've been tracking. Saturn's new deck is eighty-dollar W-T-I. Kelt was seventy-two. Alberta was eighty-three and a half.
+
+NORA: So eighty-four this morning is basically on Alberta's number.
+
+MAC: For one morning. Producers aren't building budgets on it. Which I think is right.
+
+NORA: Gas?
+
+MAC: Henry Hub's been around three fifty. Nothing exciting. I didn't find a clean A-E-C-O print, and still no new W-C-S print since the fourteenth. Minus twenty-two forty, last one we saw.
+
+NORA: Okay. Deals.
+
+MAC: Saturn and Baytex. We've been saying "close unconfirmed" for a week. It's confirmed. Both closed Monday.
+
+NORA: Remind JJ what the deal was.
+
+MAC: Baytex sold its Viking light-oil assets to Saturn. Two fifty-three million cash. And Saturn also closed a separate deal for a company called Corex the same day.
+
+NORA: Start with Baytex.
+
+MAC: Baytex is the seller, so it's a shrink-to-grow story. Twenty-twenty-seven production now sixty-six and a half to sixty-nine and a half thousand barrels a day. It was seventy-six to seventy-nine.
+
+NORA: So about ten thousand barrels gone.
+
+MAC: Roughly. Capital comes down too, to six seventy-five to seven fifty million, from seven seventy-five to eight fifty. And they put a hundred twenty-five million of the cash straight into buybacks. Total buybacks expected next year, two seventy-five.
+
+NORA: And the growth bit?
+
+MAC: Nine to eleven percent a year, twenty-twenty-seven to twenty-nine. Gets them to about eighty-three thousand a day in twenty-twenty-nine.
+
+NORA: Off the smaller base.
+
+MAC: Off the smaller base. That's the trick with these. Selling assets makes your growth rate look better, because you're growing from less. Not a criticism, but check the dollars too, not just the percent.
+
+NORA: Fair. Saturn?
+
+MAC: Saturn's the buyer, and this is the more interesting one. About five hundred million cash for the two deals. About two fifty-two for Corex, two forty-eight for Viking. Plus about seven million shares, worth about fifty million.
+
+NORA: What did they pay, on a multiple?
+
+MAC: Their release says about one point six times run-rate net operating income for Corex. One point one for Viking.
+
+NORA: One point one times? That's cheap.
+
+MAC: It's very cheap. Even if you think the cash flow's short-lived, that's buying production at almost a year's cash. Who sells at that? Someone who wants the cash for buybacks more than the barrels. Baytex, in this case.
+
+NORA: And the guidance?
+
+MAC: Twenty-twenty-seven, about sixty-one thousand barrels a day. Adjusted funds flow one to one point one billion. Free funds flow four hundred to five forty million. Net debt to EBITDA point eight to one times.
+
+NORA: On what deck?
+
+MAC: Eighty W-T-I, twenty-dollar W-C-S discount, A-E-C-O one ninety.
+
+NORA: Twenty on W-C-S, when the last print we saw was twenty-two forty.
+
+MAC: Yeah. A bit hopeful. Two bucks a barrel on the discount isn't nothing. Worth asking how much of their oil actually prices off W-C-S.
+
+NORA: And the loan.
+
+MAC: The loan's the part I'd want you to notice, JJ. Saturn moved to a seven-fifty million covenant-based facility. A hundred million operating line, six fifty term revolver. Matures February twenty-thirty. National Bank, A-T-B, Goldman, B-M-O and C-I-B-C.
+
+NORA: And covenant-based means not a borrowing base.
+
+MAC: Right, and that's Classroom, so hold that thought.
+
+NORA: Holding. What else?
+
+MAC: Keystone X-L. Small, but it's a callback for you, JJ. The international tribunal, I-C-S-I-D, threw out Alberta's claim against the U.S. About a one point six billion dollar claim over the cancelled pipeline. Dismissed for lack of jurisdiction.
+
+NORA: Same body as the Cerro Verde tax fight.
+
+MAC: Same body. And same lesson we gave you Sunday. Read what the agreement actually covers. Alberta lost before they even got to the merits.
+
+NORA: And Alberta owes costs?
+
+MAC: About one point six million U.S. for the American side's legal costs, and nearly seven hundred thousand in arbitration expenses. Per CBC, via Energy Now.
+
+NORA: So what's the banker angle?
+
+MAC: Cross-border pipes. South Bow's Prairie Connector is going for a U.S. permit decision next October. If a president can pull a permit and a treaty claim doesn't save you, lenders want that risk allocated somewhere. Shippers, government, someone.
+
+NORA: Okay. Quick ones.
+
+MAC: Trican, the frac company. Twenty-twenty-seven budget one sixteen and a half million. Forty-eight million of that is for frac pumps that run a hundred percent on natural gas instead of diesel.
+
+NORA: Fuel savings.
+
+MAC: Fuel savings, and the customers ask for it. Second. B.C.'s new royalty kicks in January first. Five to forty percent, price-linked. Unchanged from the draft.
+
+NORA: We did that one. Dry gas does okay, liquids-rich Montney pays more.
+
+MAC: Right. Third, Ottawa put out draft green-finance rules. Gas power with emissions controls could count as "transition." Comments close February twelfth.
+
+NORA: That's about who can sell green bonds.
+
+MAC: Basically. If gas power gets the label, more money can buy that debt. Last one. Reuters says U.S. shale deals hit about ninety-six billion dollars this year. Bankers think a hundred billion-plus in the next twelve to eighteen months, driven by gas for A-I and L-N-G.
+
+NORA: And we did over forty-eight billion in Canadian oil and gas M-and-A this year.
+
+MAC: Which was a big year for us. And Pacific Link, quickly. Western Standard says Ottawa's targeting approval in September twenty-twenty-seven. That's not new, it's been the target since October. But people are saying it again.
+
+[THE PIT]
+
+NORA: The Pit. Los Bronces first. Quick reminder, JJ. Anglo American's big copper mine outside Santiago. Chile's environment regulator, the S-M-A, got a court to halt it for ten days from the nineteenth, over a discharge to a river.
+
+MAC: And it got worse.
+
+NORA: It got louder. President Kast is now saying he wants maximum sanctions, legal action by the state, and Anglo's top international people to come to Chile.
+
+MAC: That's the president.
+
+NORA: That's the president. The S-M-A also called Anglo's executives in to testify a third time. That was this morning, eight a.m. Chile time. I don't have an outcome.
+
+MAC: How much can they actually fine them?
+
+NORA: The max fine is only about thirteen point eight million U.S.
+
+MAC: For Anglo, that's a rounding error.
+
+NORA: Totally. But the fine isn't the risk. The regulator can also pull the permit or close the operation. And the court only gave the regulator ten days. It asked for thirty.
+
+MAC: So what's the stock doing?
+
+NORA: Anglo was down about three percent in London Monday. Sources don't agree on the exact number. And Teck was down about five in Toronto.
+
+MAC: Teck, because?
+
+NORA: That's my read, not something the reports say. Anglo-Teck still needs China's approval. Anything that makes Anglo look like a messy operator in a country it needs is not great timing.
+
+MAC: Fair. So why care beyond ten days?
+
+NORA: It's a big one for Anglo. And right now it's a political fight, which is harder to model than a fine.
+
+MAC: Watch date?
+
+NORA: Around December twenty-ninth, when the ten days end. Does it restart, or does the regulator ask for more?
+
+MAC: Next.
+
+NORA: Rio Tinto. Rio bought Stellantis's stake in McEwen Copper. Six million shares at thirty-eight dollars. Two twenty-eight million U.S. That was eighteen point two percent. Rio now owns thirty-five point four.
+
+MAC: Stellantis, the car company.
+
+NORA: Yeah. Car makers bought into mines a few years ago to lock in supply. Now one's cashing out.
+
+MAC: What's the asset?
+
+NORA: Los Azules, in Argentina. We covered it last week. Feasibility study, about two hundred five thousand tonnes a year of cathode for the first five years. Capex about three point two billion.
+
+MAC: And the valuation?
+
+NORA: My math. Two twenty-eight over eighteen point two percent is about one and a quarter billion for the whole company. That's a major putting a real price on a development-stage copper project.
+
+MAC: So when McEwen goes to raise money, there's a mark.
+
+NORA: Right. Last week Rob McEwen was lending at twelve percent plus warrants. Now Rio's paying thirty-eight a share. That helps with the next round.
+
+MAC: Okay. Acid. You said there's an acid story.
+
+NORA: There is, and it's yours, JJ. China says it'll resume sulphuric acid exports on January first. That's per S-M-M, a Chinese consultancy. No quotas.
+
+MAC: Why do I care about acid?
+
+NORA: Because you leach copper with it. Cerro Verde has a leach line. You pour acid on crushed oxide ore, the copper goes into solution, then you plate it out as cathode. Acid is one of the biggest costs on that line.
+
+MAC: And Chile imports a lot of acid.
+
+NORA: A lot. So more Chinese acid on the market, cheaper leach costs in South America. One offer was about a hundred eighty dollars a tonne, delivered to a Chinese port. Chinese domestic acid is down more than half since July.
+
+MAC: Who loses?
+
+NORA: Chinese smelters. A smelter makes acid as a by-product. When treatment charges are negative, acid sales are part of how they survive. If acid's cheap, that cushion shrinks.
+
+MAC: So the smelter squeeze keeps squeezing.
+
+NORA: Yeah. And treatment-charge talks for twenty-twenty-seven still aren't settled. Nothing new since the reports from earlier this month.
+
+MAC: Iron ore?
+
+NORA: Iron ore hit eighty-five dollars a tonne in Singapore Monday morning. Lowest since November twenty-twenty-two. Worries about stockpiles building up.
+
+MAC: That's Rio, B-H-P, Vale, Fortescue.
+
+NORA: All of them. Which is partly why Rio is spending on copper.
+
+MAC: Couple of quick ones?
+
+NORA: Skeena closed a hundred twenty-five million dollar sale-leaseback at Eskay Creek. That's their gold-silver mine in B.C. The project's over eighty-five percent built.
+
+MAC: Sale-leaseback, so they sold equipment and rent it back.
+
+NORA: Yeah. It's another way to finance without selling shares, like the streams we've talked about. And Barrick put out a study on Fourmile in Nevada. Headline value about four point two billion. But that depends on turning inferred resources into something firmer.
+
+MAC: Inferred being the least certain category.
+
+NORA: The least certain. One report says without the inferred, the N-P-V goes negative. I couldn't confirm that number in a second source, so call it reported.
+
+MAC: And Freeport?
+
+NORA: Nothing new. Cerro Verde, Grasberg, nothing.
+
+[CLASSROOM]
+
+MAC: Classroom. Priya's here. Priya, welcome back.
+
+PRIYA: Thanks. Happy Christmas week.
+
+MAC: Saturn moved from a borrowing base to a covenant-based loan. JJ's going to hear both terms. What's the difference?
+
+PRIYA: Okay. Most small and mid-sized producers borrow on a reserve-based loan. A borrowing base. The bank looks at your reserves, runs them on the bank's own price deck, and says, you can borrow up to this much.
+
+MAC: And it gets redone.
+
+PRIYA: Usually twice a year. Spring and fall. So if oil falls, the bank reruns the numbers, and your line can shrink. Right when you need it.
+
+NORA: Which is the scary part.
+
+PRIYA: It's very scary. In twenty-twenty, a lot of companies got their line cut in the middle of the crash. You're forced to sell, or issue shares at the bottom.
+
+MAC: And covenant-based?
+
+PRIYA: That's more like how bigger companies borrow. The bank doesn't redo a reserve value. Instead you promise to stay inside a few ratios. Usually debt to EBITDA, maybe interest coverage.
+
+MAC: So the size of the line is fixed.
+
+PRIYA: Fixed. Seven-fifty for Saturn, out to twenty-thirty. As long as you don't break a covenant, the money's there.
+
+NORA: So it's a step up.
+
+PRIYA: It's a sign the banks think you've grown up. Scale, some diversity, lower leverage. Saturn's guiding point eight to one times net debt to EBITDA. That's what makes it possible.
+
+MAC: What's the catch?
+
+PRIYA: If you breach the covenant, it's a default. With a borrowing base the bank just shrinks the line. With covenants, you're negotiating a waiver. So you want lots of room between your ratio and the limit.
+
+MAC: How do you check the room?
+
+PRIYA: Run the downside. Take the eighty-dollar deck, drop it to sixty. What happens to EBITDA? What happens to debt if they keep buying back stock? Where does the ratio go?
+
+NORA: And now the JJ part.
+
+PRIYA: Right. JJ, your Cerro Verde model. Mines don't usually borrow on a borrowing base. Big mines use project finance, or corporate debt at the parent. But the logic's the same.
+
+MAC: How?
+
+PRIYA: Project lenders size the loan off the cash flows from the reserves. They check what's called a loan-life coverage ratio. Basically, the value of cash flows over the life of the loan, divided by the debt.
+
+NORA: And they want a cushion.
+
+PRIYA: They want a cushion. And they want a reserve tail, some reserves left after the loan's paid off. So if your Cerro Verde model has a mine life to twenty-fifty-three, a lender will ask what's left after the last payment. And on what copper price.
+
+MAC: So same question as Saturn's bank. What happens when the price drops?
+
+PRIYA: Always. Lenders care about the downside. Equity cares about the upside. Analysts who can talk both ways are useful.
+
+MAC: And for JPM natural resources specifically?
+
+PRIYA: Your group will see these refinancings all the time. Moving a client from a borrowing base to covenants is a real mandate. Banks compete for it. Someone has to build the deck showing the client can carry it.
+
+NORA: Which is JJ.
+
+PRIYA: Which is JJ.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Priya, Saturn calls, wants to show the market the new loan works. What does JJ build?
+
+PRIYA: Three things. First, a leverage table. Net debt to EBITDA by quarter for twenty-twenty-seven, at sixty, seventy, eighty and ninety W-T-I. With and without buybacks.
+
+MAC: And a W-C-S row.
+
+PRIYA: Yeah. Their deck uses a twenty-dollar discount. Run twenty-two fifty and twenty-five too, see which ratio moves the most.
+
+NORA: Second?
+
+PRIYA: Covenant headroom. How far can EBITDA fall before they breach? Show it as a W-T-I price. "Saturn breaches at X dollars oil." That one line is what the credit people actually read.
+
+MAC: Third?
+
+PRIYA: The deal math. Five hundred million cash for Corex and Viking, at one point six and one point one times run-rate cash flow. Compare it to other Canadian light-oil deals per flowing barrel. Was it cheap because the assets decline fast, or just cheap?
+
+NORA: And for Baytex?
+
+PRIYA: Simple one. Production per share and buybacks per share, before and after. Shrinking makes the growth rate prettier. Show whether per-share numbers actually go up.
+
+MAC: That's the question I'd ask.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Ten-year still about five, FedWatch about eighty-five percent for January. P-C-E and the Bank of Canada tomorrow.
+
+NORA: Heavy oil egress. Still no new W-C-S print after minus twenty-two forty. Saturn budgets twenty. Pacific Link, September twenty-twenty-seven target again. Keystone claim tossed.
+
+MAC: Copper squeeze. Los Bronces is political now, Kast wants maximum sanctions. Copper back under twelve thousand on chips. China sending acid abroad again January first. Treatment charges, nothing new.
+
+NORA: Consolidation. Saturn-Viking closed, finally. Baytex shrinks to grow, two seventy-five million buybacks next year. Greenfire and Advantage, nothing new. Votes January seventh and twelfth.
+
+MAC: Oil price fight. Brent ninety-three, up three percent, on Houthi and Iranian claims. Now an L-N-G tanker hit off the U-A-E.
+
+NORA: A-I trade. Chip bill passed the House three thirty-one to nothing, chip stocks down this morning.
+
+MAC: Streams and financing. Rio marks McEwen Copper at about one and a quarter billion. Skeena sale-leaseback. Gold about thirty-six hundred, near three-week low.
+
+NORA: Freeport. Nothing new.
+
+MAC: West Coast. Nothing new beyond the L-N-G tanker as a reminder why Asia wants Canadian supply.
+
+NORA: Watch this week: P-C-E, Canada G-D-P and the Bank of Canada summary tomorrow. Christmas Eve, the first Ukraine pause, and early close. Around the twenty-ninth, Los Bronces.
+
+[SIGN-OFF]
+
+MAC: That's Tuesday. If someone asks about Saturn, say "they bought barrels at about one times cash flow and got a grown-up loan in the same week."
+
+NORA: And if someone asks about acid, now you know why.
+
+PRIYA: And always ask where the covenant breaks.
+
+MAC: See you tomorrow, JJ.

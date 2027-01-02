@@ -1,0 +1,381 @@
+[Basin & Pit. Wednesday, December 16, 2026. Episode seven. News cutoff about 7:03 a.m. Mountain, Wednesday.]
+
+MAC: Good morning, JJ. Wednesday, December sixteenth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: So it's budget season. Imperial put out its twenty-twenty-seven numbers last night. More barrels, same money. And Pembina put out theirs, which is a very different kind of story. More debt, bigger projects, and a little line about Pacific Link.
+
+NORA: And Reuters says Canadian oil and gas deals this year are the biggest since twenty-fourteen. Priya's back to tell us if the record falls.
+
+MAC: Then copper. Still at a one-year low. And India's smelters want tariffs.
+
+NORA: Which is a weird thing to want when you're the buyer. I'll explain.
+
+MAC: Tape first.
+
+[THE TAPE]
+
+NORA: Tuesday was another bad one. S&P down about one and a third percent. Dow down about one and a half, which is almost eight hundred points. Nasdaq down a bit less, just under one percent.
+
+MAC: Every sector?
+
+NORA: All eleven sectors in the S&P were down, per Trading Economics. And energy, materials and industrials led it.
+
+MAC: Why this time?
+
+NORA: Core producer prices. We talked about it yesterday, up four tenths in November. People read that as the Fed hiking again. Nvidia fell about three and a half percent, to its lowest since May twenty-twenty-five.
+
+MAC: And Oracle?
+
+NORA: Oracle went the other way. Up almost ten percent on its earnings.
+
+MAC: So the market believes Oracle's story and not Nvidia's. Okay.
+
+NORA: Kind of. T-S-X down about a hundred seventy points, half a percent, to about thirty-four two. And this time it was energy. C-N-R-L down almost four percent, Imperial down about four, Cenovus about four, Suncor two.
+
+MAC: Yeah, that's oil hitting a four-month low. We'll get there.
+
+NORA: Banks down a little. And miners were up, because gold bounced Tuesday.
+
+MAC: And then gave it back.
+
+NORA: And then gave it back. Gold's around thirty-six forty this morning, down almost two percent. Silver around forty-two. T-S-X futures a bit lower this morning.
+
+MAC: Data?
+
+NORA: U.S. retail sales came out at eight-thirty Eastern. November was flat. Zero point zero. Which is what people expected. October got revised up to three tenths.
+
+MAC: So, nothing.
+
+NORA: Headline, nothing. Gas station sales fell a lot. But the control group, the bit that feeds into G-D-P, was reportedly up seven tenths, against four expected. That's one source, so, reported.
+
+MAC: So the consumer's fine. Which doesn't help the Fed story either.
+
+NORA: No. And John Williams at the New York Fed said more hikes will likely be needed next year. Markets are pricing a possible hike in January, maybe March too.
+
+MAC: Rates.
+
+NORA: U.S. ten-year about four point eight eight. Canada's ten-year about three point five eight, still near its lowest since August. Loonie's about sixty-nine cents. U.S.-Canada around one forty-four and a half. That's the weakest loonie since February twenty-twenty-five.
+
+MAC: And the U.K.?
+
+NORA: U.K. inflation came in soft. Three point six percent, same as last month, a tenth under forecast. Bank of England decides tomorrow, same day as the E-C-B.
+
+MAC: Oil.
+
+NORA: Tuesday settles, per CNBC. Brent eighty-three seventeen, W-T-I seventy-six oh eight. Both down almost two percent. Lowest since early August.
+
+MAC: And the reason, again, is the surplus.
+
+NORA: The surplus. OPEC said Saudi output fell more than ten percent in November, and oil still fell. The market's trading twenty-twenty-seven, not the Strait of Hormuz.
+
+MAC: Overnight, though, it bounced.
+
+NORA: Yeah. The American Petroleum Institute said U.S. crude stocks fell about one and a half million barrels last week, when people expected a build. A drone hit a tanker loading near Basra, in Iraq. And there's a report a second Qatari L-N-G tanker got damaged near Hormuz.
+
+MAC: So where are we?
+
+NORA: Reuters had Brent about eighty-four, W-T-I about seventy-six seventy, early in Asia. So up about a percent. And U.S. stock futures are up too, S&P and Dow futures around seven tenths, bouncing off eight-month lows.
+
+MAC: W-C-S?
+
+NORA: No new print we could find. Last one was twenty-two forty under, from Monday's coverage.
+
+MAC: Gas.
+
+NORA: Henry Hub about three ninety-eight, up about three percent, on L-N-G export demand. No AECO print. Copper's in the Pit.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. The G-20 wrapped.
+
+NORA: And they did get a statement. The South China Morning Post says leaders adopted what they're calling the Doral Declaration. But Brazil didn't sign on. It fought the trade and energy wording with China.
+
+MAC: And Ukraine?
+
+NORA: Not in it, per that report. Last year's declaration mentioned the war. This one doesn't. Britain takes over the G-20 next, and the twenty-twenty-seven summit's in Manchester.
+
+MAC: Trump and Xi?
+
+NORA: Dinner ran about two and a half hours. Fourth time they've met in person this year. No formal agreements. China's readout says Trump vowed to cooperate on chips, and that U.S. policy on Taiwan hasn't changed.
+
+MAC: That's China's version.
+
+NORA: That's China's version. We haven't seen a U.S. readout. And the trade truce still runs out January tenth.
+
+MAC: Which, chips to China, while Nvidia's dealing with a smuggling probe.
+
+NORA: Right. There are reports the Justice Department subpoenaed Nvidia as a witness in a chip diversion case. Nvidia says it's cooperating. That's from secondary reporting, so take it as reported.
+
+MAC: And us? Carney?
+
+NORA: Carney said he talked to Trump informally at Doral, and it'll take a few more rounds. No deal. And there are reports Trump's warned tariffs on Canadian autos and steel could go up in the new year. We couldn't pin down the details, so, watch that.
+
+MAC: Okay. The Patch.
+
+[THE PATCH]
+
+MAC: So, Imperial. Twenty-twenty-seven guidance, out yesterday afternoon. Spending two to two point two billion. Same as this year.
+
+NORA: And production?
+
+MAC: Upstream four-fifty to four-seventy thousand barrels a day. This year's guidance was about four-forty to four-sixty. So the middle of the range is up about ten thousand barrels a day.
+
+NORA: For the same money.
+
+MAC: For the same money. Kearl, gross, two-eighty-five to two-ninety-five. That's flat with this year. Cold Lake one-sixty-three to one-seventy. Syncrude seventy-eight to eighty-four, that's their share.
+
+NORA: And Kearl's going to three hundred?
+
+MAC: Three hundred thousand gross in twenty-twenty-eight, they say. And refining's up a lot. Three ninety-five to four hundred five thousand barrels a day of throughput. This year was three-seventy to three-eighty.
+
+NORA: Wait, that's twenty-five thousand more barrels through the refineries.
+
+MAC: Yeah. And no big upstream turnarounds next year. One refinery turnaround, Nanticoke, in Ontario, in the second quarter.
+
+NORA: So what's the banker read?
+
+MAC: This is what a mature oil sands company is supposed to look like. Flat capital, a bit more volume, every year. The growth comes from squeezing the plants you already have, not building new ones. Which means the free cash keeps going back to shareholders.
+
+NORA: And the stock fell four percent.
+
+MAC: That was oil, not the budget. The whole group fell. I'd actually argue no-turnaround years are worth more than people think. Turnarounds are where the volume misses come from.
+
+NORA: Okay, Pembina.
+
+MAC: Pembina's the opposite story. Adjusted EBITDA guide four point four to four point seven billion. Fee-based EBITDA up about three percent.
+
+NORA: Fine.
+
+MAC: Fine. But look at the leverage. They see debt to EBITDA at the end of twenty-twenty-seven at three point seven to four times. Strip out the project debt on Cedar L-N-G and their big gas power project, which they call GLEC, and it's three point two to three point five.
+
+NORA: So the projects carry their own debt.
+
+MAC: Right, and that's the whole trick. More on that later. Capital program's about a billion two sixty-five. Backlog over twenty billion, about seven sanctioned. They're targeting five to seven percent a year growth in fee-based EBITDA per share through twenty-thirty.
+
+NORA: And Pacific Link?
+
+MAC: So, this is the line I care about. Pembina has a ten percent economic interest in Pacific Link. That's the proposed million-barrel-a-day oil line to the B.C. coast. And they have an option on up to ten percent more.
+
+NORA: That's new?
+
+MAC: The option's the bit I hadn't seen before. And they say the regulator application's expected early next year. Which lines up with what we had last week, January filing.
+
+NORA: So they want a seat but not the whole bill.
+
+MAC: Exactly. Ten percent, with the right to go to twenty if it actually happens. That's how you get exposure to a forty-billion-dollar project without betting the company. Cedar's late twenty-twenty-eight, by the way.
+
+NORA: One more Pembina number. What do they assume for AECO?
+
+MAC: A dollar ninety-two a gigajoule for their sensitivities. Which is not a bullish number. And they hedged about fifty-five percent of next year's frac spread, at about forty-one sixty-six a barrel, versus forty-six seventy-four on the forward curve.
+
+NORA: Hold on. They hedged below the forward?
+
+MAC: That's the weighted average of hedges they put on over time. Not something they just did. It means they locked in some of next year at prices below where the curve is now. Fine for stability. Costs you a bit if prices hold.
+
+NORA: Okay. M-and-A. Priya.
+
+PRIYA: Hi, JJ. Hi guys.
+
+MAC: Priya, Reuters says it's been a monster year.
+
+PRIYA: It has. Sayer Energy Advisors has Canadian oil and gas deals at more than forty-eight point eight billion dollars as of early December. Up fifty-four percent from last year. Highest since twenty-fourteen.
+
+NORA: And the record?
+
+PRIYA: Fifty-four point seven billion, in twenty-twelve. So we're about six billion short with two weeks left.
+
+MAC: And number of deals?
+
+PRIYA: Seventy-three deals over five million, versus forty-six last year. And the big one, obviously, is Shell buying ARC. About twenty-two billion Canadian. Biggest foreign takeover of a Canadian oil and gas company ever.
+
+NORA: So does it get broken?
+
+PRIYA: Not this year, I don't think. Six billion in two weeks would need something big signing before Christmas, and we haven't seen it. But the interesting bit is next year.
+
+MAC: Go.
+
+PRIYA: So the reasons people gave. High oil since the Iran war started in February. Carney pushing development. And Hormuz making Canadian barrels look safe. Someone at Sayer said it straight, from an energy security perspective, buy production in Canada.
+
+NORA: And the catch?
+
+PRIYA: Fewer targets. The oil sands and the Montney have consolidated a lot. So fewer deals, but bigger ones. Enverus said one or two big deals could set a record almost by themselves.
+
+MAC: Which, for J-P-M, is the business model.
+
+PRIYA: Yeah. And RBC's co-head of energy banking said twenty-twenty-seven could be a big year for shovels in the ground on infrastructure. If the export pipe happens, U.S. and global buyers come back.
+
+NORA: Small thing. Reuters lists Strathcona buying Greenfire as done.
+
+PRIYA: It's not done. It's agreed. Vote's January twelfth, and Robert Logan's fighting it. Advantage votes January seventh.
+
+MAC: Okay. And then the oil price, quickly. The point I want JJ to take away.
+
+NORA: Go.
+
+MAC: A lot of these budgets were put together when W-T-I was in the eighties. It's now mid-to-high seventies. Imperial didn't give us a price deck in the summary we read. But Suncor's deck was seventy W-T-I. So Suncor's fine. The ones that assumed higher are going to look stretched by February.
+
+NORA: That's your view.
+
+MAC: That's my view. Also, energy stocks falling four percent on a two percent oil move. That's the market saying it doesn't believe the eighties.
+
+[THE PIT]
+
+NORA: The Pit. Copper first. Still at a one-year low. Yesterday we had London copper at about eleven four ninety a tonne, lowest since December last year. COMEX is around five twenty-six a pound this morning, about twelve percent down in a month.
+
+MAC: And the record was?
+
+NORA: Six eighty-five, back in September. So about a quarter off the top.
+
+MAC: Same reasons?
+
+NORA: Same reasons. Hawkish Fed, the AI build-out cooling, strong dollar, and Chinese warehouses filling up. Shanghai stocks up by a third in a week, to about forty thousand tonnes. And the White House didn't put on a fifteen percent tariff on refined copper, which people had been trading.
+
+MAC: Okay. India.
+
+NORA: So, this is a fun one. Reuters, via Kitco. India's two big copper smelters, Hindalco and Vedanta, through their industry group, asked the government for import tariffs on copper cathode and wire.
+
+MAC: Cathode being?
+
+NORA: The finished product. Ninety-nine point nine nine percent copper plates that come out of a refinery. And the trade remedies office told the mines ministry back in late November it's under examination, at the pre-initiation stage.
+
+MAC: Which means?
+
+NORA: Which means it's early. Nobody's opened a case. And the metal exchange in India opposed it.
+
+MAC: But why do smelters want a tariff? They're buying copper.
+
+NORA: Right, so this is the lesson. We did T-C-R-Cs last week. A smelter makes money from treatment charges, which the miner pays it to process concentrate. Concentrate's the stuff a mine actually ships. About a quarter to a third copper, plus rock, plus whatever by-products.
+
+MAC: And treatment charges are negative right now.
+
+NORA: Last time we checked, a few weeks back, spot was below minus two hundred a tonne. So the smelter is paying the miner to take its concentrate. India imports more than ninety percent of the concentrate it needs.
+
+MAC: So the smelter's losing on the input side.
+
+NORA: So it has to make it up on the output side. And a tariff on imported cathode means Indian buyers have to pay more for domestic cathode. That's a local premium. It's a smelter trying to move its margin from the miner to the Indian customer.
+
+MAC: And it ties back to Codelco.
+
+NORA: Exactly. Codelco's chair said up to eight hundred million in smelting cash losses this year. Chinese smelters proposing cuts. Now Indian smelters asking for protection. Everyone in the middle of the chain is bleeding.
+
+MAC: So who wins?
+
+NORA: Miners, still. Which sounds backward with copper at a one-year low. But a mine with good concentrate is getting paid to have it processed. The smelters are subsidizing the miners right now.
+
+MAC: Until enough smelters shut.
+
+NORA: Until enough shut. Then T-Cs go back up. That's the cycle. And India's a big deal here. Copper imports about eight hundred sixty thousand tonnes last fiscal year. And the government sees demand of three to three point three million tonnes by twenty-thirty.
+
+MAC: Okay. Gold.
+
+NORA: Gold. I want to give you the bigger picture, because the daily moves are noise. Kitco's twenty-twenty-seven outlook piece. Gold started this year with a rally to fifty-six hundred. Then fell more than thirty percent. Now it's struggling below thirty-seven hundred.
+
+MAC: And silver?
+
+NORA: Silver's around forty-two. It was about a hundred and twenty in January.
+
+MAC: Wow. Okay.
+
+NORA: Yeah. So, here's what a mining M-D would ask you. Gold fell about one point seven percent this morning. How much did a gold miner's margin fall?
+
+MAC: More than one point seven.
+
+NORA: More. Remember Alamos? All-in sustaining cost about nineteen fifty-six. Call it nineteen-fifty.
+
+MAC: All-in sustaining being every cost to keep the mine running at its current size, per ounce.
+
+NORA: Right. So at thirty-six forty gold, the margin's about seventeen hundred an ounce. A one point seven percent drop in gold is about sixty-three dollars. That takes the margin down almost four percent. My math, not theirs.
+
+MAC: That's operating leverage.
+
+NORA: That's operating leverage. Which is why Agnico, Wheaton and Kinross were down about two percent before the open, more than gold. And a miner with higher costs gets hit harder. The streamers less, because their costs are fixed by the contract.
+
+MAC: Freeport?
+
+NORA: Nothing new. Still copper at a one-year low going into quarter-end, which hits provisional pricing. We talked about that Monday. Anglo-Teck, nothing from China either.
+
+[CLASSROOM]
+
+MAC: Classroom. Let's do the Imperial thing properly. Maintenance capital versus growth capital.
+
+NORA: Go.
+
+MAC: Every barrel you produce, the reservoir wants back. In oil sands it's slower, but plants wear out, mine faces move, steam chambers mature. Maintenance capital, or sustaining capital, is what you spend just to stay flat. Growth capital is anything on top.
+
+NORA: And companies don't split it out neatly.
+
+MAC: Usually not. So you back into it. Imperial spends about two billion, gets about ten thousand barrels a day more. If most of that two billion is sustaining, then the growth was nearly free. That's the bull case.
+
+NORA: And on the mining side, it's the same split.
+
+MAC: Same thing. JJ, this is your Cerro Verde model. You've got sustaining capex, which is the cost to keep the mill fed. Tailings, equipment replacement, pushbacks of the pit.
+
+NORA: Pushback meaning?
+
+MAC: Cutting the pit wall back so you can go deeper. You have to move waste rock before you get to ore. That's the strip ratio we talked about. And then expansion capex is separate.
+
+NORA: And why does the split matter for value?
+
+MAC: Two reasons. One, AISC, all-in sustaining cost, only includes the sustaining part. So if a company calls something growth that's really sustaining, its AISC looks better than it is.
+
+NORA: Classic trick.
+
+MAC: Classic. Two, in a NAV, sustaining capital runs every year to the end of the mine. Growth capital is lumpy and up front. If you get the sustaining number wrong by ten percent, you're wrong every year for twenty years.
+
+NORA: So for Cerro Verde, what do you check?
+
+MAC: Sustaining capex per tonne milled, over time. If it creeps up as the pit gets deeper, that's normal, but it should be in your model. A flat number for twenty years is a red flag. Same with Imperial. Sustaining capex per flowing barrel.
+
+NORA: Good. That's a real one.
+
+[IF YOU GOT STAFFED ON THIS]
+
+NORA: If you got staffed on this.
+
+MAC: Pembina. Say you're on a team pitching them financing for one of those projects. First thing they'd ask you to build?
+
+NORA: A leverage bridge.
+
+MAC: A leverage bridge. Start at today's debt to EBITDA. Then step by step. Add the project debt, Cedar, the power project. Add the EBITDA those projects will make, but only when they're actually running. Cedar's late twenty-twenty-eight.
+
+NORA: So the debt shows up before the EBITDA.
+
+MAC: Exactly, that's why leverage peaks in the middle. Then you show it two ways. With the project debt and without. Pembina already does that, three point seven to four, or three point two to three point five.
+
+NORA: And the question you're really answering?
+
+MAC: Whether the rating agencies treat that project debt as Pembina's problem or not. Non-recourse debt, meaning the lenders can only go after the project, not the parent. If the agencies see it that way, the leverage number they care about is the lower one. That's the slide the M-D will spend the most time on.
+
+NORA: And then a sensitivity on AECO.
+
+MAC: Yeah. One ninety-two is their number. Show them at a dollar fifty and at three.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker.
+
+MAC: Rates. U.S. retail flat, core P-P-I hot, Williams says more hikes likely. Bank of England and E-C-B tomorrow. Fed and Bank of Canada January twenty-seventh.
+
+NORA: Heavy oil. No new W-C-S print. Pembina's now got an option to double its Pacific Link stake. Filing early next year.
+
+MAC: Copper. Still a one-year low. India's smelters want tariffs. Everyone in the middle of the chain is losing money. Anglo-Teck, still waiting on China.
+
+NORA: Consolidation. Forty-eight point eight billion of Canadian deals this year, second best on record so far. Advantage votes January seventh, Greenfire January twelfth. Tidewater and the Saturn deal close Friday.
+
+MAC: Oil price. Four-month low Tuesday, bounced on a stock draw and more tanker attacks. Government inventory numbers today.
+
+NORA: AI. Oracle up ten, Nvidia at a low since May last year. Micron Thursday. Texas regulators Thursday.
+
+MAC: Streams. Nothing new. But silver's at forty-two, so that Kennecott stream Franco bought last week looks well timed.
+
+NORA: Freeport. Nothing new.
+
+MAC: And watch: the January auto tariff talk, and whether Trump's chip comments show up in a U.S. readout.
+
+[SIGN-OFF]
+
+NORA: That's Wednesday. If anyone asks about Imperial, say "more barrels, same money." That's the whole thing.
+
+MAC: See you tomorrow, JJ.

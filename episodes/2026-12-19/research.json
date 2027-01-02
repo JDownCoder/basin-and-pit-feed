@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-19",
+ "cutoff_utc": "2026-12-19T14:03:00Z",
+ "status": "fact-checked",
+ "items": [
+  {
+   "id": "M1",
+   "topic": "US closes Fri Dec 18",
+   "facts": "S&P 500 7,301.33 +104.73 (+1.5%); Dow 49,574.63 +600.84 (+1.2%); Nasdaq 24,888.18 +468 (+1.9%); Russell 2000 2,687.17 +0.7%",
+   "source": "AP via WTOP",
+   "url": "https://wtop.com/news/2026/12/how-major-us-stock-indexes-fared-friday-12-18-2026"
+  },
+  {
+   "id": "M2",
+   "topic": "US closes Thu Dec 17",
+   "facts": "S&P 7,196.60 +3.2%; Dow 48,973.79 +1,057.37 (+2.2%); Nasdaq 24,420.18 +4.1%; best session since Nov 23",
+   "source": "AP via La Nacion; Finviz",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12172026-nid17122026/"
+  },
+  {
+   "id": "M3",
+   "topic": "US week",
+   "facts": "Prior Fri Dec 11 S&P 7,066.17 (snippet + our Dec 12 episode). Week ~+3.3% S&P, own calc, flagged.",
+   "source": "AP snippet, own calc",
+   "url": ""
+  },
+  {
+   "id": "M4",
+   "topic": "TSX Fri",
+   "facts": "34,779.31 +249.22 (+0.7%); energy +2.4%, tech +1.4% (BlackBerry +8.7%), materials -0.2%, Transat -14.7% to 31-yr low on jet fuel; weekly change CONFLICT (small gain vs -0.2%)",
+   "source": "iux24 / squawknews",
+   "url": "https://www.iux24.com/news/tsx-rises-on-friday-to-secure-weekly-gain-as-investors-buy-the-dip-20261218/"
+  },
+  {
+   "id": "M5",
+   "topic": "Canada Oct retail",
+   "facts": "-1.0% m/m to $74.4B; volume -1.3%; core -0.7%; autos -2.5%; gas stations +1.1%; 9 provinces down; Nov advance -0.2%",
+   "source": "StatCan Daily",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261218/dq261218a-eng.htm"
+  },
+  {
+   "id": "M6",
+   "topic": "Yields/Fed",
+   "facts": "US10y 4.98 Fri, +9bp week; Jan hike 85%, March 60% (TE); CME FedWatch 85% Jan hike (Reuters/Kitco); Goolsbee: AI investment driving price pressure; PCE next week",
+   "source": "Trading Economics; Reuters via Kitco",
+   "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+  },
+  {
+   "id": "M7",
+   "topic": "USD/CAD",
+   "facts": "1.4429-1.4432 Dec 18; dollar on track for longest winning streak in 3+ years (Reuters)",
+   "source": "Trading Economics; Reuters via Kitco",
+   "url": "https://tradingeconomics.com/canada/currency"
+  },
+  {
+   "id": "M8",
+   "topic": "Oil Fri",
+   "facts": "WTI Jan 81.25 (-0.26); Brent Feb 90.02 (+0.36); week WTI +5.25%, Brent +6.2% (snippets EnergyNow/Nation Thailand); Brent week low 82.61 (snippet); Thu settles Brent 89.66, WTI 81.51 (+4%)",
+   "source": "Trading Economics; EnergyNow snippet; CNBC",
+   "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+  },
+  {
+   "id": "M9",
+   "topic": "Gold/silver",
+   "facts": "Spot gold -1.1% to 3,655.27 at 1224 GMT, ~-2% week, second weekly fall; silver -1.9% 42.61; closes metalcharts gold 3,657.90, silver 42.90; Swiss Nov gold exports +16% m/m to 125.8t",
+   "source": "Reuters via Kitco; metalcharts",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/gold-heads-second-straight-weekly-fall-hawkish-fed-signals-dollar"
+  },
+  {
+   "id": "M10",
+   "topic": "Copper",
+   "facts": "COMEX 5.38 (TE) or 5.47 (metalcharts), down ~0.4-0.5% Fri; LME not found; DRC 45 producers export suspension; China import premiums near record",
+   "source": "Trading Economics; metalcharts",
+   "url": "https://tradingeconomics.com/commodity/copper"
+  },
+  {
+   "id": "M11",
+   "topic": "Micron Fri",
+   "facts": "Reportedly fell ~8% Fri after Q2 guide $68B (SNIPPET-ONLY)",
+   "source": "snippets",
+   "url": ""
+  },
+  {
+   "id": "E1",
+   "topic": "Iran tankers",
+   "facts": "Iran hit >=8 tankers Thu Dec 17, most in a day since war began Feb; 6 crude; Basra drones; Waterer: risk premium not disruption",
+   "source": "CNBC; BOE/Reuters",
+   "url": "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html"
+  },
+  {
+   "id": "E2",
+   "topic": "Tidewater closes",
+   "facts": "Closed Dec 18. 0.88 Midstream sh per Renewables sh; 12,852,158 new shares; 64/36 ownership; stake 62%->100%; $350M facilities ($250M revolver stepping to $220M by Mar 31 2027 + $100M term); 2027 adj EBITDA $330-360M incl $30-40M expected CFR amendment benefit (75-day consultation, credit $300-400); capex $35-45M; hedges ~30% renewables, ~70% refinery crack; SAF FID H1 2027; net debt down >$145M in 12 mo",
+   "source": "BOE Report press release",
+   "url": "https://boereport.com/2026/12/18/tidewater-midstream-and-tidewater-renewables-announce-closing-of-combination-transaction-debt-refinancing-director-appointment-and-2027-guidance/"
+  },
+  {
+   "id": "E3",
+   "topic": "South Bow Grand Rapids",
+   "facts": "US$640M (C$920M) for PetroChina's 50%; +US$75M EBITDA, +US$60M DCF; close Q1 2027; leverage 4.3x, target 4.0x; litigation settled on close; termination fee US$35M; 461 km, contracts to 2043",
+   "source": "BOE Report Dec 17",
+   "url": "https://boereport.com/2026/12/17/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/"
+  },
+  {
+   "id": "E4",
+   "topic": "Kelt 2027",
+   "facts": "capex $470M vs $395M; 65-67k boe/d (+31%); AFFO $525M; YE net debt $94M; WTI 72, AECO 2.20",
+   "source": "BOE wrap Dec 17",
+   "url": "https://boereport.com/2026/12/17/boe-report-daily-wrap-building-canada-strong-act-becomes-law-kelt-unveils-2027-capital-budget-and-waseca-oil-production-surges-fivefold/"
+  },
+  {
+   "id": "E5",
+   "topic": "C-39 / Waseca / ATB",
+   "facts": "C-39 Royal Assent, Senate 58-21; one-year federal reviews; Waseca ~25k (Jul 2020) to ~125k bbl/d (Oct 2026); ATB AB GDP 2.6% 2027 vs Canada 1.9%",
+   "source": "BOE wrap Dec 17",
+   "url": "same as E4"
+  },
+  {
+   "id": "E6",
+   "topic": "Cdn M&A",
+   "facts": ">$48.8B 2026 through early Dec, +54%; 73 deals vs 46; record $54.7B 2012; Shell-ARC $22B ~45% of value",
+   "source": "BOE wrap Dec 16 (Reuters/Sayer)",
+   "url": "https://boereport.com/2026/12/16/boe-report-daily-wrap-canadian-oil-and-gas-ma-reaches-48-8-billion-ovintiv-and-canadian-natural-dominate-top-well-report-and-cenovus-announces-coo-succession/"
+  },
+  {
+   "id": "E7",
+   "topic": "B.C. Clean Energy Act",
+   "facts": "Clean requirement 100% -> 93%; BC Hydro/FortisBC flexibility for gas-fired power; GHG priority dropped (Dec 18)",
+   "source": "BOE Report",
+   "url": "https://boereport.com/2026/12/18/b-c-government-to-amend-clean-energy-act-remove-green-power-generation-requirement/"
+  },
+  {
+   "id": "E8",
+   "topic": "Rigs / ND / Goldman",
+   "facts": "US rigs +4 to 612, highest since Apr 2024, oil 476, gas 126; ND 20-50k bbl/d offline organic chloride; Goldman: freight high until conflict ends, 2027 Brent-WTI $7",
+   "source": "BOE wrap Dec 18",
+   "url": "https://boereport.com/2026/12/18/boe-report-daily-wrap-b-c-opens-door-to-natural-gas-power-generation-tidewater-unveils-2027-guidance-and-diamondback-closes-double-eagle-acquisition/"
+  },
+  {
+   "id": "E9",
+   "topic": "Diamondback",
+   "facts": "Closed Double Eagle: US$2.15B cash + ~15.56M shares; 176k net acres; 92k boe/d 2027E",
+   "source": "BOE Report",
+   "url": "https://boereport.com/2026/12/18/diamondback-energy-inc-announces-closing-of-double-eagle-acquisition-2/"
+  },
+  {
+   "id": "E10",
+   "topic": "Gaps",
+   "facts": "No WCS/AECO print found; Saturn-Viking close NOT confirmed; nothing on Advantage, Greenfire; Lee-Trump no readout",
+   "source": "",
+   "url": ""
+  },
+  {
+   "id": "P1",
+   "topic": "Sprott-Yellow Cake",
+   "facts": "SPUT to acquire Yellow Cake ~GBP1.46B ($1.87B), 11% premium to Thu close, implies GBP5.81; combined ~$10B, 106M lb; Sprott 81.7M lb, net assets $7.43B; discounts to NAV Thu ~16% Sprott, ~24% YCA; YCA +5.7% to GBP5.56 Fri; SPUT -1.3% to $17.85; firm offer by Jan 15; spot U +10% YTD, term +14% record; Talbot: doesn't impact spot",
+   "source": "Northern Miner Dec 18",
+   "url": "https://www.northernminer.com/news/sprott-yellow-cake-eye-10b-uranium-fund/1003903693/"
+  },
+  {
+   "id": "P2",
+   "topic": "Codelco Chuquicamata",
+   "facts": "Weighs pit extension to 2038 (+9 yrs), current plan ends H1 2029; underground 70k t/d vs 140k expected by 2026; 148,600t 9M 2026 -12.4%; $3B writedown; Codelco ~1.2Mt 2026 and 2027; restructuring plan January; 'Chuquicamata is not closing'",
+   "source": "Northern Miner Dec 17",
+   "url": "https://www.northernminer.com/news/codelco-weighs-extending-chuquicamata-pit-to-2038/1003903646/"
+  },
+  {
+   "id": "P3",
+   "topic": "Wheaton-Gold X2",
+   "facts": "$50M for 1.25% NSR on Moss (NW Ont.), steps to 0.625% after 3.6Moz; buyback if >=$500M stream agreed before commercial processing: repay + 15% IRR + 125% of gold price gain; PEA C$2B capex, NPV5 C$2.23B, IRR 22% at $2,750 gold, 13.2 yrs; mcap ~C$558M",
+   "source": "Northern Miner Dec 18",
+   "url": "https://www.northernminer.com/news/wheatons-gold-x2-deal-opens-door-to-500m-stream/1003903678/"
+  },
+  {
+   "id": "P4",
+   "topic": "Alberta lithium royalty",
+   "facts": "2-yr holiday for new brine projects, then 1% gross 5 yrs, 5% 3 yrs, then 9%; from Jan 1; Sask 3% life; on $100M sales AB $20M first decade vs SK $24M; E3 -2% to 49c, ~$49M mcap; Clearwater 12kt LCE stage 1",
+   "source": "Northern Miner Dec 18",
+   "url": "https://www.northernminer.com/news/alberta-proposes-two-year-lithium-royalty-holiday/1003903687/"
+  },
+  {
+   "id": "P5",
+   "topic": "FM-Endeavour",
+   "facts": "0.752 FM sh + C$0.0001; $8.85 = 32% premium; EDR holders ~31%; ~$2.6B; Q2 2027 close; ~37M AgEq oz",
+   "source": "GlobeNewswire Dec 16",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422415/0/en/index.html"
+  },
+  {
+   "id": "P6",
+   "topic": "Lobito copper",
+   "facts": "12,000t cathode reached New Orleans Dec 9 via Lobito corridor; DFC $553M loan",
+   "source": "Reuters via Kitco Dec 17",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-17/us-receives-first-direct-bulk-copper-shipment-angola"
+  },
+  {
+   "id": "P7",
+   "topic": "Other NM headlines",
+   "facts": "I-80 Cove capex more than doubles (headline); Copper Fox Van Dyke $913M value (headline); Freeport/Cerro Verde/Anglo-Teck: nothing new found",
+   "source": "Northern Miner",
+   "url": "https://www.northernminer.com/"
+  },
+  {
+   "id": "G1",
+   "topic": "Canada-US trade",
+   "facts": "G20 Doral: Carney no substantial progress, 'landing zone'; Greer 'five-yard line', autos/steel/aluminum; Carney: 'We'll see about that' on Jan 1 auto tariffs; won't sign bad deal; 50% Jan 1 (snippet)",
+   "source": "CP24 live blog",
+   "url": "https://www.cp24.com/news/world/2026/12/14/carney-trump-in-miami-for-g20-meeting-as-steeper-auto-tariffs-loom-live-updates-here/"
+  },
+  {
+   "id": "G2",
+   "topic": "Trump-Xi",
+   "facts": "Dinner ~2.5h, no deals; truce expires Jan 10; Doral Declaration 19 of 21, Brazil refused (AP snippet)",
+   "source": "AP via WSB-TV",
+   "url": "https://www.wsbtv.com/news/politics/trump-gives-xi-vip/OZVZRBTSG452LLZSWUFAASRQOM/"
+  },
+  {
+   "id": "G3",
+   "topic": "Ukraine",
+   "facts": "Largest prisoner swap: 1,002 each over two days (snippet); Russia truces Dec 24-26, Dec 31-Jan 2, Jan 6-8 (snippet); Russian refinery runs ~half capacity (CNBC)",
+   "source": "Al Jazeera/OPB snippets; CNBC",
+   "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"
+  },
+  {
+   "id": "G4",
+   "topic": "Lee-Trump",
+   "facts": "4th summit at Mar-a-Lago; agenda $350B investment, shipbuilding, Alaska LNG; WH: Korean Alaska LNG participation subject to commercial review; no readout before cutoff",
+   "source": "Korea Times / Seoul Economic Daily",
+   "url": "https://www.koreatimes.co.kr/foreignaffairs/20261219/white-house-highlights-s-korean-investment-commitments-ahead-of-lee-trump-summit"
+  }
+ ],
+ "factcheck": {
+  "M1": "CONFIRMED",
+  "M4": "daily CONFIRMED; weekly unresolved (~flat); Transat UNCONFIRMED, not aired",
+  "M5": "CONFIRMED (7 of 9 subsectors down)",
+  "M6": "CONFIRMED (TE, Reuters/Kitco)",
+  "M7": "dollar streak CONFIRMED; USD/CAD from TE only",
+  "M8": "Brent 90.02 CONFIRMED (TE, conflicting 90.48); weekly ~5% (not 6.2); WTI 81.25 TE only",
+  "M9": "CONFIRMED (Reuters via Kitco)",
+  "M10": "COMEX ~5.4 unresolved (5.38 vs 5.47); LME Fri not found",
+  "M11": "Fri move UNCONFIRMED; >5% AH Thu confirmed; aired that way",
+  "E2": "CONFIRMED; CFR $30-40M listed separately, inclusion in EBITDA guide unclear; 75-day/$300-400 not in checked text, not aired; SAF FID 'potential'",
+  "E3": "CONFIRMED; 4.3x at Sep 30, ~4.3x YE2027",
+  "E7": "CONFIRMED",
+  "P1": "CONFIRMED",
+  "P2": "CONFIRMED (extension under study; 1.2Mt = chairman expectation)",
+  "P3": "CONFIRMED",
+  "P4": "CONFIRMED (proposal; $100M example is NM calc)",
+  "G1": "CONFIRMED except 50% tariff (dropped)",
+  "G3": "500 each side (not 1,002); truce dates unsourced, not aired",
+  "not_checked": "M2,E1,E4-E6,E8-E10,P5-P7,G2,G4 (sourced by beat agents from fetched pages)"
+ }
+}

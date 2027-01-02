@@ -1,0 +1,427 @@
+[Basin & Pit. Friday, January 1, 2027. Episode twenty-three. News cutoff about 8:04 a.m. Alberta time, Friday. New Year's Day. North American markets shut, reopen Monday.]
+
+MAC: Good morning, JJ. Happy New Year. Friday, January first, twenty-twenty-seven. Basin and Pit. I'm Mac.
+
+NORA: I'm Nora. Happy New Year.
+
+MAC: Markets are closed today, so nothing's moving. But a lot happened between our show yesterday and midnight.
+
+NORA: Like, a lot.
+
+MAC: So, today. Trump raised the auto tariff on Canada last night. Thirty-five percent, not the fifty he threatened. We'll get into why that's kind of good news and kind of not.
+
+NORA: Then how the year closed. Oil finished up almost fifty percent. Gold had its worst year since twenty-thirteen. And copper turned a losing year into a winner in one afternoon.
+
+MAC: Plus the copper tariff actually kicked in this morning, and a bunch of other stuff switched on at midnight.
+
+NORA: And because it's a holiday, a longer classroom. The discount rate. Where the eight percent in your model comes from, and what a year of the ten-year going up a full point did to it.
+
+MAC: The tape.
+
+[THE TAPE]
+
+MAC: Thursday, the last day of the year. Wall Street down a fourth straight day. S&P down about nine-tenths of a percent, to seventy-two sixty-six. Dow down about four hundred forty, to about forty-nine five twenty. Nasdaq down one percent.
+
+NORA: So the Dow's under fifty thousand to end the year.
+
+MAC: Under fifty. For twenty-twenty-six, the S&P finished up about six percent. Dow up about three. Nasdaq up about five and a half.
+
+NORA: That's... fine? That's a meh year.
+
+MAC: Reuters called it the weakest year since twenty-twenty-two. And think about what it had to fight. Two Fed hikes, and the ten-year up a full point.
+
+NORA: Toronto?
+
+MAC: T-S-X down about four-tenths, to thirty-five thousand one seventy-three. For the year, up about eleven percent. Third straight double-digit year. And it beat New York by about five points.
+
+NORA: Oil and banks.
+
+MAC: Oil and banks. Energy in the T-S-X was up more than forty percent on the year. That one's reported, I'd want the index sheet before I put it in a pitch book. Suncor up more than sixty, C-N-Q up more than forty.
+
+NORA: Rates.
+
+MAC: The big one. The U.S. ten-year finished the year at about five-twenty. Treasury's own number. Up fifteen basis points on the day, and about a hundred on the year.
+
+NORA: A hundred on the year.
+
+MAC: A hundred. And that's the first year-end above five-ten since two thousand. The two-year's basically at five now, about four ninety-eight. The thirty-year about five sixty.
+
+NORA: And Canada?
+
+MAC: Canada ten-year about three eighty-three, up about eleven on the day. So the gap to the U.S. is still about a hundred and forty basis points. Which is why the loonie's where it is.
+
+NORA: Which is where?
+
+MAC: Bank of Canada's rate yesterday, one forty-four thirty-four. About sixty-nine cents U.S. Down about five percent on the year. Then the auto news landed after the close, so Monday could be ugly.
+
+NORA: Fed?
+
+MAC: Markets price about eighty-five to eighty-seven percent odds of another hike on January twenty-seventh. Bank of Canada's the same day.
+
+NORA: Okay. Commodities.
+
+MAC: Oil, huge last day. Brent March settled about ninety thirty, up seven percent in one day. W-T-I February about eighty eighty-seven, up almost six. That's the Iran strike reports. For the year, Brent's up about forty-eight percent, W-T-I about forty-one. Biggest annual gain since twenty-twenty-one.
+
+NORA: And W-C-S?
+
+MAC: About twenty-four under. That's one source, and I couldn't confirm Thursday's print. So call it a mid-fifties barrel in Hardisty. That's our math, not a traded price.
+
+NORA: Gas?
+
+MAC: Going the other way. Henry Hub February settled about two sixty-nine. Down about twenty-seven percent on the year. First annual drop in three years. No AECO print I could find. It's a holiday.
+
+NORA: My side. Gold was about thirty-five seventy-six late in New York, up a bit on the day. But down about seventeen percent on the year. Worst since twenty-thirteen. It's about thirty-six percent below the record from last January.
+
+MAC: Thirty-six percent. Wow.
+
+NORA: Silver's worse. About forty-two bucks, down more than forty percent. BullionVault says worst since nineteen eighty-one.
+
+MAC: That's higher rates and a strong dollar.
+
+NORA: Exactly that. Gold pays no interest, so when the ten-year pays you five, holding gold costs more. And the U.S. dollar index was up about nine percent on the year. Best since twenty-fifteen.
+
+MAC: And copper?
+
+NORA: Copper, we'll do in the Pit. The short version is COMEX settled up ten percent.
+
+MAC: Ten percent in a day.
+
+NORA: Ten. Bitcoin, about forty-nine thousand, down a bit over forty percent on the year. U.S. jobless claims were a hundred eighty-eight thousand, still low. And China's official factory survey was forty-nine and a half. Third month shrinking.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane, except it's kind of in our lane today. The auto tariff.
+
+NORA: Go.
+
+MAC: Last night, New Year's Eve, Trump signed a proclamation raising the tariff on Canadian cars and auto parts from twenty-five percent to thirty-five.
+
+NORA: Not fifty.
+
+MAC: Not fifty. The fifty was the threat from August. And it looks narrower than that threat. Big trucks don't appear to be in it.
+
+NORA: When does it bite?
+
+MAC: That's the catch. It's not in force yet. It starts within a week after the Commerce Department publishes a notice in the Federal Register. And as of Thursday night, there wasn't one.
+
+NORA: So there's a window.
+
+MAC: There's a window. And for cars that qualify under the trade deal, C-U-S-M-A, the tariff only hits the non-American content. Reuters says the White House posted the number, deleted it, then posted it again.
+
+NORA: Very calm.
+
+MAC: Very calm. Carney called it "entirely unjustified," and said Canada "will not hesitate" to act if it goes ahead. Nothing specific yet. Doug Ford wants a matching thirty-five on American cars.
+
+NORA: And Trump?
+
+MAC: Trump told people at his party they'd "probably make a deal with Canada." That's reported, so take it loosely.
+
+NORA: Why does an energy banker care?
+
+MAC: Two ways. One, the loonie. Tariffs hit Canadian growth, and that pushes the Bank of Canada to go slower than the Fed, and a weaker loonie helps the producers you'll cover. Their costs are in Canadian dollars, their oil is priced in U.S. dollars.
+
+NORA: And two?
+
+MAC: Two, leverage. Canada sells the U.S. about ninety percent of its crude exports. We flagged that last week. My view, energy's the card people will start talking about. Nobody's touched it yet. But watch the language.
+
+NORA: Okay. Quick ones. Iran. Trump said Thursday there's "nothing imminent" on new strikes, and also that if they were going to do it, they wouldn't tell you.
+
+MAC: Helpful.
+
+NORA: Iran's foreign minister said they're "more prepared than ever." And the one to watch. Korean press, citing Axios, says Tehran's expecting foreign ministers from Qatar, Turkey, Saudi, Egypt and Pakistan on Sunday. One source, so, reportedly.
+
+MAC: So Monday's oil open depends on Sunday.
+
+NORA: Pretty much. Ukraine. The New Year pause runs to January second. Each side freed three hundred fifty prisoners Thursday. Another swap of about five hundred Ukrainians is pencilled in for January seventh. Both sides say the other broke the pause thousands of times, and nobody can check.
+
+MAC: And A-I.
+
+NORA: The big labs, OpenAI, Anthropic, Meta and others, hit a White House deadline to hire outside safety auditors. It's voluntary. Nobody's defined "safe" yet. Congress wants the C-E-Os at a hearing.
+
+MAC: And home.
+
+NORA: Alberta. Reported, so check it, but the provincial fuel tax stays at zero through March, and the new no-fault car insurance starts for crashes from today.
+
+[THE PATCH]
+
+MAC: The Patch. And first, the year in oil, because it changes every budget you'll read this month.
+
+NORA: Forty-eight percent.
+
+MAC: Brent up forty-eight percent in twenty-twenty-six. But the thing I want you to hold is the gap. Brent's about ninety. The Reuters poll we talked about yesterday, twenty-nine analysts, has twenty-twenty-seven Brent averaging about eighty-two. W-T-I about seventy-seven.
+
+NORA: So the street thinks it fades.
+
+MAC: The street thinks it fades about eight bucks. The poll sees a surplus of about two and a half million barrels a day. So spot is pricing war, and the deck is pricing supply.
+
+NORA: Which one's right?
+
+MAC: My view? Nobody should budget off ninety. The producers we follow set their decks around seventy to eighty W-T-I. We had Baytex at seventy, Saturn at eighty. Spot's at eighty-one. So everyone's deck is under spot right now.
+
+NORA: That's good for them.
+
+MAC: It's good for this quarter. Free cash flow beats, buybacks go up. But if you're advising on an M-and-A deal, a seller wants you to value it at spot, and a buyer wants the back of the curve. We said that about Advantage.
+
+NORA: And the war premium. More tanker stuff?
+
+MAC: Iran claims more tankers hit mines in Hormuz. Reuters can't verify it. Then separately, the Saudi-led coalition in Yemen says the Houthis have started laying naval mines in the southern Red Sea. It says it found and cleared twenty-six.
+
+NORA: Twenty-six.
+
+MAC: So that's a second chokepoint with mines in it. That part's from the coalition, not an Iranian claim.
+
+NORA: And Canada?
+
+MAC: Canada's barrel. W-C-S about twenty-four under. It's been over twenty under all of December. Remember, a big Brent rally doesn't all reach Hardisty. Some of it leaks out through the discount.
+
+NORA: Story two.
+
+MAC: Gas, and B.C. So Henry Hub down twenty-seven percent on the year. And the weird part is U.S. L-N-G exports are on track for a record in December. About twelve and a half million tonnes, preliminary, L-S-E-G data via Reuters.
+
+NORA: Record exports and the price still falls.
+
+MAC: Because production's also a record. Lower forty-eight output about a hundred sixteen B-C-F a day in December. Storage is well above normal. Supply's just winning.
+
+NORA: And B.C.?
+
+MAC: B.C.'s new royalty system starts today. We've done it a few times. Five percent minimum while a new well pays back its cost, then it floats with price, up to forty percent. Old wells spud by yesterday keep the old flat rate.
+
+NORA: And with gas at two sixty-nine?
+
+MAC: At these prices, the float barely kicks in. So today it's a non-event for cash flow. It matters when gas recovers. The province says about five hundred million extra over five years at current prices.
+
+NORA: So what do you do with it?
+
+MAC: Every B.C. Montney model needs a new royalty line from today. Pre-payout, post-payout, price-linked. If someone hands you an old model with a flat rate on new wells, it's wrong.
+
+NORA: Story three. You said small caps.
+
+MAC: Yeah, a little one that teaches something. Fiddlehead Resources, small Alberta name. Its eleven point nine five million dollar loan was due yesterday. The lender extended it a year, to the end of twenty-twenty-seven.
+
+NORA: Nice of them.
+
+MAC: Kind of. The rate drops from eighteen percent to ten. But there are conditions. They have to spud a horizontal well by May thirtieth, and another by December first. And raise money. And the lender gets five million shares as a fee.
+
+NORA: Eighteen percent. Wow.
+
+MAC: That's distressed money. And the structure's the lesson. It's called an extend-and-amend. The lender doesn't want to foreclose on a small producer on New Year's Eve. So they push the date, cut the rate, and tie it to drilling. Drill or default.
+
+NORA: And they take equity.
+
+MAC: A little equity kicker. Same night, Prospera Energy, a Saskatchewan heavy oil name, said it's restarting a field and raising up to a million dollars at one cent a share.
+
+NORA: One cent.
+
+MAC: One cent. Plus a share consolidation of up to a hundred to one. So at the top of the market, with oil up forty percent, there's still a tail of small names living loan to loan.
+
+NORA: Why should JJ care? He's not lending to Fiddlehead.
+
+MAC: Because in a downturn, this is half the work. Forbearance, amendments, rescue financings. And big producers buy these assets cheap. Someone has to price them.
+
+NORA: Okay. Anything on the deals?
+
+MAC: Nothing new. Advantage votes January seventh, the thirteen fifty-five cash offer. Greenfire January twelfth. Ensign's forty-five million dollar Argentina sale we did yesterday. And Canacol's still stuck. Colombia's regulator rejected the Alberta court ruling, and the buyers are waiting on that.
+
+NORA: And the big pipes?
+
+MAC: January is filing month. Pacific Link goes to the major projects office this month. The Canadian Press has it at about thirty-five to forty-seven billion, one million barrels a day, start-up as early as twenty-thirty-two. Pembina takes ten percent to start.
+
+NORA: Twenty-thirty-two.
+
+MAC: So when you hear it, don't think twenty-twenty-seven cash flow. Think twenty-twenty-seven permits.
+
+[THE PIT]
+
+NORA: The Pit. The U.S. tariff on refined copper is in force as of this morning. Fifteen percent, thirty percent from next January.
+
+MAC: And yesterday was wild.
+
+NORA: Yesterday was wild. COMEX March, that's New York, was up as much as eighteen and a half percent, to about six fifty a pound. Then it came back and settled about six-oh-three. Up ten percent on the day.
+
+MAC: And London?
+
+NORA: L-M-E three-month was up as much as nine percent, then gave most of it back. Northern Miner had it up about four and a half percent at about twelve thousand five hundred. No clean closing price yet, so I'll leave it there.
+
+MAC: So New York went up more than London.
+
+NORA: Which is exactly the thing we said to watch yesterday. Not the price, the gap. The premium for copper in the U.S. over London was about seventy-five dollars a tonne on Wednesday. At Thursday's high it was over twelve hundred.
+
+MAC: From seventy-five to twelve hundred in a day.
+
+NORA: Then it narrowed back below fifteen percent. So the market's saying the tariff is real, but a lot of copper's already sitting in the U.S. About one point seven million tonnes of refined stocks, that's CRU.
+
+MAC: Because people front-ran it all year.
+
+NORA: All year. And that's the setup for twenty-twenty-seven. If U.S. imports slow down while they burn those stocks, the premium could sag for a while even with the tariff.
+
+MAC: And the year? You said it flipped.
+
+NORA: Yeah, COMEX finished the year up about six or seven percent. It was on track for a down year until Thursday. London's roughly flat, sources don't even agree on the sign. Shanghai up about eight percent on the day, basically flat for the year.
+
+MAC: Freeport?
+
+NORA: Up nearly fourteen percent in morning trading, per Northern Miner. I don't have a confirmed close. They own the one big U.S. smelter, in Miami, Arizona, and say they make about seventy percent of U.S. refined copper. Chile, which supplies about forty-six percent of U.S. refined imports, says it'll raise it through diplomatic channels.
+
+MAC: No retaliation talk.
+
+NORA: No. Polite concern. And remember the Cerro Verde row from yesterday. Concentrate's excluded, so that mine's overseas sales don't change. This is a U.S. smelter story.
+
+MAC: Story two. Gold's awful year.
+
+NORA: Gold down about seventeen percent. Silver down about forty-two. Platinum and palladium way down too. And mining.com reports the fifty biggest miners lost about two hundred twenty billion dollars of market value in the year, about ten percent.
+
+MAC: Reported.
+
+NORA: Reported, and it's a snippet, so don't repeat the number in a meeting. But the direction is clear. Copper and oil held up. Precious metals got crushed.
+
+MAC: So what for a banker?
+
+NORA: Reserve prices. A gold miner sets its reserves at a price. Last year gold averaged about forty-three eighty, says BullionVault. Spot's thirty-five seventy-six. So anyone who set a reserve price off last year's average could see reserves shrink when they re-run the numbers in February.
+
+MAC: And that's write-downs.
+
+NORA: Possibly. And equity raises get harder. Which is why streams get busier. We did that in December. When your stock trades at a fraction of N-A-V, selling a stream is cheaper money.
+
+MAC: Story three. Midnight switches.
+
+NORA: A few things started today. One, Zimbabwe's ban on exporting lithium concentrate. The government reaffirmed it on December sixteenth. Chinese miners wanted it pushed to October. I found nothing saying it was delayed.
+
+MAC: So that's lithium supply out of the market?
+
+NORA: Only if they actually enforce it. Local processing can't take all of it yet. Watch for quotas or a quiet delay. Two, China's supposed to resume sulphuric acid exports today, no quota, according to consultancy S-M-M. No formal notice found.
+
+MAC: Acid. Your favourite.
+
+NORA: My favourite. Cheap Chinese acid helps leach operations. Like Cerro Verde's leach line, the one that makes cathode in-house. It hurts smelters, because acid's their by-product.
+
+MAC: And Peru?
+
+NORA: Three. Peru's power emergency starts today and runs to May thirty-first. We did power as a mine input Wednesday. Nothing from Cerro Verde about curtailment. So it's still a toggle, not a loss.
+
+MAC: Quick ones.
+
+NORA: Teck signed a three-year deal to buy germanium concentrate from a Turkish mine, Pasinex, for its Trail smelter. Germanium's one of the metals China restricted. Teck stock up four percent.
+
+MAC: Okay.
+
+NORA: Energy Fuels won't make its build decision on its Australian rare earth project until this year. Financing's now expected in the first quarter. And Los Bronces, Monday's the first river monitoring report. The halt runs to January fifteenth.
+
+MAC: And Anglo-Teck?
+
+NORA: Still waiting on China's approval. Nothing new.
+
+[CLASSROOM]
+
+MAC: Classroom. Longer one today. The discount rate.
+
+NORA: Okay. So, JJ, in your Cerro Verde model there's a cell that says eight percent. Or ten. We built a grid at eight, ten and twelve a couple of weeks ago, for country risk.
+
+MAC: And nobody asks where it came from.
+
+NORA: Nobody asks. So, where does it come from? The textbook answer is you build it. Start with a risk-free rate, that's the government bond yield. Add a premium for owning something risky. For a company you'd blend the cost of equity and the after-tax cost of debt. That's the W-A-C-C.
+
+MAC: Wack.
+
+NORA: Wack. And the risk-free part is the ten-year. Which just went up a hundred basis points in a year.
+
+MAC: So does everyone's discount rate go up a point?
+
+NORA: That's the good question. In theory, some of it should. In practice, a lot of mining shops use a fixed house rate for N-A-V. They don't rebuild it every day.
+
+MAC: Why not?
+
+NORA: Because the mine lives thirty years, and the ten-year moves every week. You don't want your N-A-V jumping because bonds had a bad Tuesday. So the house rate stays, and the market shows the change somewhere else.
+
+MAC: Where?
+
+NORA: In the P-over-N-A-V multiple. If rates rise and the house rate doesn't, the stock falls, and the multiple drops. The market's using a higher rate, you just didn't write it down.
+
+MAC: Give JJ numbers.
+
+NORA: Made-up numbers. A mine that makes a hundred dollars of cash every year for twenty-five years. At eight percent, that's worth about a thousand sixty-seven today. At nine percent, about nine eighty-two. So one point on the rate takes about eight percent off the value.
+
+MAC: Eight percent for one point.
+
+NORA: Now a short mine. Same hundred a year, but only eight years. At eight percent, about five seventy-five. At nine, about five fifty-three. Down about four percent.
+
+MAC: Half as much.
+
+NORA: Half as much. Long-life assets are more rate-sensitive. It's like bonds. A thirty-year bond moves more than a two-year bond.
+
+MAC: And Cerro Verde is...
+
+NORA: Long. Mine plan to twenty-fifty-three. So it's the twenty-five-year case, roughly. Which means the rate cell is one of the biggest levers in your whole model. Maybe bigger than next year's copper price.
+
+MAC: Energy version?
+
+NORA: You tell me. You're the oil guy.
+
+MAC: Same thing, different life. An oil sands project with decades of flat production is the long bond. A Montney well that declines fast is the short bond. So when rates went up, in theory the long-life stuff should've been hit harder.
+
+NORA: And it wasn't.
+
+MAC: It wasn't, because oil went up forty-eight percent and swamped it. Which is the point. The rate and the price are separate levers, and this year they pulled opposite ways.
+
+NORA: So, to-do for the model. One. Label the discount rate. Nominal or real? Real means inflation taken out, so it's lower. Don't mix a real rate with nominal cash flows.
+
+MAC: Which people do.
+
+NORA: All the time. Two. Keep the eight-ten-twelve grid, but add a note. Today's ten-year, about five-twenty, as of December thirty-first. So you can show the gap between the house rate and the market.
+
+MAC: And three?
+
+NORA: Three. It's January first. Roll the valuation date. The twenty-twenty-six cash flow is gone. Everything else is a year closer, so it's worth a bit more. If you don't roll it, you're valuing a mine as of a year ago.
+
+MAC: That's the staffed piece, actually.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. First week back, your V-P says, "Roll the comps and the model to year-end."
+
+NORA: What do you build?
+
+MAC: One. Every price to December thirty-first close. It's a clean date, because everything was shut today. Stocks, the T-S-X close, the F-X rate, one forty-four thirty-four from the Bank of Canada. Write the date and the source on every cell.
+
+NORA: Sticky note. Price, contract, date, source.
+
+MAC: The sticky note. Two. Commodity decks. Brent March, not February, because February expired. W-T-I February. W-C-S about twenty-four under. Henry Hub. And copper, put COMEX and London in separate rows now, because there's a tariff between them.
+
+NORA: Three?
+
+MAC: Three. Rates. Ten-year at five-twenty, Canada at three eighty-three. If the model uses a cost of debt, check it against that. Four, roll the valuation date. And five, a one-page "what changed" summary. What moved the N-A-V, the price, the rate, the date, the F-X.
+
+NORA: And the one-liner?
+
+MAC: "Rolled to December thirty-first. Oil up, rates up, loonie down. Net, the N-A-V went up, but less than the oil price suggests, because the rate took some back." If that's what the numbers say. Check before you say it.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Ten-year ended the year at about five-twenty, up a hundred basis points. Hike odds for January about eighty-five percent.
+
+NORA: Heavy oil. W-C-S about twenty-four under, one source. Pacific Link filing this month.
+
+MAC: Copper. Tariff's live. COMEX up ten percent on the last day, premium blew out, then narrowed. Los Bronces report Monday.
+
+NORA: Consolidation. Advantage Thursday, Greenfire the twelfth. Fiddlehead got its loan pushed a year.
+
+MAC: Oil price fight. Brent up forty-eight percent on the year, about ninety. Poll says eighty-two. Iran says nothing imminent. Sunday's meeting in Tehran is the thing.
+
+NORA: A-I. Chip law's in. Labs hired safety auditors.
+
+MAC: Streams. Gold worst year since twenty-thirteen. Reserve price resets coming.
+
+NORA: Freeport. Up nearly fourteen in the morning. Indonesia still hasn't named who pays the new levy.
+
+MAC: West Coast. B.C. royalty live today. Record U.S. L-N-G exports, gas still down twenty-seven percent.
+
+NORA: And new one, or old one really. Canada-U.S. trade. Thirty-five percent auto tariff signed, not in force. Watch the Federal Register.
+
+MAC: Watch. Sunday, Iran meeting. Monday, Toronto reopens, Los Bronces river report. Tuesday, U.S. factory survey. Thursday, Advantage vote. Friday, U.S. jobs, and Canada's is expected the same day.
+
+[SIGN-OFF]
+
+MAC: That's the first one of the year. Take the day off. Markets did.
+
+NORA: Happy New Year, JJ. See you tomorrow.
+
+MAC: See you tomorrow.

@@ -1,0 +1,481 @@
+[Basin & Pit. Monday, December 28, 2026. Episode nineteen. News cutoff about 8:03 a.m. Alberta time, Monday. T-S-X shut today, back Tuesday. London and the L-M-E shut for the U.K. holiday. U.S. markets open.]
+
+MAC: Good morning, JJ. Monday, December twenty-eighth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: Weird Monday. The T-S-X is shut, London's shut, and the U.S. bombed Cuba overnight.
+
+NORA: Which is not a sentence I expected to say this week.
+
+MAC: Me neither. So, today. Oil trades for the first time since Christmas Eve, and it basically shrugged. We'll get into why, and what one big forecaster now thinks oil does next year, because that's the number every budget in Calgary is built on.
+
+NORA: Then natural gas, which had a rough morning.
+
+MAC: And in the Pit, Los Bronces. They finally started pumping water out of that dam. Nora did some math on it, and it's not great.
+
+NORA: It's really not great. Plus a lithium plant in Ontario that gave us a capex number and no economics. That's the classroom.
+
+MAC: Okay. The tape.
+
+[THE TAPE]
+
+MAC: Oil first, because it hadn't traded since Thursday. Brent, the February contract, was around ninety-one this morning. Thursday it settled at ninety eighty.
+
+NORA: So, nothing.
+
+MAC: Pennies either way, depending on when you looked. West Texas, about eighty-one. Basically flat from Thursday. There was a quick pop on the Cuba news overnight, roughly a dollar, and it faded.
+
+NORA: And February Brent expires Wednesday, right? So watch which contract people quote.
+
+MAC: Right. March Brent is about two bucks lower, around eighty-eight. If you see a headline saying Brent fell two dollars on Wednesday, it's probably just the roll. We did that on Christmas Eve.
+
+NORA: U.S. stock futures?
+
+MAC: Down. S&P futures about half a percent lower, Nasdaq futures down somewhere between seven-tenths and one percent, Dow off a hundred fifty-odd points. It bounced around all morning.
+
+NORA: Chips leading it?
+
+MAC: Chips and the A-I build-out names. Nvidia down two, two and a half percent premarket, Micron down about three. CoreWeave down around five. That last one's partly a reported F-T story that OpenAI missed its fourth-quarter targets. We haven't read the F-T piece itself, so call that reported.
+
+NORA: And the chip bill. We'll get to that in a minute.
+
+MAC: We will. On the flip side, U.S.A. Rare Earth up about nine percent premarket. M-P up about four.
+
+NORA: Because if China retaliates on chips, rare earths are the obvious lever.
+
+MAC: That's the trade. Asia was soft overnight. Nikkei down half a percent, just under sixty thousand. Hang Seng down one and a half, about. Korea's Kospi down two.
+
+NORA: Rates.
+
+MAC: U.S. ten-year about five-oh-two. Two-year was around four eighty-five last we saw. Basically where we left them. And the Treasury's selling a lot of paper today. Sixty-nine billion in two-years, seventy billion in fives. Results come out after we're done.
+
+NORA: And the Fed?
+
+MAC: Odds of a January hike are still somewhere in the low-to-mid eighties, depending on who you ask. Minutes from the December meeting come out Wednesday, one p.m. our time.
+
+NORA: Loonie?
+
+MAC: About one forty-three, six. So around sixty-nine and a half U.S. cents. Little weaker on the morning. The U.S. dollar index up about a third of a percent. And the yen is the one to watch. Dollar-yen around one sixty-two seventy. That's the weakest yen since late July.
+
+NORA: Even after the Bank of Japan hiked.
+
+MAC: Even after it hiked to one and a half, ten days ago. The bank put out notes from that meeting today, and the reporting says the board leans toward more hikes but gives no timetable. And the market's basically saying, prove it.
+
+NORA: Okay, my stuff. Gold's down about one percent, right around thirty-six hundred. It's down about sixteen percent this year.
+
+MAC: Still on pace for the worst year since twenty-thirteen?
+
+NORA: Still. Silver's down about one and a half percent, just under forty-two. Higher rates and a stronger dollar. Same story all month.
+
+MAC: Copper?
+
+NORA: The L-M-E is shut today for the U.K. holiday. So no London price. Shanghai's open, and it's firm.
+
+MAC: How firm?
+
+NORA: The January contract had a morning close around ninety-six thousand eight hundred yuan a tonne. And the physical market in China's tight. Spot copper there is selling at a big premium to futures. That's backwardation again. Same idea as oil on Christmas Eve. People pay up for metal now.
+
+MAC: And New York copper?
+
+NORA: COMEX is down a touch, under half a percent, around five-forty-five a pound. Thin trade.
+
+MAC: Two more. Bitcoin's down about three percent, around forty-eight thousand three hundred. And U.S. natural gas got smacked. The front month's down five or six percent, to around three-twenty-five. We'll come back to that in the Patch.
+
+NORA: And one data point I'd flag. U.S. goods trade deficit for November, the early read. Hundred sixty-two point seven billion dollars. A record, according to the release reporting we saw.
+
+MAC: That's tariffs.
+
+NORA: Probably partly tariffs. Imports up, exports down three percent. But it's the advance number. It gets revised.
+
+[OUTSIDE OUR LANE]
+
+MAC: Okay. Cuba.
+
+NORA: Go.
+
+MAC: Starting around two a.m. Eastern, U.S. F-35s struck targets in Cuba. Trump announced it early this morning. He says the targets were Cuba's drone and missile program, including a naval shipyard at Havana's port. He told Fox it was thirty-two guided bombs.
+
+NORA: And Cuba's side?
+
+MAC: President Díaz-Canel says one person was wounded. He denies Cuba has offensive weapons. U.S. officials say it was limited and they're not planning more strikes. Trump says there will be more if Cuba retaliates.
+
+NORA: Is this the biggest thing since, what, the sixties?
+
+MAC: Al Jazeera's calling it the most direct U.S. attack on Cuba since the Bay of Pigs. The F-A-A closed Cuban airspace to U.S. airlines until two p.m. Eastern. And for Canadians, there are reports Ottawa's told people in Cuba to shelter in place. That's a lot of Calgary sunbirds in Varadero this week.
+
+NORA: And Congress?
+
+MAC: Democrats objected. And Senator Mike Lee, a Republican, wants to know why Congress wasn't asked. Trump's due to speak this morning, but that's after our cutoff, so we don't know what he says.
+
+NORA: Does oil care?
+
+MAC: Not really. Cuba doesn't produce oil that matters. Prices popped and gave it back. One analyst at Saxo made a decent point. If this pulls U.S. military attention away from the Gulf, that could cut either way. But for now it's a headline, not barrels.
+
+NORA: Okay. The chip bill.
+
+MAC: So this flipped. Christmas Eve, Trump said he'd sign the China chip export bill. Sunday he said he won't sign it. But he won't veto it either. He's letting it become law without his signature. He called it, quote, "bad and dangerous for our Country."
+
+NORA: So it becomes law anyway.
+
+MAC: Becomes law anyway. Ten days after it hit his desk. Reports differ on whether that's New Year's Day or the second. It bans Blackwell chip sales to China, requires location checks on chips, raises penalties.
+
+NORA: And China's said there'll be countermeasures.
+
+MAC: "Resolute countermeasures," last week. No details. That's why chip stocks are down and rare earth stocks are up this morning. That trade's pretty much going to be the story of the week.
+
+NORA: Iran.
+
+MAC: Two things. First, it came out on the weekend that Vice President Vance sent Iran a letter back on December fifth, offering direct talks. Bessent reportedly signed it too. Washington hasn't confirmed it publicly.
+
+NORA: And Tehran?
+
+MAC: Mixed signals. Early reports said they hadn't replied. Then the foreign ministry spokesman said, "Our response was very clear." Their conditions are basically end the fighting, lift the blockade and the oil sanctions, release frozen money.
+
+NORA: So, no.
+
+MAC: For now, no.
+
+NORA: And the ships?
+
+MAC: The shooting hasn't stopped. A tanker was hit by a projectile Sunday evening, about eighteen nautical miles northeast of Khasab, in Oman. That's right at the mouth of Hormuz. Crew's safe. Iran's military keeps claiming tankers are hitting mines. Those claims aren't verified. And the coalition in Saudi Arabia confirmed a Houthi strike hit a power transformer in Jeddah on Sunday.
+
+NORA: No oil facilities hit?
+
+MAC: None confirmed. Last one. Ukraine. Russia hit Kyiv right after the Christmas pause ended. The next pause is New Year's, starting the night of the thirtieth, and there's a third one around Orthodox Christmas. Nobody's treating it as a ceasefire.
+
+NORA: And the tariff.
+
+MAC: And the tariff. Trump's threatened fifty percent on Canadian cars, parts and steel from January first. That's Friday. We haven't seen a signed order, and the ambassador's said the date could slip. But it's four days away.
+
+NORA: Biggest Canada-specific thing this week.
+
+MAC: For the loonie, yeah.
+
+[THE PATCH]
+
+MAC: Okay. The Patch. Quiet holiday morning for actual deals. No new Canadian deals or budgets since Christmas that we could find. So I want to do one bigger idea and two quick ones.
+
+NORA: Price decks.
+
+MAC: Price decks. Kpler, the energy data firm, put out a new view. They cut their estimate for next year's oil surplus. They had the world over-supplied by about three point three million barrels a day in twenty twenty-seven. Now it's about two point one.
+
+NORA: Still a surplus.
+
+MAC: Still a big surplus. But smaller. And their Brent forecast is about ninety and a half for the first quarter, and about eighty-three for the full year.
+
+NORA: Why'd they cut the surplus?
+
+MAC: The blockade on Iran. They assume it stays. And there's one line I liked. Quote: "With prices below $100/bbl, Washington has little incentive to lift its blockade."
+
+NORA: Huh. So the U.S. can afford to keep the pressure on because oil's not hurting enough at home.
+
+MAC: That's how I read it. And that's a political call baked into an oil forecast. Which, honestly, is what every forecast is right now.
+
+NORA: Okay, so why does JJ care about Kpler's eighty-three?
+
+MAC: Because every company we've covered this month told you what price they budgeted on. And they're all over the place. Saturn's guidance runs on eighty-dollar West Texas. Baytex's mid-cycle deck is seventy. Kelt went to seventy-two. Alberta's budget assumes eighty-three fifty.
+
+NORA: And Kpler's eighty-three is Brent.
+
+MAC: Right, careful. Brent. West Texas trades about ten under Brent right now. So if that gap held, Kpler's year is something like low-seventies West Texas. That's my math, and the spread won't sit still.
+
+NORA: So closer to Baytex and Kelt than to Saturn.
+
+MAC: Closer to the conservative end. Which is kind of the point we made on Boxing Day. Saturn bought Baytex's Viking assets running an eighty-dollar deck. Baytex sold them thinking seventy. If the world looks more like seventy-something, the buyer carries the risk. Saturn's the one with the debt.
+
+NORA: Is Kpler right, though?
+
+MAC: No idea. Nobody knows. And that's the useful thing for a first-year. You don't pick the deck. Your M-D doesn't really pick the deck. You show the deal at three or four decks and let people argue.
+
+NORA: Strip, house, the company's, and some outside forecast.
+
+MAC: Exactly. And label which crude, which month, which year. Which, I know, we've said before.
+
+NORA: Christmas Eve. "Which price is the price."
+
+MAC: Now the Canadian bit. The W-C-S discount. We still haven't seen a new print since before Christmas. Last one we found was about twenty-four under West Texas. If West Texas is low seventies and you're twenty-four under, you're selling heavy oil around fifty at Hardisty.
+
+NORA: That's fine for the oil sands.
+
+MAC: It's fine for the big oil sands guys. Breakevens are in the forties, we did that yesterday. It's tighter for smaller heavy-oil names with debt. That's where I'd look.
+
+NORA: Okay. Gas.
+
+MAC: Gas. Henry Hub, the U.S. benchmark, front month down five or six percent this morning. Around three-twenty-five.
+
+NORA: Why?
+
+MAC: Weather, mostly. Forecasts into January are mild. And there's a lot of gas in storage. The government's last count was three thousand six hundred fifty-five billion cubic feet, about two hundred twenty-seven billion above the five-year average.
+
+NORA: That's a cushion.
+
+MAC: That's a big cushion going into the cold part of winter. And it matters up here because AECO, our price, usually trades well under Henry Hub. We didn't find a fresh AECO print this morning. The last numbers we saw, earlier this month, were around two bucks a gigajoule.
+
+NORA: Remind me what the gas companies budgeted.
+
+MAC: Kelt's deck has AECO at two-twenty. Pembina's sensitivity uses about a dollar ninety-two. So, yeah. If U.S. gas keeps sliding, AECO doesn't have much room to go up.
+
+NORA: And B.C.'s new royalty starts Thursday.
+
+MAC: January first. Five percent on new wells until they've paid out their costs, then a rate that rises with price, up to about forty percent.
+
+NORA: Which matters more when gas is cheap or when it's expensive?
+
+MAC: Good question. When gas is cheap, most new wells sit at the five percent minimum for longer. So the new royalty barely bites. It bites when prices go up. That's the trade the government made. It shares the upside.
+
+NORA: Fifty percent of zero is zero.
+
+MAC: The minister's line. Exactly.
+
+NORA: And Advantage? Is CNRL going to have second thoughts about paying full price for a gas company with gas down?
+
+MAC: The vote's January seventh. It's cash, thirteen fifty-five a share. And honestly, with gas doing this, I think most Advantage holders are pretty happy to take cash. The one fund that said no had about five and a half percent. You need two-thirds. My view, it goes through.
+
+NORA: And the buyer?
+
+MAC: CNRL's buying for the long run. Montney inventory, condensate, scale. One bad month of gas doesn't change their math. If anything, cheap gas is when you want to buy gas.
+
+NORA: Okay. The pipelines.
+
+MAC: Quick one. Canadian Press did a 2027 look-ahead on Sunday, and we went through the milestones yesterday. Pacific Link filing in January, Trans Mountain's expansion, Prairie Connector. The one new thing I'd add is the quote. TD Cowen's Menno Hulshof said, "The outlook for this industry is the best it's been, certainly within my career."
+
+NORA: That's a big thing for a sell-side guy to say.
+
+MAC: It is. But in the same piece he calls the Pacific Link timeline "way too aggressive." And he thinks Trans Mountain's expansion decision could slip into the back half of next year, over a fight about power costs.
+
+NORA: So, optimistic on the industry, sceptical on the dates.
+
+MAC: Which is the right instinct. 2027 is a year of filings and decisions. The money really starts moving in 2028 and after. And Eric Nuttall at Ninepoint is seeing early signs of three to five percent growth a year in the oil sands without new mines. That's debottlenecking. Small, cheap barrels.
+
+NORA: That's the thing the Aspenleaf guy said. Debottlenecks are cheaper than new pipe.
+
+MAC: Same idea. And that's why the egress fight matters. Three to five percent a year on three point seven million barrels of bitumen fills a pipe pretty quick.
+
+NORA: How quick?
+
+MAC: Rough math. Four percent of three point seven million is about a hundred fifty thousand barrels a day, every year. The Trans Mountain expansion's about two hundred ten thousand. So, a year and a half of that growth.
+
+NORA: Okay, that's a good way to say it.
+
+MAC: Before diluent, mind you. Real pipe volumes are bigger once you blend. So if anything I'm being kind.
+
+[THE PIT]
+
+NORA: Okay. Los Bronces. Day ten of the halt.
+
+MAC: Pumping started.
+
+NORA: Pumping started. Sunday, the mining minister, Daniel Mas, said they've begun permanent pumping out of the Pérez Caldera dam. That's the dam holding the contaminated water. It's eighty-seven percent full.
+
+MAC: Good. So it's draining.
+
+NORA: It's draining. Slowly. They're pumping at about thirty-six litres a second. And the minister says emptying it would take about seventy days at the design speed.
+
+MAC: Seventy days. Into March.
+
+NORA: Here's the math bit. Thirty-six litres a second for seventy days is only about two hundred twenty thousand cubic metres. And Anglo's own figure, from Christmas Day, was about six hundred twenty thousand cubic metres in the dam. The sources don't line up perfectly on how full it is, but that's the ballpark.
+
+MAC: So that doesn't add up.
+
+NORA: It doesn't. At today's rate, emptying it would take something like two hundred days. My math. So the seventy days must assume they pump a lot faster than they are now. And the government says it wants more equipment out there.
+
+MAC: Got it. So the seventy days is the hopeful case.
+
+NORA: It's the hopeful case. And it's all happening while the snowmelt's coming. Peak's around January tenth to fifteenth.
+
+MAC: And they're adding things to the plant?
+
+NORA: They've got a clarifier running at the cathode plant. Before, they had about ten hours of buffer if something failed. Now about thirty. And they're adding caustic soda to the water to bring the acid level back toward normal. That's about a month.
+
+MAC: How many of the fixes are done?
+
+NORA: As of Saturday, six of the seventeen the regulator asked for. The government says most of the work on the waste dumps is due this week. And the minister said something like, "We stopped believing the company." That's a translation.
+
+MAC: That's not a relationship you restart a mine on.
+
+NORA: No. And there's new detail on the criminal side. Bío-Bío went through the government's complaint this morning. It's against the site's general manager and its environmental manager. The charge is basically poisoning public water. It carries three years and a day up to ten years.
+
+MAC: Personal jail time.
+
+NORA: Personal jail time, if they're convicted. These are allegations. The complaint says on November twenty-fifth, manganese in the water went from about point one six to about one point eight milligrams a litre in four hours. That's about eleven times.
+
+MAC: And they say the company did what?
+
+NORA: It alleges that on December second, water was diverted straight to the river. And it asks police to look at whether a different pipeline was turned down because using it would have stopped copper production.
+
+MAC: Oof. That's the one that hurts.
+
+NORA: That's the one. If that's proven, it's a company choosing tonnes over the river. Again, allegation. Anglo hasn't been charged as a company in that complaint.
+
+MAC: So what does it mean for restart?
+
+NORA: If you're a manager facing ten years, you don't restart anything until every box is ticked. Twice. So my base case, two to three months, I'm keeping. And I'm leaning toward the long end.
+
+MAC: Compensation?
+
+NORA: The deputy ministers met Anglo's team Sunday. The minister hopes the first payments, or remediation, start in about a month. Still no amounts.
+
+MAC: And there was something about Codelco?
+
+NORA: Yeah. The government says it'll review the Anglo-Codelco deal. That's the plan to run Los Bronces and Codelco's Andina mine next door together. It was signed off in June, reportedly about two point seven million extra tonnes of copper over twenty-one years, more than five billion dollars of value before tax. And it still needs permits.
+
+MAC: And the guy handing out permits is now mad at Anglo.
+
+NORA: Exactly. That deal was a big piece of the Anglo story. Synergy you could point to. Now it's got a political question mark.
+
+MAC: Does Teck care? With the merger?
+
+NORA: Teck holders are getting Anglo shares. So yes. Los Bronces was already a piece of what they're buying. And now the upside from the Codelco deal is less certain. China's sign-off on the merger is still pending. Nothing new there.
+
+MAC: How much copper are we talking for Anglo?
+
+NORA: Anglo guided about three ninety to four twenty thousand tonnes from Chile this year. Los Bronces did about forty-two thousand in the third quarter alone. So it's a big piece. Anglo still hasn't put a number on the loss.
+
+MAC: And copper prices?
+
+NORA: London's shut, so no clean read. Shanghai was up, and Chinese spot premiums are high. Some of that is Chile. Some of it's year-end. The bigger thing is China's smelters. They still haven't got next year's processing fee settled. Spot fees are negative. And Los Bronces pulls more concentrate out of the market.
+
+MAC: Okay. Something not Chile.
+
+NORA: Rock Tech Lithium. They're building a lithium converter in Red Rock, Ontario. Northwest of Thunder Bay.
+
+MAC: Converter meaning what?
+
+NORA: Meaning it doesn't mine anything. It buys spodumene, which is the lithium mineral concentrate out of hard-rock mines, and turns it into a battery chemical. In this case lithium sulphate. It's a processing plant. Kind of like a smelter, but for lithium.
+
+MAC: And they put out a study.
+
+NORA: A final feasibility study, this morning. Capex about six hundred twenty-six million Canadian, including thirty million of contingency. Operating cost about twenty-seven hundred dollars Canadian a tonne, excluding the spodumene. Capacity about thirty-four thousand tonnes a year. Construction targeted for the second half of 2027.
+
+MAC: And the return?
+
+NORA: That's the thing. No N-P-V. No I-R-R. They withdrew the old ones.
+
+MAC: So, a price tag and no answer.
+
+NORA: A price tag and no answer. We'll do that in the classroom.
+
+MAC: Anything else?
+
+NORA: Quick list. Huayou, the Chinese cobalt and nickel group, is still circling Andrada Mining in Namibia. About three hundred twenty-two million dollars, cash, about a seventy percent premium. It's non-binding, deadline January twenty-first.
+
+MAC: China paying up in Africa again.
+
+NORA: Again. Zimbabwe's ban on lithium concentrate exports is supposed to start Thursday. There's talk of quotas for miners still building plants. No decision yet. Congo's cobalt exports are still suspended. And China starts exporting sulphuric acid again on January first. That one's good news for leach operations in Chile and Peru.
+
+MAC: Cerro Verde runs a leach line.
+
+NORA: It does. Cheaper acid helps that line. We said that a week ago. And Freeport, nothing new again.
+
+[CLASSROOM]
+
+NORA: Okay. Classroom. "We know what it costs, we don't know what it's worth."
+
+MAC: Rock Tech.
+
+NORA: Rock Tech. So a converter is a spread business. You buy one thing and sell another. Your margin is the gap between them, minus your own cost to convert.
+
+MAC: Like a refinery.
+
+NORA: Exactly like a refinery. Or a smelter. Crack spread, treatment charge, same idea. You don't really care if lithium's high or low. You care about the gap between the spodumene you buy and the chemical you sell.
+
+MAC: And that gap can be negative.
+
+NORA: It can. Look at copper smelters right now. Fees are negative. Smelters are paying to process concentrate. A conversion business can lose money even when the metal's fine.
+
+MAC: So what's missing from Rock Tech's study?
+
+NORA: The spread. They told you the cost to run the plant, excluding the spodumene. That's the twenty-seven hundred a tonne. They told you the cost to build it. But the value is entirely in the spread, and without an N-P-V they're not telling you what they think it is.
+
+MAC: Because lithium's been a mess.
+
+NORA: Lithium's been a mess. And maybe they're being honest by not printing a number. But a bank can't lend on a capex number. A lender wants to see the margin, the contracts, who supplies the spodumene, who buys the sulphate, and at what formula.
+
+MAC: Offtake.
+
+NORA: Offtake on both ends. For a converter, that's really the whole credit.
+
+MAC: What else would you check?
+
+NORA: Two quick sanity numbers. First, the contingency. Thirty million on six twenty-six is under five percent. For a first-of-its-kind plant in Canada, that's thin. I'd ask about it.
+
+MAC: What's normal?
+
+NORA: Depends on the study level and the project. But for a feasibility-stage plant, a lot of people would want to see more. Take it as a question, not a verdict.
+
+MAC: And second?
+
+NORA: Capex per tonne of capacity. Six twenty-six million over thirty-four thousand tonnes is about eighteen and a half thousand Canadian per annual tonne. My math. That's the number you'd compare to other converters. Not the headline total.
+
+MAC: Okay, and JJ's Cerro Verde model?
+
+NORA: So the tie. Cerro Verde has its own converter inside it. The leach line.
+
+MAC: S-X E-W.
+
+NORA: Right. Solvent extraction, electrowinning. Ore goes on a pad, you pour acid on it, the copper comes out as a liquid, and the plant turns that into cathode. That plant is a little conversion business. Its inputs are acid, power, reagents. Its output is cathode that skips the smelter.
+
+MAC: So in the model?
+
+NORA: Split the leach line's costs. Mining cost, then conversion cost. Acid's the big swing. Put acid on its own row, per tonne, with a sensitivity. China restarting acid exports on Friday is a real input to that row.
+
+MAC: And the concentrator side?
+
+NORA: On the concentrator line, the conversion happens at somebody else's smelter. That's the treatment charge. Which right now is negative, which helps Freeport. So one line has its converter in-house, the other one rents it.
+
+MAC: And the rent's currently negative.
+
+NORA: The rent's currently negative. For now. If the smelters cut output, that flips.
+
+MAC: Same thing on the energy side, by the way. An upgrader in the oil sands is a converter. Bitumen in, synthetic crude out. Its value is the light-heavy spread. When W-C-S is wide, upgraders make money.
+
+NORA: Which is why CNRL loves its upgraders.
+
+MAC: Yeah. Spread businesses are everywhere once you look.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: Okay. If you got staffed on this.
+
+NORA: Rock Tech walks in, wants to raise project debt. First-year analyst builds a spread model. Spodumene price in, lithium sulphate price out, conversion ratio, the twenty-seven hundred dollar operating cost, and a grid. Spread on one axis, utilization on the other. Find the spread where the plant just covers cash cost, and where it covers debt service.
+
+MAC: And a comps page.
+
+NORA: Capex per annual tonne for other converters, with contingency as a percent next to each one. Flag which ones got built and which ones didn't.
+
+MAC: Energy side. Someone asks, "What does the Saturn-Baytex deal look like on Kpler's deck?" You take Kpler's eighty-three Brent, run it at two or three Brent-West Texas spreads, put W-C-S at twenty, twenty-two fifty and twenty-five, and show Saturn's leverage against its covenant. One page.
+
+NORA: Label which crude.
+
+MAC: Label which crude. Every cell.
+
+[THREAD TRACKER]
+
+MAC: Thread tracker. Rates. Futures down half a percent, ten-year about five-oh-two, Fed odds for January still in the eighties. Minutes Wednesday. Yen at its weakest since July.
+
+NORA: Heavy oil egress. No new W-C-S print since before Christmas, about twenty-four under. TD Cowen calls the Pacific Link timeline way too aggressive. Oil sands debottlenecking three to five percent a year is the quiet competitor to new pipe.
+
+MAC: Copper and politics. Los Bronces pumping at thirty-six litres a second, which is too slow to hit the seventy days. Criminal complaint details out, up to ten years. Government reviewing the Codelco deal. Base case two to three months, long end.
+
+NORA: Consolidation. Quiet. Advantage vote January seventh, gas down five or six percent, cash looks better every day.
+
+MAC: Oil price fight. Brent flat on its first day back. Cuba didn't matter. Iran letter, but no talks. Kpler cuts the surplus, Brent eighty-three for next year.
+
+NORA: A-I trade. Chip bill becomes law without Trump's signature. Chips down, rare earths up. Watch China's response.
+
+MAC: Streams and by-products. Gold just under thirty-six hundred, silver under forty-two. Huayou-Andrada deadline January twenty-first.
+
+NORA: Freeport. Nothing new.
+
+MAC: West Coast. Gas weak, B.C. royalty starts Thursday. Pathways agreements still due in the first quarter.
+
+NORA: Watch: Tuesday, the T-S-X reopens and there's a seven-year auction. Wednesday, Fed minutes and the Brent expiry. Wednesday night, China's factory surveys. Thursday, jobless claims and an early bond close. Friday, New Year's. The auto tariff threat, B.C.'s royalty, Zimbabwe, China's acid, and the chip law. Then Advantage on the seventh, Greenfire on the twelfth, and Los Bronces on the fifteenth.
+
+[SIGN-OFF]
+
+MAC: That's Monday. If anyone on the desk asks why oil didn't jump on a bombing, Cuba doesn't ship oil, and the market's watching Iran.
+
+NORA: And if anyone asks about Los Bronces, they're pumping, just not fast enough.
+
+MAC: Thanks, JJ. See you tomorrow.

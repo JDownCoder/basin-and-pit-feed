@@ -1,0 +1,335 @@
+{
+ "date": "2027-01-02",
+ "cutoff_utc": "2027-01-02T14:04:00Z",
+ "cutoff_local": "08:04 Alberta time",
+ "items": [
+  {
+   "beat": "Iran",
+   "claim": "US and Israel launch new strikes on Iran; Trump: Iran energy infrastructure 'simultaneously obliterated' if it attacks regional energy",
+   "published": "2027-01-01T23:40Z",
+   "url": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+   "status": "verified"
+  },
+  {
+   "beat": "Iran",
+   "claim": "PM Eisenkot: 'may be a prolonged effort'",
+   "published": "2027-01-02T01:05Z",
+   "url": "https://www.yahoo.com/news/us/articles/us-israel-launch-airstrikes-against-010547573.html",
+   "status": "verified"
+  },
+  {
+   "beat": "Iran",
+   "claim": "Iran informed IAEA of strikes on Fordow and Isfahan; no radiation rise reported",
+   "published": "2027-01-02",
+   "url": "https://en.lb.ua/news/2027/01/02/57300_israel_strikes_iranian_nuclear.html",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Iran",
+   "claim": "IRGC bans tankers docking at Gulf / Gulf of Oman oil terminals from 13:30 GMT; defying terminals 'legitimate targets'",
+   "published": "2027-01-02T12:07Z",
+   "url": "https://thedefensepost.com/2027/01/02/irans-revolutionary-guards-ban-tankers-from-docking-at-gulf-oil-terminals/",
+   "status": "verified"
+  },
+  {
+   "beat": "Iran",
+   "claim": "QatarEnergy suspends port operations Ras Laffan, Mesaieed; Iraq halts southern exports (4 Reuters sources)",
+   "published": "2027-01-02T13:43Z",
+   "url": "https://www.al-monitor.com/originals/2027/01/middle-east-ports-order-vessels-leave-after-iran-threats",
+   "status": "verified"
+  },
+  {
+   "beat": "Iran",
+   "claim": "IRGC claims strikes on Ras Tanura, Jubail, Ruwais - unconfirmed",
+   "published": "2027-01-02T13:28Z",
+   "url": "https://greekcitytimes.com/2027/01/03/iran-irgc-claims-strikes-saudi-uae-oil-facilities/",
+   "status": "claim-only"
+  },
+  {
+   "beat": "Iran",
+   "claim": "UKMTO: vessel hit by two projectiles NW of Muscat, crew safe",
+   "published": "2027-01-02T10:00Z",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/vessel-hit-two-unknown-projectiles-gulf-oman-ukmto",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Iran",
+   "claim": "Iran health ministry 97 killed 389 injured; Riyadh 12 killed 13 injured by debris",
+   "published": "2027-01-02",
+   "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+   "status": "verified"
+  },
+  {
+   "beat": "Iran",
+   "claim": "Trump '50-50, maybe 70-30' Mojtaba Khamenei/Vahidi killed; Araghchi confident 'fine'; unconfirmed",
+   "published": "2027-01-02",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Iran",
+   "claim": "Kpler Brouhard: Brent opens ~98, Q1 avg 95; Hormuz 10.9 mb/d week to Dec 29 vs 17.1 prewar",
+   "published": "2027-01-02T04:57Z",
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+   "status": "verified"
+  },
+  {
+   "beat": "Iran",
+   "claim": "Tehran FM meeting Sun Jan 3 planned, status unclear",
+   "published": "2027-01-01T13:20Z",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Politics",
+   "claim": "Jeffries: binding legislation to end Iran war; 120th Congress Jan 3, Dems control both chambers",
+   "published": "2027-01-02",
+   "url": "https://x.com/RepJeffries/status/2139143345561559321",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Politics",
+   "claim": "Cuba: US strike on Havana military facility/shipyard Mon Dec 28; Cuba cut ties; war powers vote next week",
+   "published": "2027-01-01",
+   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Politics",
+   "claim": "Ukraine truce expired Fri night; 700 prisoners swapped; next pause Jan 6-8",
+   "published": "2027-01-02",
+   "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Trade",
+   "claim": "US 35% Cdn auto tariff signed Dec 31, not in force until FR notice +1 week; Carney 'entirely unjustified'; Ford wants match",
+   "published": "2027-01-01",
+   "url": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "Dec 31: S&P 7,265.61 (-0.9%, wk -2.2%, yr +6.1%), Dow 49,520.78 (+3% yr), Nasdaq 24,493.17 (+5.4% yr)",
+   "published": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "TSX 35,173.12 (-0.41%, +10.9% yr)",
+   "published": "2026-12-31",
+   "url": "https://www.marketscreener.com/news/tsx-closer-index-ends-2026-with-11-annual-gain-despite-weakness-in-final-trading-session-ce7959d9dd88f523",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "UST par 2y 4.98 10y 5.21 30y 5.59; Can10y 3.83; USD/CAD 1.4434",
+   "published": "2026-12-31",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD,BD.CDN.10YR.DQ.YLD/json?recent=5",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "Brent Mar 90.33 (+7.1%), WTI Feb 80.87 (+5.9%); 2026 +48%/+41%",
+   "published": "2026-12-31",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/brent-oil-price-31-december-2026",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "WCS -24.20 Dec 31 (Stockwatch)",
+   "published": "2026-12-31",
+   "url": "https://energynow.ca/2026/12/oil-prices-surge-more-than-6-as-potential-u-s-strikes-on-iran-fuel-supply-fears-on-final-trading-day-of-2026/",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Markets",
+   "claim": "Henry Hub Feb 2.689",
+   "published": "2026-12-31",
+   "url": "https://www.investing.com/commodities/natural-gas-historical-data",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "COMEX Mar Cu 6.0310 (+10.1%), high 6.4965; LME official 3M 12,100",
+   "published": "2026-12-31",
+   "url": "https://www.miningsee.eu/us-copper-settles-10-higher-as-year-end-rally-outpaces-londons-benchmark/",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "Gold ~3,577 (-~17%, worst since 2013); silver ~42",
+   "published": "2026-12-31",
+   "url": "https://www.businesstoday.in/personal-finance/story/golds-worst-year-since-2013-silvers-worst-since-1981-can-precious-metals-stage-a-comeback-in-2027-576605-2026-12-31",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "Bitcoin ~46,850 at 14:00 UTC Jan 2",
+   "published": "2027-01-02T14:00Z",
+   "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles",
+   "status": "verified"
+  },
+  {
+   "beat": "Markets",
+   "claim": "FedWatch ~85-87% Jan 27 hike; FF 4.00-4.25; BoC 2.75% (Dec 9 hike); uranium ~88.84",
+   "published": "2026-12-31",
+   "url": "https://longbridge.com/en/news/310214954",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Markets",
+   "claim": "Week ahead: ISM Jan 5 (55.1), NFP Jan 8 (67-80k, prior -6k), Canada LFS Jan 8",
+   "published": "2027-01-01",
+   "url": "https://www150.statcan.gc.ca/n1/dai-quo/cal2-eng.htm",
+   "status": "verified"
+  },
+  {
+   "beat": "Energy",
+   "claim": "EIA: US crude output -288k b/d to 13.64M in Oct; 4-wk weekly record 14.192M",
+   "published": "2027-01-01T18:05Z",
+   "url": "https://boereport.com/2027/01/01/us-crude-oil-production-falls-in-october-eia-says/",
+   "status": "verified"
+  },
+  {
+   "beat": "Energy",
+   "claim": "US SPR 255.7M bbl, lowest since 1982",
+   "published": "2026-12-28",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/us-strategic-petroleum-reserve-lowest-since-1982",
+   "status": "verified"
+  },
+  {
+   "beat": "Energy",
+   "claim": "2027 milestones: Pacific Link 1M b/d $35.2-47.3B MPO Jan, start 2032; TMX 980k->1.19M, CER hearings Jan, Apr 13 deadline, FID may slip H2 (Hulshof)",
+   "published": "2026-12-27",
+   "url": "https://boereport.com/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/",
+   "status": "verified"
+  },
+  {
+   "beat": "Energy",
+   "claim": "Ensign sells Argentina drilling US$45M; Fiddlehead extend-and-amend 18%->10%; Canacol Colombia regulator rejects Alberta ruling",
+   "published": "2026-12-31",
+   "url": "https://boereport.com/2026/12/31/ensign-energy-services-inc-announces-the-strategic-divestiture-of-non-core-operations/",
+   "status": "verified"
+  },
+  {
+   "beat": "Energy",
+   "claim": "Advantage vote Jan 7 (CNQ C$13.55 cash, proxies Jan 5); Greenfire Jan 12",
+   "published": "2026-12-14",
+   "url": "https://boereport.com/",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Mining",
+   "claim": "US 15% refined copper tariff live Jan 1 (30% 2028), ore/conc/scrap excluded; US stocks ~1.7Mt",
+   "published": "2026-12-31",
+   "url": "https://www.northernminer.com/news/copper-soars-in-new-york-as-trump-imposes-tariff-on-refined-metal/1003903958/",
+   "status": "verified"
+  },
+  {
+   "beat": "Mining",
+   "claim": "FCX $56.30 +12.53% Dec 31; JPM OW PT $90 (post-Q3, not new); Q4 ~Jan 21 (estimate)",
+   "published": "2026-12-31",
+   "url": "https://stockanalysis.com/stocks/fcx/history/",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Mining",
+   "claim": "Los Bronces SMA halt to Jan 15; Anglo $100M aid; 17 spill episodes (BioBio)",
+   "published": "2026-12-30",
+   "url": "https://www.northernminer.com/news/anglo-pledges-100m-in-chile-copper-spill-relief/1003903945/",
+   "status": "verified"
+  },
+  {
+   "beat": "Mining",
+   "claim": "Lifezone-Lygend $831M for 84% Kabanga, 60-day exclusivity, no binding commitment to complete",
+   "published": "2026-12-29",
+   "url": "https://www.nasdaq.com/press-release/lifezone-metals-announces-exclusive-memorandum-agreement-lygend-us-831-million-sale",
+   "status": "verified"
+  },
+  {
+   "beat": "Mining",
+   "claim": "JPM gold 4,500 Q4 2027 avg 4,100; DB gold 4,500 copper 14,500",
+   "published": "2026-12-31",
+   "url": "https://www.kitco.com/news/article/2026-12-31/gold-price-will-rise-4500oz-2027-silver-will-reach-56oz-inflation-cools-and",
+   "status": "verified"
+  },
+  {
+   "beat": "Mining",
+   "claim": "Indonesia PMK 95/2026: no designation list; FCX coverage unknown",
+   "published": "2026-12-28",
+   "url": "https://www.receh.in/2026/12/apakah-pungutan-tambang-60-berlaku.html",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Mining",
+   "claim": "Top 50 miners -$827B from $2.75T Feb 27 peak, as of Dec 10",
+   "published": "2027-01-01T14:09Z",
+   "url": "https://www.northernminer.com/news/how-the-top-20-miners-fared-in-2026/1003903978/",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Mining",
+   "claim": "Peru power emergency DS 034-2026-EM to May 31; no mine impact; no Cerro Verde news",
+   "published": "2026-12-31",
+   "url": "https://elperuano.pe/noticia/312430-emergencia-electrica-hasta-mayo-de-2027-conoce-como-se-busca-evitar-los-cortes-de-luz-por-el-nino",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Lesson",
+   "claim": "NI 51-101: year-end reserves, independent evaluator, forecast prices; 1P>=90%, 2P>=50%, 3P>=10%; ~90 days non-venture",
+   "published": "",
+   "url": "https://www.osc.ca/sites/default/files/2024-04/ni_20230609_51-101_unofficial-consolidation.pdf",
+   "status": "verified"
+  },
+  {
+   "beat": "Lesson",
+   "claim": "SEC: 12-month average first-day-of-month price",
+   "published": "",
+   "url": "https://www.sec.gov/news/press/2008/2008-304.htm",
+   "status": "partly/reported"
+  },
+  {
+   "beat": "Lesson",
+   "claim": "CIM/NI 43-101: reserves need >= PFS, modifying factors; inferred excluded; PEA caveats",
+   "published": "",
+   "url": "https://mrmr.cim.org/media/1128/cim-definition-standards_2014.pdf",
+   "status": "verified"
+  },
+  {
+   "beat": "Lesson",
+   "claim": "YE2025 reserve gold prices: Newmont 2,000 (from 1,700, ~23% below 3-yr avg 2,586), Barrick 1,500, Agnico 1,600",
+   "published": "2026-02",
+   "url": "https://www.newmont.com/investors/news-release/news-details/2026/Newmont-Reports-2025-Mineral-Reserves-of-118-2-Million-Gold-Ounces-and-12-5-Million-Tonnes-of-Copper/default.aspx",
+   "status": "verified"
+  },
+  {
+   "beat": "Lesson",
+   "claim": "FCX 2025 10-K reserve prices Cu 3.25, Au 1,600, Mo 14; 3-yr LME avg 4.17; Cerro Verde 24.9B lb (100%), mining ends 2052 per TR",
+   "published": "2026-02",
+   "url": "https://s22.q4cdn.com/529358580/files/doc_financials/10-K/10_k2025.pdf",
+   "status": "verified"
+  }
+ ],
+ "do_not_air": [
+  "IRNA confirmed Bagheri Kani",
+  "LME up 9% to 13,088",
+  "SPR record low (say lowest since 1982)",
+  "JPM FCX target cut as fresh news",
+  "$827B as year-end",
+  "press conference as after cutoff",
+  "any OPEC+ Jan 3/4 meeting",
+  "weekend CFD oil moves"
+ ],
+ "gaps": [
+  "No AECO print",
+  "No Cerro Verde news",
+  "No SAMR Anglo-Teck decision",
+  "No PMK 95 designation list",
+  "Los Bronces Jan 4 report unverified",
+  "Nothing from Trump 9am ET presser",
+  "Tehran meeting status",
+  "No Canadian govt statement on Iran strikes"
+ ]
+}

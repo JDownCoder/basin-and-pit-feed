@@ -1,0 +1,241 @@
+{
+ "date": "2026-12-14",
+ "cutoff_utc": "2026-12-14T14:03:00Z",
+ "cutoff_mt": "07:03 MST",
+ "items": [
+  {
+   "beat": "macro",
+   "headline": "Canada Nov CPI 2.4% y/y (Oct 3.1%)",
+   "source": "Statistics Canada Daily",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214a-eng.htm",
+   "published": "2026-12-14 08:30 ET",
+   "facts": "2.4% y/y vs 3.1% Oct; -0.6% m/m NSA, largest monthly decline since Dec 2022; -0.3% m/m SA; ex-gasoline 2.0% (Oct 2.2%); gasoline +11.1% y/y (Oct +30.9%), -13.6% m/m, largest since April 2020, on higher North American refinery output; shelter 1.4%; food from stores 1.5% (Oct 2.0%); air transportation +26.0% y/y on jet fuel; CPI-common discontinued. Consensus 2.6% (BOE wrap, NBF 2.5%).",
+   "core": "CPI-trim 1.7% per Trading Economics only (lowest in over six years); CPI-median not found",
+   "status": "verified by main session (headline); core via TE only"
+  },
+  {
+   "beat": "macro",
+   "headline": "StatCan October manufacturing record",
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261214/dq261214b-eng.htm",
+   "published": "2026-12-14 08:30 ET",
+   "facts": "Sales record $82.3B, +2.0% m/m, +14.7% y/y; constant dollars +1.1%; 15 of 21 subsectors up; petroleum and coal products +5.5% to record $12.2B; primary metals +4.8% to $7.4B"
+  },
+  {
+   "beat": "markets",
+   "headline": "Rates/FX/indices Monday",
+   "source": "Trading Economics",
+   "url": "https://tradingeconomics.com/canada/currency",
+   "facts": "USD/CAD 1.4418 (+0.24%), ~69.4 US cents, weakest since Feb 2025; Canada 2y 3.12% (-6bp on day); Canada 10y ~3.60%; US10y ~4.87-4.88%; US futures Dow +0.5%, S&P +0.4%, Nasdaq100 +0.2%; Nikkei +~2% ~58,690, Tankan large-manufacturer confidence highest since 1991; Oracle and Micron report this week",
+   "status": "TE indicative, timing unclear"
+  },
+  {
+   "beat": "markets",
+   "headline": "Friday closes (from ledger 12-12, previously checked)",
+   "facts": "S&P 7,066.17 (+0.28%, wk -3.2%), Nasdaq 23,587.96 (+1.09%, wk -2.5%), Dow 48,993.88 (wk -3.5%), TSX 34,711.97 (-0.38%)"
+  },
+  {
+   "beat": "oil",
+   "headline": "Oil rebounds from four-month lows on fear of more Houthi attacks (Reuters via BOE)",
+   "url": "https://boereport.com/2026/12/14/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks/",
+   "published": "2026-12-14 02:22",
+   "facts": "0359 GMT: Brent 85.68 (+0.91), WTI 77.91 (+0.71); both fell ~6% Fri, weekly losses >7%; Houthis claimed 5 operations vs Saudi targets Sat incl. Jeddah port and East-West pipeline pumping station; IRGC reportedly targeted Ali Al Salem base Kuwait; IEA cut 2027 surplus estimate by more than a third; Tazawa: market has largely digested last week's news"
+  },
+  {
+   "beat": "oil",
+   "headline": "Four tankers ablaze in Strait of Hormuz, Iran says, blaming mines (Reuters via BOE)",
+   "url": "https://boereport.com/2026/12/14/four-tankers-ablaze-in-strait-of-hormuz-iran-says-blaming-mines/",
+   "published": "2026-12-14 04:46",
+   "facts": "Four tankers on fire in eastern Strait; Iran navy via Tasnim blames mines; says strait remains mined and closed to violators; CENTCOM contrary statement"
+  },
+  {
+   "beat": "oil",
+   "headline": "Gulf oil exports stall as Iran expands tanker strike range (Bousso, Reuters)",
+   "url": "https://boereport.com/2026/12/14/gulf-oil-exports-stall-as-iran-expands-tanker-strike-range-bousso/",
+   "published": "2026-12-14 05:00",
+   "facts": "Hormuz crude ~10M bpd since Sept vs pre-war ~13.5M (Kpler); 11.8M Nov to 10.5M Dec-to-date; at least 4 tankers hit in Dec (UKMTO); freight up tenfold YTD to >$30/bbl; Aramco Jan Arab Light OSP $8 below Oman/Dubai, lowest since at least 2003; Dubai cash premium <$1 vs record >$6 in March; IEA: 2027 surplus could exceed 2.5M bpd"
+  },
+  {
+   "beat": "oil",
+   "headline": "OPEC December MOMR",
+   "url": "https://www.newsquawk.com/headlines/opec-momr-dec-2026-demand-growth-forecast-trimmed-to-slightly-more-than-01mln-bpd-prev-02mln-bpd-2027-demand-growth-unchanged-at-26mln-bpd-non-doc-supply-growth-forecasts-unchanged",
+   "published": "2026-12-14 13:20 UTC",
+   "facts": "2026 demand growth trimmed to slightly more than 0.1M bpd (prev 0.2M); 2027 growth ~2.6M bpd unchanged; non-DoC supply growth ~0.6M both years; DoC Nov crude 41.45M bpd (+0.11M, secondary); Saudi direct communication Nov 9.30M (Oct 10.56M); EIA sees 2026 contraction 2.3M, IEA 2.7M"
+  },
+  {
+   "beat": "energy",
+   "headline": "WCS discount narrows",
+   "url": "https://boereport.com/2026/12/11/discount-on-western-canada-select-oil-narrows-4/",
+   "published": "2026-12-11 15:26",
+   "facts": "Jan WCS at Hardisty -22.40 Fri vs -22.70 Thu"
+  },
+  {
+   "beat": "energy",
+   "headline": "Canadian energy stocks slide (Dec 11)",
+   "url": "https://boereport.com/2026/12/11/canadian-energy-stocks-slide-as-crude-oil-falls-more-than-6/",
+   "facts": "CNQ, Suncor, Cenovus, Imperial -5 to -6.4%; Baytex ~-7%; Tourmaline -2%, Peyto -3.2%; Precision -5.8%; Enbridge -1.3%, TC -1.9%, Pembina -3%"
+  },
+  {
+   "beat": "energy",
+   "headline": "Strathcona is acquiring Greenfire on the cheap (Logan release)",
+   "url": "https://boereport.com/2026/12/11/strathcona-is-acquiring-greenfire-on-the-cheap/",
+   "published": "2026-12-11 11:56",
+   "facts": "Dissent by founder Robert Logan; ~C$2.7-2.9B; ~C$11/sh; share option $2 less than cash; 0.25 ratio; Waterous controls both, no market check; meeting Jan 12 2027; Cenovus paid ~C$5.7B EV for Athabasca (~45k boe/d); NAV deck ~US$59; ~C$2.8B tax pools; Hangingstone Expansion 9,664 bbl/d Q3 vs 35k capacity; Logan path to ~45k bbl/d; calls structure coercive. Info not independently verified per release. Earlier: Waterous ~72% of Greenfire, ~57% of Strathcona (BNN snippets)"
+  },
+  {
+   "beat": "energy",
+   "headline": "Tidewater Midstream/Renewables votes today",
+   "facts": "Meetings Dec 14, TWM 9:00 a.m. Calgary (after cutoff, no result); 0.88 TWM per TWR; TWR needs 2/3 plus majority of minority; ISS FOR; close ~Dec 18"
+  },
+  {
+   "beat": "energy",
+   "headline": "Tenaz operational update, RBL to $300M",
+   "url": "https://boereport.com/2026/12/14/tenaz-energy-corp-announces-operational-update-and-increased-credit-facility/",
+   "published": "2026-12-14 00:01",
+   "facts": "RBL $250M to $300M, undrawn; K17-FA-102B tested 34.6 MMcf/d gross (20.8 net) 26-hr; monopile ~40 MMcf/d gross; well cost ~EUR55M gross; payout ~3 months at spot TTF"
+  },
+  {
+   "beat": "energy",
+   "headline": "Baker Hughes sells subsea unit to Expro, $3.5B",
+   "url": "https://boereport.com/2026/12/13/baker-hughes-agrees-to-sell-subsea-unit-to-expro-in-3-5-billion-deal/",
+   "published": "2026-12-13 19:13",
+   "facts": "SSPS; $3.5B total; ~$1.925B cash; $350M prefs; ~98.9M Expro shares ($1.225B) giving BKR 47%; ~$150M synergies; combined 2026E rev ~$4.4B, adj EBITDA ~$835M; close 2H 2027"
+  },
+  {
+   "beat": "energy",
+   "headline": "BPX-SOCAR Haynesville deal",
+   "url": "https://boereport.com/2026/12/13/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets/",
+   "facts": "Non-op interest in north Louisiana; terms undisclosed"
+  },
+  {
+   "beat": "energy",
+   "headline": "US rigs (Baker Hughes Dec 11)",
+   "facts": "608 total (+1), oil 472, gas 126 (lowest since Aug 2026)"
+  },
+  {
+   "beat": "energy",
+   "headline": "B.C. royalty framework",
+   "facts": "From Jan 1: 5% transition/pre-payout minimum, 5-40% price-linked"
+  },
+  {
+   "beat": "energy",
+   "headline": "AltaGas Ridley Optimization II and 2027 guidance (Dec 8, context)",
+   "facts": "$500M, +65k bbl/d LPG early 2030; 2027 normalized EBITDA $2.30-2.45B; dividend $1.42 (+6%)"
+  },
+  {
+   "beat": "mining",
+   "headline": "Friday metals (metalcharts)",
+   "url": "https://metalcharts.org/market-report/2026-12-11",
+   "facts": "Gold 3,732.06 (+1.32%), silver 43.84 (+1.62%), COMEX copper 5.4885 (-0.29%), gold/silver ratio 85.1; Shanghai silver 9.9% over Western spot"
+  },
+  {
+   "beat": "mining",
+   "headline": "Copper Monday (Trading Economics)",
+   "url": "https://tradingeconomics.com/commodity/copper",
+   "facts": "COMEX ~$5.30/lb, -1.7%, ~-11.8% on month; SHFE inventories up over a third in a week to 40,060 t; Yangshan premium $420 from $500 record; Chinese smelters proposed output cuts; record $6.85 Sept 2026. Claimed $4.97 low on Dec 13 (Sunday) looks wrong - do not use",
+   "status": "indicative"
+  },
+  {
+   "beat": "mining",
+   "headline": "LME copper Dec 10 (Reuters via Kitco)",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-10/copper-price-pulls-back-strong-dollar-worries-higher-rates-after-us",
+   "facts": "3M copper -2.1% to $12,102/t; fell 15% in November; Yangshan $420 from $500 record, $80 three months earlier; tin cash/3M premium $935 highest since June 2023"
+  },
+  {
+   "beat": "mining",
+   "headline": "Gold/HH Monday (Trading Economics)",
+   "facts": "Gold ~3,704-3,708 (-0.5%); Henry Hub ~3.83 (-3.5 to -4%), storage -23 bcf vs -29 expected",
+   "status": "indicative"
+  },
+  {
+   "beat": "mining",
+   "headline": "Codelco chair smelter loss",
+   "facts": "$700-800M smelter cash loss 2026 (La Tercera via Reuters)"
+  },
+  {
+   "beat": "mining",
+   "headline": "Fortescue $450M Panda bond at 2.5%",
+   "published": "2026-12-10",
+   "facts": "inaugural, RMB"
+  },
+  {
+   "beat": "mining",
+   "headline": "Aquitaine Metals IPO",
+   "facts": "Launched Dec 10, ~C$100M (Northern Miner), ~14.3M shares at $7 (one report); Limousin France; no pricing yet"
+  },
+  {
+   "beat": "mining",
+   "headline": "Anglo-Teck",
+   "facts": "No new SAMR news; latest Oct: SAMR asked for concentrate supply commitments; target close by March 2027"
+  },
+  {
+   "beat": "mining",
+   "headline": "Freeport/Cerro Verde",
+   "facts": "Nothing new found"
+  },
+  {
+   "beat": "general",
+   "headline": "G20 at Doral: Carney agenda",
+   "url": "https://globalnews.ca/news/12190310/carney-in-miami-g20-ai-summit/",
+   "published": "2026-12-12",
+   "facts": "Mon-Tue; Monday sessions macro imbalances and energy supply chains, Tuesday AI; no scheduled Carney-Trump one-on-one; Rubio does not expect deal at summit, hopefully early next year; LeBlanc and Charette in Miami; Putin sends foreign minister; Ramaphosa barred; MBS skipping over Houthi attacks; Carney proposed International Council on Technological Stability"
+  },
+  {
+   "beat": "general",
+   "headline": "Trump to host Xi for dinner at end of G20 (Reuters)",
+   "url": "https://www.timeslive.co.za/news/world/2026-12-12-trump-to-host-xi-for-dinner-at-end-of-g20-summit/",
+   "published": "2026-12-12",
+   "facts": "Tuesday night dinner; trade truce expires Jan 10; rare earths on agenda; chip limits friction; 4th meeting this year"
+  },
+  {
+   "beat": "general",
+   "headline": "Trump says US will extend China truce (Dec 10)",
+   "facts": "New China tariffs capped at 20% on top of first-term 25%"
+  },
+  {
+   "beat": "general",
+   "headline": "Federal networks breach",
+   "facts": "Unauthorized activity on Foreign Affairs/Defence networks by people appearing to use AI tools; 18,000 access-card holders' data compromised (Immigration) - per Global News CP article"
+  }
+ ],
+ "gaps": [
+  "CPI market reaction and BoC Jan odds",
+  "AECO",
+  "Tidewater vote result (after cutoff)",
+  "Canadian 2027 budgets in window",
+  "mining.com blocked (403)",
+  "Freeport/Cerro Verde news",
+  "Anglo-Teck SAMR",
+  "LME Fri settle",
+  "silver/uranium Monday",
+  "Europe and Asia ex-Japan"
+ ],
+ "factcheck": {
+  "by": "sonnet fact-check subagent + main session StatCan read",
+  "confirmed": [
+   "OPEC MOMR",
+   "Reuters oil rebound",
+   "four tankers ablaze (Iran claim; CENTCOM disputes, detail not given)",
+   "Bousso column",
+   "Baker Hughes-Expro",
+   "Tenaz",
+   "G20 Global News (no one-on-one only in related headline)",
+   "Trump-Xi dinner",
+   "metalcharts Dec 11",
+   "StatCan CPI headline"
+  ],
+  "corrected": [
+   "Waterous 72%/57% not in Logan release - dropped",
+   "US$59 is the year-end-2025 reserve report price deck, not a NAV",
+   "Logan path: plant to ~26,000 bbl/d gross, not 45k - 45k dropped",
+   "18,000 access-card compromise is separate from AI-tools network breach; Foreign Affairs/Defence wording dropped",
+   "Trump-Xi: 4th meeting this year, 5th since return"
+  ],
+  "unverified": [
+   "CPI-trim 1.7% (Trading Economics only)",
+   "Canada 2y daily change",
+   "IRGC Ali Al Salem",
+   "CPI market reaction, BoC Jan odds",
+   "copper Monday level (TE only, inconsistent with Friday close)"
+  ]
+ }
+}

@@ -1,0 +1,511 @@
+[Basin & Pit. Thursday, December 17, 2026. Episode eight. News cutoff about 7:03 a.m. Mountain, Thursday.]
+
+MAC: Good morning, JJ. Thursday, December seventeenth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: So oil's back up. Wednesday it had its best day in a while, on more tanker attacks in the Gulf. And Ottawa's big project law is now actually law.
+
+NORA: Plus Kelt put out its twenty-twenty-seven budget, and it's kind of a bet on Alberta gas.
+
+MAC: Then the Pit. A big silver deal. First Majestic is buying Endeavour, and First Majestic's stock fell thirteen percent on it. Priya's here to explain why that matters more than the price.
+
+NORA: And copper finally bounced off the low. A little.
+
+MAC: Tape first.
+
+[THE TAPE]
+
+NORA: Okay. Wednesday was a good day, finally. S&P up about one and a fifth percent, to about sixty-nine seventy-four. Nasdaq up one and a half. Dow up less, about four tenths.
+
+MAC: Why?
+
+NORA: Chips. Micron and Nvidia led it. The A-P called it the best day since the day after Thanksgiving.
+
+MAC: And there's an Anthropic angle, right?
+
+NORA: There is, and we should say it, because Anthropic makes Claude, which makes this show. Trading Economics says chip stocks got a lift from reports Anthropic's talking to lenders about raising around seventeen billion dollars for Nvidia chips. That's reported, not announced.
+
+MAC: Okay. Noted. T-S-X?
+
+NORA: We couldn't get a clean Wednesday close. The numbers we found didn't agree with each other, so I'm not going to give you one.
+
+MAC: Fair. This morning?
+
+NORA: Futures are up again. S&P futures about one percent, Nasdaq futures almost two. Nvidia up about five percent before the open. Trading Economics says that's because the scrutiny on chip exports to China eased off a bit. And T-S-X futures are higher, on metals and oil.
+
+MAC: Data?
+
+NORA: U.S. jobless claims came out at eight-thirty Eastern, but we couldn't get a number we trust before we taped. One feed had a figure that looked like it might be from an older week. So, nothing from me on claims today.
+
+MAC: Fair. Fed odds?
+
+NORA: CME FedWatch had a January hike at about eighty percent this morning, per Trading Economics. March is about a coin flip.
+
+MAC: Rates.
+
+NORA: U.S. ten-year about four ninety-five. Up a few basis points. Canada's ten-year about three sixty-four. That's up from about three fifty-seven, which was the low after our soft C-P-I on Monday.
+
+MAC: Loonie?
+
+NORA: Still about sixty-nine cents. U.S.-Canada around one forty-four and a half.
+
+MAC: And Europe had a big morning.
+
+NORA: Two central banks before we went to tape. The Bank of England held at four percent. But the vote was five to four. Four people wanted to hike.
+
+MAC: Five-four. That's close.
+
+NORA: Very close. And the Bank said a hike as soon as February is possible. They also cut their inflation peak. Now around four percent in the middle of next year. In November they thought about five.
+
+MAC: And the E-C-B?
+
+NORA: The E-C-B hiked a quarter point. Deposit rate to two point seven five. That's per Trading Economics. We couldn't open the E-C-B's own release this morning, so treat the details as reported.
+
+MAC: So if that's right, that's the Fed, the Bank of Canada, and the E-C-B all hiking this month.
+
+NORA: And Japan's tomorrow. A hike to one and a half percent is the consensus.
+
+MAC: Oil.
+
+NORA: Wednesday settles, per C-N-B-C. Brent about eighty-six eighteen, up three and a half percent. W-T-I seventy-eight thirty-four, up about three.
+
+MAC: Off a four-month low on Tuesday.
+
+NORA: Right. And then the government numbers. The E-I-A said U.S. crude stocks fell about two million barrels last week. People expected a small build.
+
+MAC: But gasoline?
+
+NORA: Gasoline went the other way. Up about three million barrels, more than expected. Refineries running at about ninety-seven percent.
+
+MAC: So crude's tight, products aren't. Okay.
+
+NORA: Overnight it kept going. Reuters had Brent about eighty-eight and W-T-I just under eighty, around three-forty in the morning London time.
+
+MAC: W-C-S?
+
+NORA: No new print again. Last we have is twenty-two forty under.
+
+MAC: Gas.
+
+NORA: Henry Hub around three seventy-two this morning. Down about four and a half percent, on warm weather. No AECO print.
+
+MAC: Metals?
+
+NORA: Gold around thirty-six seventy, up a little. It touched about thirty-six forty Wednesday, lowest since the start of the month. Silver about forty-three. And copper's up almost three percent in New York this morning. About five thirty-seven a pound. More on that in the Pit.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane. Trade.
+
+NORA: Carney says Canada-U.S. talks haven't made any progress since he met Trump in November. CTV has him saying, quote, "We're not going to sign a bad deal."
+
+MAC: And on the other side?
+
+NORA: Trump said a deal will probably happen. And there are reports Jamieson Greer, the U.S. trade rep, said one could come before tariffs go up next month.
+
+MAC: The auto tariff thing.
+
+NORA: Yeah. Search summaries talk about a possible fifty percent tariff on Canadian autos in January. We still couldn't confirm that from a primary source. So, reported.
+
+MAC: And Carney's plan B?
+
+NORA: Mexico and Brazil. CTV says Canada's going to start free trade talks with Brazil.
+
+MAC: Which is nice, but Brazil doesn't buy our cars.
+
+NORA: No. Ukraine. The U.S. envoys, Steve Witkoff and Jared Kushner, met Ukrainian and Russian officials Wednesday, right at the Ukraine-Belarus border. Same day as a big prisoner swap.
+
+MAC: How big?
+
+NORA: Ukraine says a thousand and two of its soldiers have come home over two days. About seven hundred more expected by year end. And they talked about how to police a holiday ceasefire. New Year's, December thirty-first to January second. Then Orthodox Christmas, January sixth to eighth.
+
+MAC: Which is not a peace deal.
+
+NORA: It's not. And Russia hit Kyiv with missiles earlier this week, at least seven killed. But it's the most structure we've seen in a while.
+
+MAC: Middle East, we'll do in the Patch. Anything else?
+
+NORA: Micron reports tonight, after the close. It led yesterday's rally, so that's the A-I trade's next test.
+
+MAC: Okay. The Patch.
+
+[THE PATCH]
+
+MAC: So, oil. Let's do the why, because the move was big.
+
+NORA: Three and a half percent on Brent.
+
+MAC: Yeah. So on Wednesday, a drone hit a tanker loading fuel near Basra, in Iraq. Iraq's oil ministry confirmed that. Then the British maritime agency, U-K-M-T-O, said another tanker got hit by something, about ninety-six nautical miles east of Ras Al Khafji. That's near the Saudi-Kuwait border. Fire in the engine room.
+
+NORA: And Iran?
+
+MAC: Iran's Revolutionary Guards navy said four tankers were on fire in the Strait of Hormuz. And it announced what it called a new phase of management of the strait. Reuters couldn't verify the fire claim.
+
+NORA: Which we've heard before. On Monday it was four, then five.
+
+MAC: Right. So I take the Iranian numbers with a grain of salt. But a drone hit near Basra, that's confirmed. And Saudi Arabia says it shot down a Houthi cruise missile aimed at Riyadh.
+
+NORA: So the risk premium's back.
+
+MAC: Some of it. Brent's still a long way under the hundred seventeen it hit in late October. And that matters for budgets.
+
+NORA: Kelt?
+
+MAC: Kelt, and the Dallas Fed. The Dallas Fed survey came out Wednesday. U.S. producers expect W-T-I around seventy-nine bucks at the end of twenty-twenty-seven. And they're less confident than last time.
+
+NORA: So the people drilling the wells think we're about where we are now.
+
+MAC: Pretty much. Which, okay, Kelt. Twenty-twenty-seven budget, out at six this morning.
+
+NORA: Remind JJ who Kelt is.
+
+MAC: Calgary producer. Montney and Charlie Lake, so northwest Alberta and northeast B.C. About sixty percent gas, forty percent oil and liquids.
+
+NORA: Numbers.
+
+MAC: Capex four hundred seventy million. That's up nineteen percent on this year. Production sixty-five to sixty-seven thousand barrels of oil equivalent a day. Up about thirty-one percent.
+
+NORA: Wait. Thirty-one percent more production on nineteen percent more money?
+
+MAC: Yeah. Part of that is their gas plant. Albright. It got restarted in late November, and they say they're already running about seven percent above their exit guidance.
+
+NORA: So some of next year's growth is just a plant coming back.
+
+MAC: Exactly. It's not all new drilling. That's the first thing I'd check if I were covering it.
+
+NORA: Cash flow?
+
+MAC: Adjusted funds flow five twenty-five million. Up twenty-three percent. So cash flow beats capex by about fifty-five million. Year-end debt ninety-four million. Two tenths of a turn.
+
+NORA: Basically nothing.
+
+MAC: Basically nothing. Now the deck. This is the part I like.
+
+NORA: Go.
+
+MAC: W-T-I seventy-two. That's down from eighty-five in their last deck. So they've cut oil fifteen percent.
+
+NORA: And it's below the Dallas Fed number.
+
+MAC: Below the Dallas Fed number, and below spot. But AECO? Two twenty a gigajoule. Up from a dollar sixty-six. That's a third higher.
+
+NORA: So they cut oil and raised gas.
+
+MAC: Yeah. And for context, Pembina's budget, which we did yesterday, had AECO at about one ninety-two. So Kelt's more bullish on Alberta gas than Pembina is.
+
+NORA: Why would they be?
+
+MAC: My view? L-N-G Canada. Phase two took F-I-D in September. More Canadian gas going to the coast. And they need to believe it, because sixty percent of their volume is gas.
+
+NORA: And if AECO stays at a dollar fifty?
+
+MAC: Then the cash flow number's too high. Their release says they can spend more later in the year if prices allow. Which means they can also not spend it.
+
+NORA: That's the flexible budget.
+
+MAC: That's the flexible budget. And the deal angle, JJ. A growing Montney gas name, debt basically zero. We said yesterday the target list is shrinking. Names like this are on it.
+
+NORA: Okay, Ottawa.
+
+MAC: Bill C-thirty-nine. The Building Canada Strong Act. It got Royal Assent on Wednesday. The Senate passed it Wednesday too. BOE Report says the vote was fifty-eight to twenty-one, but the Parliament site doesn't show the count, so call that reported.
+
+NORA: We've had it in the thread tracker for a week as "in the Senate."
+
+MAC: Now it's law. What it does. A one-year deadline on federal project reviews. A bigger role for the Canada Energy Regulator. Ottawa can designate what it calls Regions of National Interest. And some labour changes, to limit supply chain disruptions.
+
+NORA: Like the Ridley Island strike?
+
+MAC: That's the kind of thing, yeah. But a lot of it only kicks in later, by order in council. So it's law, but it's not running yet. And the duty to consult Indigenous groups is still there.
+
+NORA: So what does it mean for Pacific Link?
+
+MAC: The pipeline files with the regulator early next year. My view: if the one-year clock actually works, a decision lands around early twenty-twenty-eight. Which is when they've been talking about F-I-D.
+
+NORA: And ATB had a forecast out this morning.
+
+MAC: Yeah. ATB sees Alberta growing two point six percent next year. Canada one point nine. And it lists Pacific Link and Pathways, the carbon capture project, as upside if they get to F-I-D.
+
+NORA: So the bank's base case doesn't even have them.
+
+MAC: Right. Which is the honest way to do it.
+
+NORA: Quick hits?
+
+MAC: Quick hits. Cenovus. Chief operating officer Andrew Dahlin retires March first. John Soini, who runs thermal and the Atlantic offshore, becomes C-O-O of upstream January first.
+
+NORA: Gran Tierra.
+
+MAC: Gran Tierra closed the sale of its Colombia and Ecuador businesses. About one point three billion total consideration. The buyer took on the bonds. So Gran Tierra's now a small Canada and Azerbaijan company, eleven to twelve thousand barrels a day, no debt.
+
+NORA: That's a whole different company.
+
+MAC: Yeah, it's a new stock really. And here's one for the heavy oil thread. The Waseca formation, in Saskatchewan and eastern Alberta. More than a hundred twenty-five thousand barrels a day in October. It was about twenty-five thousand in July twenty-twenty.
+
+NORA: Five times.
+
+MAC: Five times, in six years. Mostly thermal and multilateral wells. Cenovus, C-N-R-L, Strathcona, Cardinal, a couple others are about ninety percent of it.
+
+NORA: And that's all heavy.
+
+MAC: All heavy. So more barrels needing a pipe. Which is the W-C-S story again.
+
+NORA: Anything on Greenfire or Advantage?
+
+MAC: Nothing new. Votes are still January seventh for Advantage, January twelfth for Greenfire. Tidewater and the Saturn-Viking deal should close Friday.
+
+NORA: And the big guys?
+
+MAC: A Reuters piece on BOE says the five oil majors are on track for roughly a hundred seventy-eight billion in profit this year. Up a hundred nine percent. And about a hundred thirty-nine billion of cash at the end of the third quarter.
+
+NORA: That's a lot of cash.
+
+MAC: And Shell's C-E-O said they won't let it, quote, "burn a hole through our pockets."
+
+NORA: Which is what a C-E-O says right before he spends it.
+
+MAC: Ha. Maybe. Shell already bought ARC this year. That one deal is about forty-five percent of all Canadian oil and gas M&A in twenty-twenty-six.
+
+NORA: And B.C.?
+
+MAC: B.C.'s new royalty starts January first. Five to forty percent, linked to price. The minister defended it Wednesday. His line was, quote, "Fifty per cent of zero is zero." Meaning, a lower rate that gets wells drilled beats a high one that doesn't.
+
+NORA: That's a pretty good line, actually.
+
+MAC: It is. Okay. Nora, the Pit.
+
+[THE PIT]
+
+NORA: The Pit. And we've got Priya back. Priya, hi.
+
+PRIYA: Hi, JJ. Hi guys.
+
+NORA: Priya used to do M&A and she explains how deals actually get done. So. First Majestic is buying Endeavour Silver.
+
+PRIYA: Two point six billion U.S. dollars. All stock. Endeavour shareholders get point seven five two of a First Majestic share for each Endeavour share. And a hundredth of a cent in cash.
+
+MAC: Wait, a hundredth of a cent?
+
+PRIYA: Yeah. It's a technicality. Basically, it's a share deal.
+
+NORA: Explain the exchange ratio to JJ.
+
+PRIYA: So you don't pay a dollar number. You pay a number of your own shares. Point seven five two. Fixed. Whatever First Majestic trades at, Endeavour holders get that many shares.
+
+NORA: So the premium moves.
+
+PRIYA: The premium moves. When they announced it, the offer worked out to about eight eighty-five U.S. a share. Thirty-two percent over Endeavour's close on Tuesday in New York.
+
+MAC: And then?
+
+PRIYA: And then, per the Northern Miner, First Majestic fell thirteen percent on Wednesday. To about fourteen seventy-four Canadian. So the offer's now worth about eleven oh eight Canadian per Endeavour share. That's only about a fourteen and a half percent premium, on Tuesday's Toronto prices.
+
+NORA: So the premium got cut in half in one day.
+
+PRIYA: More than half. Thirty-two to fourteen and a half.
+
+MAC: And Endeavour?
+
+PRIYA: Up fourteen percent, to about eleven oh three Canadian. Which is basically right at the offer value.
+
+NORA: So the market thinks the deal closes.
+
+PRIYA: Yeah. When the target trades right at the offer, the market's saying, we think this happens. When it trades well below, the market doubts it.
+
+MAC: That gap's called the spread, right?
+
+PRIYA: The arb spread. And right now it's tiny.
+
+NORA: So why'd First Majestic fall?
+
+PRIYA: The market's saying they paid too much. Or they're issuing a lot of stock. Endeavour holders end up with about thirty-one percent of the combined company. Combined, it's around eight and a half billion.
+
+MAC: So First Majestic holders went from a hundred percent of their company to sixty-nine.
+
+PRIYA: Right. And they only did that if what they're getting is worth more than thirty-one percent of the whole. That's the test.
+
+NORA: Break fee?
+
+PRIYA: A hundred six million, both ways. So about four percent of deal value. That's on the high side, in my view.
+
+NORA: And timing.
+
+PRIYA: Shareholder votes by the end of February. Close in the second quarter.
+
+MAC: Can I ask the dumb question? Why would anybody do a silver deal right now? Silver's crashed.
+
+NORA: That's the right question. Kitco said silver was about a hundred twenty in January. It's about forty-three now.
+
+PRIYA: Which is kind of why. When prices drop, everyone's stock drops together. So a share deal is less painful. You're both paying in cheap paper. Nobody's selling at the bottom for cash.
+
+MAC: Okay, that makes sense.
+
+NORA: Classroom's going to come back to this. Thanks, Priya.
+
+PRIYA: Anytime.
+
+NORA: Okay, copper. It's still near the low, but it bounced. Reuters, via Kitco, says L-M-E three-month copper closed official trading Wednesday at about eleven thousand seven hundred a tonne. Up almost one percent.
+
+MAC: From?
+
+NORA: From a twelve-month low of about eleven thousand four eighty, the day before. And this morning, New York copper's up almost three percent, about five thirty-seven a pound.
+
+MAC: Why the bounce?
+
+NORA: Supply. Congo's customs agency ordered a hold on exports from forty-five mining companies in the copper and cobalt belt. The Northern Miner says it's over fuel use, and Bloomberg says the hold is temporary. We don't know how much metal.
+
+MAC: That's a lot of companies.
+
+NORA: It's a lot of companies. And there's fog delaying Chinese imports, which pushed premiums in China up again.
+
+MAC: And the bear case?
+
+NORA: The demand worry. Reuters said people are questioning the A-I and data centre demand story. Plus the strong dollar.
+
+MAC: And BMO cut its numbers.
+
+NORA: BMO cut everything, per the Northern Miner. Twenty-twenty-seven copper down nine percent, to thirteen thousand three hundred a tonne. Gold cut twenty-three percent, to about thirty-eight seventy-five an ounce.
+
+MAC: But thirteen-three is still way above where copper is.
+
+NORA: That's what I'd point out. Even after the cut, BMO's copper number is about fourteen percent above Wednesday's close. So they're still calling for a rebound.
+
+MAC: And gold?
+
+NORA: Thirty-eight seventy-five versus about thirty-six seventy now. So about five percent above spot. And they cut price targets for ninety-eight mining stocks.
+
+MAC: Ninety-eight.
+
+NORA: Ninety-eight. And they cut twenty-twenty-seven cash flow per share for the precious metals names by thirty-six percent. That's the operating leverage thing we did Tuesday. Gold drops a little, margins drop a lot.
+
+MAC: Okay. And McEwen?
+
+NORA: Yeah, this ties to Rio. Remember Monday, Rio said it's doubling its stake in McEwen Copper. That's the Los Azules project, in Argentina.
+
+MAC: Right.
+
+NORA: The Northern Miner had a piece Wednesday on the financing. Los Azules needs up to four and a half billion to get to production. The feasibility study has it making about two hundred five thousand tonnes of copper cathode a year for the first five years. Initial capex three point two billion.
+
+MAC: Feasibility study, for JJ.
+
+NORA: The final big engineering study before you decide to build. It's the one banks lend against. And cathode means finished copper metal. Ninety-nine-point-something pure. Usually from a leach operation, the S-X-E-W line we talked about. Not concentrate you send to a smelter.
+
+MAC: Which right now is a good thing.
+
+NORA: Right now that's a very good thing, because smelters are charging you nothing or paying you. Remember negative T-Cs. Cathode skips all that.
+
+MAC: How are they paying for it?
+
+NORA: They want to borrow sixty percent. So up to one point eight billion in equity. And here's the bit I wanted JJ to hear. Rob McEwen personally put up eighty-five million of a two hundred forty million dollar loan. Four years. At twelve percent.
+
+MAC: Twelve.
+
+NORA: Twelve, plus warrants. That's what it costs to fund a greenfield copper mine before anyone's committed. Everyone says the world needs copper, and the money still costs twelve percent.
+
+MAC: And that's why Rio's stake matters.
+
+NORA: Exactly. A major in the cap table makes the lenders a lot calmer. They're targeting a construction decision mid twenty-twenty-seven. First copper twenty-thirty.
+
+MAC: Quick ones.
+
+NORA: Zimbabwe's minister says the lithium concentrate export ban on January first is still on. Miners asked for nine more months to build plants. A cabinet committee's looking at it.
+
+MAC: And the deep sea one.
+
+NORA: The Metals Company. The U.S. ocean agency, N-O-A-A, certified its seabed mining application, so it moves to environmental review. Nobody's got a commercial permit yet. And the International Seabed Authority says the U.S. doesn't have the right to grant one anyway.
+
+MAC: Freeport?
+
+NORA: Nothing new. Anglo-Teck, nothing new. Still waiting on China.
+
+[CLASSROOM]
+
+MAC: Classroom.
+
+NORA: Okay. All-share deals, and how you decide who gets what. Because First Majestic is the perfect example.
+
+MAC: Go.
+
+NORA: So in a cash deal, the question is simple. Is the price fair? In a share deal, the question is, is the split fair? Endeavour gets thirty-one percent. Is that the right number?
+
+MAC: And how do you check?
+
+NORA: It's called contribution analysis. You line up what each company brings. Production. Cash flow. Reserves. And for a miner, mainly N-A-V. Net asset value. The value of the mines, discounted, minus the debt.
+
+MAC: So if Endeavour brings thirty-five percent of the combined N-A-V and gets thirty-one percent of the shares?
+
+NORA: Then Endeavour holders are getting a bad deal, and First Majestic holders are getting a good one. If it brings twenty-five percent and gets thirty-one, it's the other way round.
+
+MAC: And First Majestic falling thirteen percent says the market thinks it's the second one.
+
+NORA: Or it thinks First Majestic's own N-A-V was too high. Either way. Now here's the JJ part.
+
+MAC: The Cerro Verde model.
+
+NORA: The Cerro Verde model. Picture a share deal where Cerro Verde is one of the assets. Your model's N-A-V is literally the number that goes into the contribution table. So every assumption we've talked about, long-term copper, the moly credit, sustaining capex, the discount rate, moves the ownership split.
+
+MAC: So a model mistake turns into a percent of a company.
+
+NORA: Right. If your N-A-V is ten percent too high, you're arguing your client deserves a bigger slice than it does. And the other side's bankers will find it.
+
+MAC: What else matters?
+
+NORA: P-slash-N-A-V. Price over N-A-V. If the buyer's stock trades at a higher multiple of N-A-V than the target, its shares are expensive currency. It can buy N-A-V cheaply with them. That's N-A-V accretive.
+
+MAC: And if it's the other way?
+
+NORA: Then it's giving away cheap shares to buy expensive ones. Dilutive. So the first thing a mining M-D asks on a share deal is, what are both P-slash-N-A-Vs, and is it accretive per share.
+
+MAC: And one more thing JJ should notice. The fixed ratio.
+
+NORA: Yeah. Fixed exchange ratio means the target takes the risk on the buyer's stock. Endeavour holders just lost half their premium in a day. Sometimes deals use a collar, so the ratio moves within a band to protect them. This one, as far as we read, is just fixed.
+
+MAC: Got it.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. Say you're on the First Majestic side. What do they ask you to build first?
+
+NORA: The premium chart. Endeavour's implied price and premium at every First Majestic share price. So when the M-D asks what happens if we fall another ten percent, you just point.
+
+MAC: Then?
+
+NORA: The contribution table. Production, cash flow next year, N-A-V, reserves. Each company's share next to thirty-one percent.
+
+MAC: And pro forma.
+
+NORA: Pro forma ownership, and N-A-V per share and cash flow per share before and after. Accretive or dilutive. Then the break fee as a percent of deal value. About four.
+
+MAC: And on the Kelt side, if you got staffed?
+
+NORA: You'd do it, Mac.
+
+MAC: I'd do an AECO grid. Their cash flow at a dollar fifty, two twenty, and three. Then which buyers need the gas. That's your list of who calls.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker.
+
+MAC: Rates. FedWatch about eighty percent for a January hike. Bank of England held five-four, the E-C-B reportedly hiked. Japan tomorrow.
+
+NORA: Heavy oil. Still no W-C-S print. C-thirty-nine is law, which helps Pacific Link's timeline. Waseca's five times bigger than in twenty-twenty, so more heavy barrels looking for a pipe.
+
+MAC: Copper. Bounced off the one-year low on Congo export holds. BMO still sees thirteen-three next year. McEwen's paying twelve percent to fund Los Azules. Anglo-Teck, still waiting on China.
+
+NORA: Consolidation. Kelt's a clean growing gas name with almost no debt. Tidewater and Saturn close Friday. Advantage January seventh, Greenfire January twelfth.
+
+MAC: Oil price. Brent up three and a half on tanker attacks, about eighty-eight overnight. But Kelt's budget says seventy-two, and the Dallas Fed survey says seventy-nine. Nobody's budgeting for the war.
+
+NORA: A-I. Best day since Thanksgiving on chips. Micron tonight.
+
+MAC: Streams. Nothing new.
+
+NORA: Freeport. Nothing new.
+
+MAC: And watch: Micron tonight, Japan tomorrow, Canadian retail sales tomorrow. And whether anyone puts a real number on that January auto tariff.
+
+[SIGN-OFF]
+
+NORA: That's Thursday. If someone asks about First Majestic, say "fixed ratio, so the premium floats." That's the whole thing.
+
+MAC: See you tomorrow, JJ.

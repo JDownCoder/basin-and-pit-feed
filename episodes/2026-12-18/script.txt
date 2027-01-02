@@ -1,0 +1,415 @@
+[Basin & Pit. Friday, December 18, 2026. Episode nine. News cutoff about 7:03 a.m. Mountain, Friday.]
+
+MAC: Good morning, JJ. Friday, December eighteenth. Basin and Pit. I'm Mac.
+
+NORA: And I'm Nora.
+
+MAC: So oil's heading for its best week in a while. Iran hit at least eight tankers on Thursday. That's the most in one day since the war started.
+
+NORA: And Wall Street had a huge day. S&P up more than three percent. Then Micron reported last night and kind of took the air out of it.
+
+MAC: In the Patch, South Bow is buying PetroChina out of a pipeline they've been fighting over. And Alberta's gas tax holiday is staying. Which tells you what oil price the province is counting on.
+
+NORA: Copper's back above twelve thousand. And in Classroom, what it actually means to buy out your partner. Which, JJ, is a Cerro Verde question.
+
+MAC: Dev's with us for the Tape, because Japan hiked overnight.
+
+[THE TAPE]
+
+NORA: Okay. Thursday. S&P five hundred up about three point two percent, to about seventy-one ninety-seven. Nasdaq up about four. Dow up more than a thousand points, about two percent.
+
+MAC: Three percent. On a Thursday in December.
+
+NORA: Yeah, no, that's a lot. C-N-B-C says Wednesday plus Thursday was the S&P's best two days since April of last year.
+
+MAC: What did it?
+
+NORA: Chips. Nvidia up almost twelve percent, A-M-D about the same, Intel about eleven. Trading Economics puts it down to A-I financing deals and partnerships.
+
+MAC: Same story as Wednesday, just louder.
+
+NORA: Louder. And then Micron reported after the close. They beat. Revenue about sixty-three and a half billion for the quarter, a bit over what people expected.
+
+MAC: So why's it down?
+
+NORA: Guidance. They said about sixty-eight billion next quarter, and some people wanted more than seventy. The worry is memory prices peaking. Stock was down six or seven percent after hours.
+
+MAC: So beat, but not the beat people wanted.
+
+NORA: Right. And futures are lower this morning. Nasdaq futures down a bit over half a percent, S&P futures down about a quarter.
+
+MAC: And it's quad witching today?
+
+NORA: It is. A huge pile of options expire today. So expect a weird, jumpy session. Don't read too much into the close.
+
+MAC: T-S-X?
+
+NORA: Up about eight tenths of a percent Thursday, to about thirty-four fifty-three hundred. Gold miners, oil names, Suncor up almost two. It lagged the U.S. because it doesn't have much in chips.
+
+MAC: Data?
+
+NORA: U.S. jobless claims, a hundred eighty-one thousand. People expected about a hundred ninety-five. Trading Economics says that ties a fifty-seven-year low. Philly Fed manufacturing slipped to about two.
+
+MAC: So the job market's still tight. Which is not what you want if you're hoping the Fed stops.
+
+NORA: No. FedWatch odds for a January hike are somewhere between eighty and eighty-seven percent, depending which morning print you look at.
+
+MAC: Okay. Japan. Dev, welcome back.
+
+DEV: Thanks, Mac. Morning, JJ.
+
+MAC: Bank of Japan hiked.
+
+DEV: A quarter point, to one and a half percent. Highest since nineteen ninety-five. Vote was seven to two, two people wanted to wait. That's per Trading Economics, so treat the vote split as reported.
+
+NORA: And the yen?
+
+DEV: Barely moved. Dollar-yen's around one sixty-one and a half. Governor Ueda sounded pretty relaxed about inflation, so people read it as, we're not in a hurry to go again.
+
+MAC: Why does JJ care about the yen?
+
+DEV: Two reasons. One, at one sixty-one, Tokyo might step in and buy yen. That can shake every market for a day. Two, Japan's been the cheap place to borrow for a long time. When that gets less cheap, money that was borrowed there to buy stuff elsewhere can come home.
+
+MAC: And yields here?
+
+DEV: U.S. ten-year about four ninety-eight. Basically five percent. Canada's ten-year about three sixty-nine. That's up from about three fifty-seven on Monday, after the soft C-P-I.
+
+NORA: So the gap's still big.
+
+DEV: Still big. And the loonie's still about sixty-nine cents. U.S.-Canada around one forty-four and a half. The U.S. dollar index is around a hundred and six. It backed off a twenty-one-month high on Thursday, but it's still on track for an eighth straight weekly gain.
+
+MAC: Canadian retail sales came out at six-thirty our time.
+
+DEV: They did, and we don't have a clean number. One calendar showed October down about one percent, but we couldn't check it against StatCan before we taped. So nothing from me on that.
+
+MAC: Fair. Thanks, Dev.
+
+DEV: Anytime.
+
+MAC: Oil.
+
+NORA: Thursday settles, per C-N-B-C. W-T-I eighty-one fifty-one. Brent eighty-nine sixty-six. Both up about four percent.
+
+MAC: After three percent on Wednesday.
+
+NORA: Right. Overnight, Reuters had Brent at eighty-nine forty-nine and W-T-I eighty-one thirty, early London. Basically flat. Both on track for more than five percent on the week.
+
+MAC: And Tuesday they were at four-month lows.
+
+NORA: Yup. W-C-S, still no fresh print. Gas, Henry Hub about three fifty-five, down again. Warm weather, and storage is about six percent above the five-year average. No AECO print.
+
+MAC: Metals.
+
+NORA: Gold closed Thursday about thirty-six ninety-three, up about one percent. Silver about forty-three thirty-seven, up two and a half. This morning both look softer, but the quotes are messy, so I'll leave it there. Copper, we'll do in the Pit.
+
+[OUTSIDE OUR LANE]
+
+MAC: Outside our lane.
+
+NORA: Korea's president, Lee Jae-myung, meets Trump at Mar-a-Lago today. Fourth time they've met. The Korea Times says Alaska L-N-G is on the list, plus Korean investment pledges and nuclear subs.
+
+MAC: Alaska L-N-G. So, a competitor for the Asian buyers our West Coast projects want.
+
+NORA: Yeah. If Korea signs up for Alaska gas, that's one fewer buyer looking at Ksi Lisims. We'll see what comes out of it. That's after our cutoff.
+
+MAC: Washington and Nvidia.
+
+NORA: Commerce Secretary Lutnick told a Senate panel Nvidia could face steep fines over how it checks who's buying its chips. That's from C-N-B-C's live blog. Nvidia was down about one percent before the open.
+
+MAC: After going up twelve.
+
+NORA: After going up twelve. And on trade, nothing new since Carney said no progress. The U.S. trade rep said they're on the five-yard line, and named autos, steel and aluminum as what's left.
+
+MAC: Five-yard line. Sure.
+
+NORA: Last thing. Canada told the U.N. again it won't hit its twenty-thirty emissions target. Down as much as twenty-five percent from twenty-oh-five, against a target of forty to forty-five.
+
+MAC: Nobody in the patch is surprised by that one.
+
+[THE PATCH]
+
+MAC: Okay. The Patch. Oil first, because Thursday was a big day.
+
+NORA: Eight tankers.
+
+MAC: At least eight, per Reuters sources. Iran hit tankers across the Middle East on Thursday. Most in a single day since the U.S. and Israel went to war with Iran back in February. Six of the eight were carrying crude.
+
+NORA: Where?
+
+MAC: All over. Drones hit two tankers loading fuel near Basra, in Iraq. One caught fire. Another one, carrying Iraqi crude, got hit more than a hundred nautical miles out. And C-N-B-C quotes the U-K-M-T-O, the British maritime agency, saying at least five ships were attacked over a day.
+
+NORA: Why now?
+
+MAC: The U.S. has a naval blockade on Iran's ports. It's cutting off their oil money. So analysts think Iran's escalating. There's a nice line from a Kpler analyst in the C-N-B-C piece. Iran's options are, quote, "They can endure; they can negotiate; or they can escalate."
+
+NORA: And they picked option three.
+
+MAC: This week, yeah. But here's where I'd push back on the headlines. One analyst, Tim Waterer at K-C-M, told Reuters the attacks are adding to the risk premium, not really cutting supply.
+
+NORA: And there's the Bousso column.
+
+MAC: Right. Ron Bousso at Reuters says Middle East crude exports are back to about seventeen million barrels a day. Near where they were before the war. So the oil's mostly still getting out.
+
+NORA: So it's fear, not lost barrels.
+
+MAC: Mostly fear. Which means it can go away fast. Remember, Brent was at a four-month low on Tuesday.
+
+NORA: Does it matter for Canada if it's just fear?
+
+MAC: It matters through shipping. Goldman put out a note Thursday saying shipping costs stay high until the conflict ends. That's a headline we read, not the full note. But we've talked about this. If it costs more to move a barrel from Vancouver to Asia, that comes out of the W-C-S price.
+
+NORA: Because the buyer pays freight, and the barrel at the dock is worth less.
+
+MAC: Exactly. So higher Brent helps, expensive freight hurts a bit. Net, still a good week for Canadian producers.
+
+NORA: And Russia?
+
+MAC: Russian refining is at a post-Soviet low. Reuters says it's running about half of capacity after Ukrainian drone strikes. So less Russian diesel around. That's more of a product story than a crude story.
+
+NORA: Okay. South Bow.
+
+MAC: South Bow. This one's fun. South Bow is buying PetroChina's fifty percent of the Grand Rapids pipeline system. So they'll own all of it.
+
+NORA: Remind JJ who South Bow is.
+
+MAC: The liquids pipeline company TC Energy spun off. Keystone, mostly. And Grand Rapids is an oil sands line. About four hundred sixty kilometres of pipe running from the MacKay area up north down to the Heartland and Edmonton.
+
+NORA: Price?
+
+MAC: About six hundred forty million U.S. Nine hundred twenty million Canadian. Close in the first quarter.
+
+NORA: And what do they get?
+
+MAC: They say about seventy-five million U.S. a year of extra EBITDA. About sixty million of extra distributable cash flow in the first full year. Contracts run to twenty-forty-three.
+
+NORA: So, roughly eight and a half times EBITDA.
+
+MAC: About eight and a half. That's my math, not theirs. For a contracted line with seventeen years left on the contracts, that's not expensive.
+
+NORA: Wait, you said fighting. Why fighting?
+
+MAC: So this is the good part. Canadian Press says PetroChina gave notice in November twenty-twenty-five that it wanted to use an option to buy South Bow's half. It went to court in Alberta. And now it's the opposite. South Bow is buying them out instead.
+
+NORA: Huh. So the buyer became the seller.
+
+MAC: And the release says all the litigation and arbitration between them gets settled when the deal closes. So part of what South Bow is buying is the end of a fight.
+
+NORA: How's it paid for?
+
+MAC: Cash, commercial paper, and the credit line if they need it. No new shares.
+
+NORA: So leverage goes up.
+
+MAC: Yeah. They target four times debt to EBITDA. They were at four point three in the third quarter. They say it goes up a bit in the first half of next year, then gets back to about four point three by year-end.
+
+NORA: So it doesn't get them closer to four.
+
+MAC: Not next year. That's the trade-off. Accretive, but it pushes the deleveraging out. If I'm a rating agency, that's my first question.
+
+NORA: And PetroChina?
+
+MAC: A Chinese state company taking cash out of the oil sands. Not new. But worth noticing. And there's a mutual termination fee of about thirty-five million U.S. if it falls apart.
+
+NORA: Advisors?
+
+MAC: Jefferies on the money side. Fasken and Stikeman on legal.
+
+NORA: Okay. Alberta.
+
+MAC: Alberta's renewing the gas tax holiday for three more months. No provincial fuel tax, thirteen cents a litre, through the end of March.
+
+NORA: But there's a rule for this, right?
+
+MAC: There's a rule. The tax comes back based on W-T-I. And W-T-I averaged about eighty-two thirty-seven from mid-November to Tuesday. Under their own rule, that should've brought back nine cents a litre on January first.
+
+NORA: So they're ignoring their own trigger.
+
+MAC: They're overriding it. The N-D-P says it's to buy votes, election's next October. It costs about seven hundred fifty million over six months.
+
+NORA: Can they afford it?
+
+MAC: That's the bit I care about. The fiscal update now has an eight and a half billion dollar surplus. They'd expected a nine point four billion deficit.
+
+NORA: That's an eighteen billion dollar swing.
+
+MAC: About that, yeah. And it's oil. The update assumes W-T-I at eighty-three fifty. Back in February they assumed sixty and a half.
+
+NORA: Wait. Kelt's budget on Thursday used seventy-two.
+
+MAC: Seventy-two. So, we said yesterday nobody's budgeting for the war. That's true for producers. The province, though, is now counting on war prices.
+
+NORA: That's a view.
+
+MAC: That's a view. Producers are being careful, and the government's spending the windfall. If Brent drops back to the low eighties when the shooting stops, Alberta's the one with the hole.
+
+NORA: Anything else in the Patch?
+
+MAC: Quick ones. Tidewater and Saturn's Viking deal were both supposed to close around today. We haven't seen a closing release for either. On L-N-G, a law firm working for Stand dot earth warned the Canada Infrastructure Bank about legal risk if it backs Ksi Lisims. That's the Nisga'a project. Bloomberg reported earlier this month Ottawa's talking loan guarantees for its pipeline.
+
+NORA: And the F-I-D?
+
+MAC: The developer wanted it by the end of this year. We'd be surprised. That's a view.
+
+[THE PIT]
+
+NORA: Okay. The Pit. Copper.
+
+MAC: Back above twelve thousand.
+
+NORA: Back above twelve thousand. Mining dot com reported L-M-E three-month copper up about three percent Thursday, to about twelve thousand ten a tonne late in London. We couldn't open the full story, and couldn't confirm it anywhere else. So, reported.
+
+MAC: And Tuesday was the low.
+
+NORA: Tuesday it hit eleven thousand four seventy-nine fifty, a twelve-month low. So it's bounced about four and a half percent in two days.
+
+MAC: Why?
+
+NORA: Short covering. People who bet on it falling bought back. And it rode the tech rally. Plus the stuff we said yesterday. Congo held up exports from forty-five producers. And Chinese import premiums are near records.
+
+MAC: So is this the bottom?
+
+NORA: I wouldn't say that. It's a bounce off a low. In New York this morning copper's a touch lower, about five thirty-seven a pound.
+
+MAC: The stocks moved more.
+
+NORA: Way more, in that same report. Freeport up almost five percent. Southern Copper up almost four.
+
+MAC: Okay.
+
+NORA: And this is the bit I want JJ to notice. The same story says Freeport's still down about twenty-eight percent since the end of September. Copper, by my math, is down about eighteen from its September record.
+
+MAC: So the stock fell more than the metal.
+
+NORA: And it bounced more. That's operating leverage again. We did it with gold on Tuesday. If your costs are fixed, a small move in price is a bigger move in margin.
+
+MAC: And then the market slaps a lower multiple on top.
+
+NORA: Right. P-over-N-A-V comes down too. So you get hit twice. And on the way up, you get it twice.
+
+MAC: Freeport news?
+
+NORA: Nothing new from Freeport. Nothing new on Grasberg or Cerro Verde. Just the stock.
+
+MAC: Anglo-Teck?
+
+NORA: Nothing new. Still waiting on China's regulator.
+
+MAC: Gold.
+
+NORA: Gold's the interesting one. Thursday gold was up about one percent to about thirty-six ninety-three. But the forecasts are all over the place. Kitco headlines from Thursday: Heraeus sees five thousand next year. State Street says it could push toward five thousand in the back half.
+
+MAC: And BMO cut to thirty-eight seventy-five on Monday.
+
+NORA: Right. So you've got smart people at thirty-nine hundred and smart people at five thousand. That's almost thirty percent apart.
+
+MAC: What does a banker do with that?
+
+NORA: You don't pick one. You run the N-A-V at a few prices, and you show the M-D the range. And you notice which number the company's using in its deck.
+
+MAC: Okay. Other quick ones.
+
+NORA: Headlines from mining dot com we didn't fully read. Codelco says it won't close the Chuquicamata complex. And Antofagasta has started testing its four point four billion dollar Centinela plant in Chile.
+
+MAC: So new supply's coming even with copper down.
+
+NORA: Slowly. Centinela was approved when copper was cheaper than today, so it still works. And Canada, at a G-seven critical minerals meeting, Metal Tech News reports thirty-five new partnerships on sixteen projects worth about eleven billion U.S. One source, so reported.
+
+MAC: First Majestic?
+
+NORA: Nothing new on the Endeavour deal. Votes by the end of February.
+
+[CLASSROOM]
+
+MAC: Classroom.
+
+NORA: Okay. Buying out your partner. Because South Bow is a clean example, and it's going to show up in JJ's Cerro Verde model.
+
+MAC: Go.
+
+NORA: So when South Bow owned half of Grand Rapids, it didn't put the pipeline's revenue on its income statement. It used equity accounting. One line, its share of the profit. Like owning a stock.
+
+MAC: And now?
+
+NORA: Now it owns all of it, so it consolidates. All the revenue, all the EBITDA, all the debt, on its own books. That's why they say the seventy-five million of EBITDA is "incremental." It's the half they didn't count before.
+
+MAC: Okay. So where's Cerro Verde?
+
+NORA: Freeport owns the majority of Cerro Verde, not all of it. Sumitomo and Buenaventura own the rest. Because Freeport controls it, Freeport consolidates. A hundred percent of the revenue and costs show up in Freeport's numbers.
+
+MAC: Even though it doesn't own a hundred percent.
+
+NORA: Right. And then there's a line further down called non-controlling interest. That's the partners' share of the profit, taken back out.
+
+MAC: So JJ, when he builds the N-A-V.
+
+NORA: He builds the mine at a hundred percent. Every tonne, every cost. Then he multiplies by Freeport's ownership to get the attributable value. Freeport's shareholders don't own the partners' slice.
+
+MAC: And the mistake people make?
+
+NORA: Two of them. One, mixing them up. Taking consolidated EBITDA, which is a hundred percent, and putting it against an attributable N-A-V. Your multiples go weird.
+
+MAC: And two?
+
+NORA: Debt. If the mine has its own debt, it's consolidated too. Same thing. You only take your share when you value the equity.
+
+MAC: So when somebody says Cerro Verde does X tonnes a year?
+
+NORA: First question: is that a hundred percent, or Freeport's share? That one question saves you a lot of embarrassment.
+
+MAC: And the South Bow part?
+
+NORA: When you buy out a partner, you're buying half of something you already know really well. You've seen the books. There's less risk. That's partly why you'd pay a decent multiple. And here it also ends a lawsuit.
+
+[IF YOU GOT STAFFED ON THIS]
+
+MAC: If you got staffed on this. You're at the bank advising South Bow. What do they want first?
+
+NORA: The leverage bridge. Debt today, plus six forty, against EBITDA today plus seventy-five. Then by quarter through next year. Does it get back to four point three, and when does it get to four?
+
+MAC: Then?
+
+NORA: Accretion. Distributable cash flow per share, with and without the deal. And the funding cost. If you're paying for it with commercial paper at today's rates, what's the spread between your borrowing cost and the cash yield on the price?
+
+MAC: Which is what?
+
+NORA: Sixty million of cash flow on six forty. Call it nine percent. You'd want your borrowing cost well under that.
+
+MAC: And a precedents page.
+
+NORA: Midstream deals, contracted pipelines, E-V over EBITDA. And a note on remaining contract life, because seventeen years of contracts is worth more than five.
+
+MAC: And on the Alberta side, if you were covering a producer?
+
+NORA: I'd show their budget deck next to the province's. Seventy-two versus eighty-three fifty. And what their cash flow looks like at each.
+
+[THREAD TRACKER]
+
+NORA: Thread tracker.
+
+MAC: Rates. Japan hiked to one and a half. Claims at a fifty-seven-year low. FedWatch says a January hike is likely. Canada's ten-year about three sixty-nine.
+
+NORA: Heavy oil. Still no W-C-S print. Goldman says shipping stays expensive, which leans on the West Coast barrel.
+
+MAC: Copper. Back above twelve thousand on short covering. Freeport bounced harder than the metal. Anglo-Teck, still waiting on China.
+
+NORA: Consolidation. South Bow buys out PetroChina at about eight and a half times. Tidewater and Saturn should close about now. Advantage votes January seventh, Greenfire January twelfth.
+
+MAC: Oil price. Eight tankers in a day. Brent near ninety, up more than five percent on the week. Alberta's budgeting eighty-three fifty, Kelt seventy-two.
+
+NORA: A-I. Big chip rally Thursday, Nvidia up twelve. Micron beat but guided light. Lutnick talking fines for Nvidia.
+
+MAC: Streams. Nothing new.
+
+NORA: Freeport. Stock reportedly up almost five. Nothing operational.
+
+MAC: West Coast. Lee meets Trump today, Alaska L-N-G on the agenda. Legal warning on Ksi Lisims financing.
+
+NORA: And watch: Canadian retail sales numbers, the Lee-Trump meeting, and quad witching this afternoon. Tomorrow's the Saturday show, week in review.
+
+[SIGN-OFF]
+
+MAC: That's Friday. If someone asks about South Bow, say "they bought out the partner and ended the lawsuit, about eight and a half times." That's the whole thing.
+
+NORA: And check if the number's a hundred percent or attributable. Always.
+
+MAC: See you tomorrow, JJ.

@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-18",
+ "cutoff_utc": "2026-12-18T14:03:00Z",
+ "note": "Checked pack. Trading Economics figures are CFD quotes. UNCONFIRMED items flagged.",
+ "items": [
+  {
+   "topic": "oil",
+   "claim": "Dec 17 settles WTI 81.51 (+4%), Brent 89.66 (+4%); UKMTO >=5 tankers; Kpler Falakshahi quote",
+   "status": "CONFIRMED",
+   "url": "https://cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+   "time": "2026-12-17 11:04 EST"
+  },
+  {
+   "topic": "oil",
+   "claim": "0420 GMT Dec 18 Brent 89.49, WTI 81.30; >5% weekly gain; Iran hit >=8 tankers Thu, most since Feb war start, 6 of 8 crude; Waterer (KCM) risk-premium quote; Russian refining ~half capacity",
+   "status": "CONFIRMED",
+   "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/",
+   "time": "2026-12-18 00:32 MT"
+  },
+  {
+   "topic": "oil",
+   "claim": "Bousso: Mideast crude exports ~17 mb/d near pre-war; Hormuz 9.7 mb/d Dec",
+   "status": "CONFIRMED",
+   "url": "boereport.com Dec 17 06:00 (Reuters column)"
+  },
+  {
+   "topic": "oil",
+   "claim": "Goldman: freight stays high until Mideast conflict ends",
+   "status": "CONFIRMED",
+   "url": "https://boereport.com/2026/12/18/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/",
+   "time": "2026-12-18 00:30"
+  },
+  {
+   "topic": "markets",
+   "claim": "Dec 17: S&P +3.2% to 7,196.60; Nasdaq +4.1%; Dow >1,000 pts ~+2.2% (level conflicting, not aired); Nvidia nearly +12%; best S&P 2-day since Apr 2025",
+   "status": "CONFIRMED (Dow level conflicting)",
+   "url": "Kitco 2026-12-17 16:39 ET; CNBC live blog"
+  },
+  {
+   "topic": "markets",
+   "claim": "TSX 34,530.09 +288.99 (+0.84%) Dec 17",
+   "status": "CONFIRMED (TE only)",
+   "url": "https://tradingeconomics.com/canada/stock-market"
+  },
+  {
+   "topic": "markets",
+   "claim": "Micron FQ1 adj EPS 39.93 vs 38.34, rev 63.61B vs 62.12B, guide ~68B vs some >70B; ~-7% after hours; futures NQ -0.57%, S&P -0.28%",
+   "status": "CONFIRMED",
+   "url": "CNBC live blog; investing.com"
+  },
+  {
+   "topic": "markets",
+   "claim": "Lutnick: Nvidia could face steep fines over customer vetting",
+   "status": "CONFIRMED",
+   "url": "investing.com"
+  },
+  {
+   "topic": "markets",
+   "claim": "Anthropic to join Nasdaq-100",
+   "status": "DROPPED: single source, page updated after cutoff"
+  },
+  {
+   "topic": "macro",
+   "claim": "BoJ +25bp to 1.50%, 7-2, highest since 1995; USD/JPY ~161.7",
+   "status": "CONFIRMED (TE)"
+  },
+  {
+   "topic": "macro",
+   "claim": "Claims 181k vs ~195k; Philly Fed 2.3; FedWatch Jan hike 80-87%",
+   "status": "CONFIRMED (TE)"
+  },
+  {
+   "topic": "macro",
+   "claim": "US10y ~4.98, Can10y 3.69, USD/CAD 1.4446, DXY ~106 after easing from 21-mo high",
+   "status": "CONFIRMED (TE, Kitco)"
+  },
+  {
+   "topic": "macro",
+   "claim": "Canada Oct retail -1.0% (TE calendar)",
+   "status": "UNCONFIRMED, not aired as fact"
+  },
+  {
+   "topic": "commodities",
+   "claim": "Gold 3,693.20 (+0.99%), silver 43.37 (+2.58%) Dec 17 close",
+   "status": "CONFIRMED",
+   "url": "Kitco 2026-12-17 16:39 ET"
+  },
+  {
+   "topic": "commodities",
+   "claim": "Henry Hub ~3.55, storage +6.2% vs 5-yr; COMEX Cu ~5.37",
+   "status": "CONFIRMED (TE CFD)"
+  },
+  {
+   "topic": "mining",
+   "claim": "LME Cu +3.2% to 12,010 late London Dec 17; FCX +4.7%, SCCO +3.7%; FCX -28% since end-Sept",
+   "status": "UNCONFIRMED (mining.com snippet; 403)",
+   "aired_as": "reported"
+  },
+  {
+   "topic": "mining",
+   "claim": "Heraeus/State Street see gold ~5,000 in 2027; BMO 3,875",
+   "status": "headline-only (Kitco) / Northern Miner"
+  },
+  {
+   "topic": "mining",
+   "claim": "Codelco won't close Chuquicamata; Antofagasta testing $4.4B Centinela plant",
+   "status": "headline-only"
+  },
+  {
+   "topic": "mining",
+   "claim": "G7 critical minerals: 35 partnerships, 16 projects, US$11B",
+   "status": "single source (Metal Tech News Dec 16)"
+  },
+  {
+   "topic": "mining",
+   "claim": "Anglo-Teck: no SAMR news; Freeport/Cerro Verde: no news",
+   "status": "CONFIRMED absence"
+  },
+  {
+   "topic": "energy",
+   "claim": "South Bow buys PetroChina 50% Grand Rapids US$640M/C$920M, +US$75M EBITDA, +US$60M DCF, close Q1 2027, contracts to 2043, 4.0x target vs 4.3x Q3, ~US$35M termination fee, disputes settled subject to closing; Jefferies, Fasken, Stikeman",
+   "status": "CONFIRMED",
+   "url": "https://boereport.com/2026/12/17/south-bow-to-acquire-remaining-50-interest-in-grand-rapids-pipeline-system/",
+   "time": "2026-12-17 16:00"
+  },
+  {
+   "topic": "energy",
+   "claim": "PetroChina gave notice Nov 2025 to buy South Bow's half (court decision)",
+   "status": "CONFIRMED (CP via BOE Dec 17 17:10)"
+  },
+  {
+   "topic": "energy",
+   "claim": "Alberta fuel tax holiday (13c/L) to end-March; WTI avg 82.37; $750M/6 mo; $8.5B surplus vs $9.4B deficit; WTI assumption 83.50 vs 60.50",
+   "status": "CONFIRMED",
+   "url": "https://boereport.com/2026/12/17/alberta-to-renew-gas-tax-holiday-for-three-more-months-until-end-of-march/"
+  },
+  {
+   "topic": "energy",
+   "claim": "Ksi Lisims: Ecojustice/Stand.earth legal warning to CIB; Ottawa loan guarantee talks for PRGT (Bloomberg Dec 5); Western LNG FID target end-2026",
+   "status": "snippet/older source"
+  },
+  {
+   "topic": "energy",
+   "claim": "Tidewater, Saturn-Viking closings",
+   "status": "NOT FOUND"
+  },
+  {
+   "topic": "energy",
+   "claim": "WCS, AECO prints",
+   "status": "NOT FOUND"
+  },
+  {
+   "topic": "general",
+   "claim": "Lee-Trump Mar-a-Lago Dec 18, agenda incl Alaska LNG",
+   "status": "CONFIRMED preview (Korea Times Dec 16)"
+  },
+  {
+   "topic": "general",
+   "claim": "Canada UN report: emissions down up to 25.3% vs 2005 by 2030 vs 40-45% target",
+   "status": "CONFIRMED (BOE wrap Dec 17)"
+  },
+  {
+   "topic": "general",
+   "claim": "Greer: 'five-yard line', autos/steel/aluminum remaining",
+   "status": "CONFIRMED (CP24 Dec 15-16)"
+  }
+ ]
+}

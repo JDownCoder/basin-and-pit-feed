@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-28",
+ "cutoff_utc": "2026-12-28T14:03:00Z",
+ "items": [
+  {
+   "topic": "Cuba strikes",
+   "facts": "US F-35 strikes from ~2am ET Dec 28 on Cuba drone/missile program (Trump: military facility + Havana naval shipyard; CBS: drone warehouses); Trump to Fox 32 guided bombs; Diaz-Canel 1 wounded; no further strikes planned; FAA ban to ~2pm; Al Jazeera most direct since Bay of Pigs; Lee wants briefing; Canadians told shelter in place (CBC snippet)",
+   "urls": [
+    "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   ],
+   "check": "CONFIRMED"
+  },
+  {
+   "topic": "Chip bill",
+   "facts": "Trump to let Export Controls Modernization Act become law without signature; 'bad and dangerous for our Country'; law ~Jan 1/2 (unresolved)",
+   "urls": [
+    "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+   ],
+   "check": "CONFIRMED, date unresolved"
+  },
+  {
+   "topic": "Oil",
+   "facts": "Brent Feb ~90.6-91.0 vs 90.80 Thu; WTI ~80.9-81.2 vs 80.93; ~$1 Cuba spike faded; Mar Brent ~88.24",
+   "urls": [
+    "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+    "https://energynow.ca/2026/12/oil-prices-stabilize-after-u-s-strikes-on-cuba-as-prospects-for-iran-talks-offset-middle-east-supply-risks/"
+   ],
+   "check": "PARTLY (exact tick varies)"
+  },
+  {
+   "topic": "Kpler",
+   "facts": "2027 surplus 2.13 mb/d from 3.33; Brent 90.50 Q1 2027, 83 FY2027; blockade quote",
+   "urls": [
+    "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-brent-holds-87-51-on-kpler-blockade-call-gas-breaks-3-35-1655517"
+   ],
+   "check": "CONFIRMED (search)"
+  },
+  {
+   "topic": "Henry Hub",
+   "facts": "front ~-5 to -6% to ~3.25; storage 3,655 Bcf, ~227 above 5-yr (one source 219)",
+   "urls": [
+    "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/"
+   ],
+   "check": "PARTLY"
+  },
+  {
+   "topic": "Futures/movers",
+   "facts": "CNBC ~13:58 UTC S&P -0.5, NDX -0.7, Dow -153; Reuters 13:05 S&P -0.6, NDX -0.99, Dow -0.41; NVDA -2 to -2.6, MU ~-3.2, CoreWeave ~-5 (FT OpenAI report, reported), USAR +8.5-9",
+   "urls": [
+    "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+    "https://investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+   ],
+   "check": "PARTLY (ranges aired)"
+  },
+  {
+   "topic": "Rates/FX/metals",
+   "facts": "US10y ~5.02; 2y 4.85 (not Monday-confirmed); USD/CAD 1.434-1.437; USD/JPY ~162.8 highest since Jul 30; gold ~3,600 -1%; silver ~41.8; bitcoin ~48.3k; 2y $69B/5y $70B auctions; FedWatch low-mid 80s",
+   "check": "Mostly CONFIRMED"
+  },
+  {
+   "topic": "Asia",
+   "facts": "Nikkei -0.5% 59,947.27; HSI -1.4; Kospi -2.1; Shanghai -0.1; London shut",
+   "urls": [
+    "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+   ],
+   "check": "CONFIRMED"
+  },
+  {
+   "topic": "US goods deficit",
+   "facts": "Nov advance $162.7B record; exports -3.0%, imports +1.8%",
+   "urls": [
+    "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
+   ],
+   "check": "CONFIRMED (search)"
+  },
+  {
+   "topic": "Iran/Gulf",
+   "facts": "Dec 5 Vance(+Bessent) letter offering talks; Baghaei 'Our response was very clear'; tanker hit 18nm NE Khasab Dec 27 ~19:02 UTC crew safe; Houthi hit Jeddah power transformer Dec 27 (coalition confirmed)",
+   "check": "CONFIRMED"
+  },
+  {
+   "topic": "Ukraine",
+   "facts": "New Year pause Dec 30 23:01 to Jan 1 23:01 Kyiv; Kyiv hit after Christmas pause",
+   "check": "CONFIRMED (search)"
+  },
+  {
+   "topic": "Los Bronces",
+   "facts": "Pumping Perez Caldera from Dec 27 at 36 L/s, 87% full, ~70 days at design rate; Anglo ~620k m3 Dec 25; own calc 36 L/s x 70d ~218k m3, ~200 days at current rate; clarifier buffer 10->30h; caustic soda ~30 days; 6 of 17 works (Dec 26); Mas 'we stopped believing the company' (translation); BioBio complaint art 6e State Security Law vs Rau/Ferrada, 3y+1d to 10y, Mn 0.158->1.824 mg/L in 4h Nov 25, Dec 2 diversion alleged, alt pipeline question; govt to review Anglo-Codelco deal (2.7Mt/21yrs, >US$5B pre-tax, reported); first compensation ~1 month (T13); Anglo Chile 2026 guide 390-420kt; LB Q3 42.5kt",
+   "urls": [
+    "https://www.latercera.com/nacional/noticia/los-bronces-inicia-el-bombeo-en-el-tranque-perez-caldera-y-mas-estima-que-el-proceso-podria-tardar-70-dias/",
+    "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/que-contiene-la-querella-contra-gerentes-de-anglo-por-derrames-al-rio-mapocho-y-que-penas-arriesgan.shtml",
+    "https://www.riotimesonline.com/chile-reviews-us5-billion-codelco-anglo-copper-deal/"
+   ],
+   "check": "CONFIRMED (key items)"
+  },
+  {
+   "topic": "Copper",
+   "facts": "LME shut; SHFE 2701 morning close ~96,800 yuan (SMM), spot premium avg 4,325, backwardation widening; COMEX ~5.43-5.47 slightly lower",
+   "check": "CONFIRMED weakly"
+  },
+  {
+   "topic": "Rock Tech",
+   "facts": "Red Rock converter DFS: capex C$626M incl C$30M contingency; opex C$2,716/t excl spodumene (agent read release); 33,800 t/y LSM; construction H2 2027; old NPV/IRR withdrawn; own calc ~C$18.5k per annual t, contingency <5%",
+   "urls": [
+    "https://www.newswire.ca/news-releases/rock-tech-lithium-finalized-ontario-s-first-lithium-converter-dfs-cad-596-million-confirmed-to-build-under-us-1-900-per-tonne-to-run-excluding-feedstock--836801561.html"
+   ],
+   "check": "PARTLY (capex confirmed; opex/capacity from release read by mining agent)"
+  },
+  {
+   "topic": "CP 2027 milestones",
+   "facts": "Hulshof 'best it's been, certainly within my career'; Pacific Link timeline 'way too aggressive'; TMX FID may slip 2H27; Nuttall 3-5% oil sands growth",
+   "urls": [
+    "https://boereport.com/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch/"
+   ],
+   "check": "CONFIRMED"
+  },
+  {
+   "topic": "Other mining",
+   "facts": "Huayou-Andrada US$322M ~70% premium non-binding, Jan 21; Zimbabwe Li concentrate ban Jan 1 (quotas mooted); DRC cobalt suspended; China acid exports resume Jan 1 (SMM); Freeport nothing new",
+   "check": "background/search"
+  },
+  {
+   "topic": "Dropped",
+   "facts": "SPR 255.7M bbl record low: Reuters BOE copy stamped 7:05 (zone unclear, possibly after cutoff), not aired. Iran mine claims unverified. Trump 9:30 ET remarks after cutoff. WCS no print after ~Dec 23-24 (~24 under). AECO no current print."
+  }
+ ]
+}
